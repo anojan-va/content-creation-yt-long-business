@@ -1,0 +1,7 @@
+["This is a list of a hundred and sixty dentists in Austin, with phone numbers, websites, and thirty-nine emails. It cost me zero dollars.",
+ "Here's exactly how I built it with Claude Code.",
+ "I asked Claude Code for one script. It pulls every dentist from OpenStreetMap, which is free to use, then visits each website to find a contact email.",
+ "Here's what it wrote. One query for the map data, then sixteen websites at a time, checking the home page and the contact page.",
+ "Run it with the business type, the city, and a box on the map.",
+ "Twenty seconds later: a hundred and sixty leads, sorted with the most complete ones on top.",
+ "Now, to be honest, only about one in four has an email. In the full video, I'll fill those gaps, and verify every address before you send a single cold email."]

@@ -1,0 +1,30 @@
+// Records a ~60 s sample screencast of a fake DNS panel (Playwright), for testing the pipeline.
+// node make_sample.mjs OUT_DIR   -> OUT_DIR/screen.webm and OUT_DIR/actions.json
+import { createRequire } from 'module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+import fs from 'fs'; import path from 'path'; import url from 'url';
+const out = path.resolve(process.argv[2] || 'sample');
+fs.mkdirSync(out, { recursive: true });
+const here = path.dirname(url.fileURLToPath(import.meta.url));
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, recordVideo: { dir: out, size: { width: 1600, height: 900 } } });
+const page = await ctx.newPage();
+const T0 = Date.now(); const log = []; const at = (n) => log.push([n, (Date.now() - T0) / 1000]);
+const wait = (s) => page.waitForTimeout(s * 1000);
+const until = async (t) => { const d = t - (Date.now() - T0) / 1000; if (d > 0) await wait(d); };
+await page.goto('file://' + path.join(here, 'app.html'));
+await until(10.5); await page.mouse.move(300, 300); await page.mouse.move(345, 168, { steps: 25 });
+await until(12); at('click_add'); await page.click('#add');
+await until(14); await page.selectOption('#type', 'TXT'); at('type_txt');
+await page.click('#host'); await page.keyboard.type('@', { delay: 120 });
+await until(23); await page.click('#value'); at('value_start');
+await page.keyboard.type('v=spf1 include:_spf.google.com ~all', { delay: 110 });
+await until(37.6); at('retype'); await page.click('#value', { clickCount: 3 });
+await page.keyboard.type('v=spf1 include:_spf.google.com -all', { delay: 150 });
+await until(44); at('click_save'); await page.click('#save');
+await until(58);
+const vpath = await page.video().path();
+await ctx.close(); await browser.close();
+fs.renameSync(vpath, path.join(out, 'screen.webm'));
+fs.writeFileSync(path.join(out, 'actions.json'), JSON.stringify(log, null, 1));
+console.log('recorded', path.join(out, 'screen.webm'));

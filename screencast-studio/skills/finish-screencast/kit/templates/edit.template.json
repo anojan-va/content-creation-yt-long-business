@@ -1,0 +1,32 @@
+{
+  "title": "",
+  "source": {"video": "", "audio": null, "audio_offset": 0.0, "voice_fx": true},
+  "output": {"width": 1920, "height": 1080, "fps": 30, "crf": 18, "preset": "medium", "lufs": -14},
+  "style": {
+    "theme": "midnight",
+    "frame": {"enabled": true, "padding": 0.045, "radius": 14, "shadow": true},
+    "zoom_ease": 0.7,
+    "max_zoom": 2.2,
+    "click_rings": true,
+    "short_aspect": 1.0
+  },
+  "plan": {
+    "max_gap": 0.7,
+    "pad_before": 0.12,
+    "pad_after": 0.3,
+    "min_cut": 0.45,
+    "speedup_max": 6.0,
+    "retake_markers": ["cut that", "scratch that", "let me redo", "let me try that again", "redo that", "start over"],
+    "remove_fillers": true,
+    "auto_zoom": true
+  },
+  "segments": [],
+  "zooms": [],
+  "blurs": [],
+  "overlays": [],
+  "inserts": [],
+  "captions": {"burn": false},
+  "music": {"file": null, "gain_db": -22, "duck_db": -10},
+  "sfx": {"enabled": true, "gain_db": -16, "zoom_whoosh": true},
+  "shorts": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "screencast-studio",
+  "version": "0.1.0",
+  "description": "Finish raw screen recordings into faceless YouTube videos: cut dead air and retakes, speed up silent screen work, auto-zoom on the action or clicks, blur private data with OCR, add callouts, spotlights, counters, checklists, chapter cards and captions, mix voice + music + SFX at -14 LUFS, export 16:9 with SRT and chapters plus 9:16 Shorts.",
+  "author": {"name": "anojan-va"},
+  "keywords": ["screencast", "screen recording", "faceless youtube", "tutorial", "auto zoom", "captions", "shorts", "video editing"]
+}

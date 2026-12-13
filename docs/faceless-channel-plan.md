@@ -54,7 +54,7 @@ No face. The viewer feels they are sitting beside an operator who is doing the w
 | `whatif-3d-studio` mograph + HyperFrames/Remotion | Rolling counters ("0 → 1,240 replies"), callouts with leader lines on screenshots, timeline steps, warning banners ("Don't do this"), chapter cards, end card | 3D planets. The 3D world is overkill here; the 2D motion-graphics layer is what transfers. |
 | `aitrends-2d-studio:twist-skit` / `new-reel` | Occasional 9:16 Shorts with a funny "cold email fail" skit | The tactic Shorts (those should be screen + caption) |
 
-### The screen-recording finisher (built: `screencast-studio/`, skill `/finish-screencast`)
+### The screen-recording finisher (built: `screencast-studio/`, skill `/finish-screencast`; animations: video-shotcraft cards in `motion/`)
 
 The current skills build animation from code, but none of them **takes a raw screen recording and finishes it**. That is the main tool this channel needs. It should be built as a new skill (suggested name `screencast-studio:finish-screencast`):
 

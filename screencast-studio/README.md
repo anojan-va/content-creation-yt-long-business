@@ -16,3 +16,5 @@ Turns a raw screen recording into a finished, faceless YouTube video. You do the
 Say: "finish my screen recording", "make Shorts from this recording", or `/finish-screencast`.
 
 **Requirements:** ffmpeg, Python 3.9+, `pip install -r skills/finish-screencast/kit/requirements.txt`; optional tesseract (privacy scan) and pynput on your own computer (cursor log). Test the install with `python skills/finish-screencast/kit/example/make_sample.py sample` (needs node + Playwright and espeak-ng).
+
+**Animated shots (0.2.0):** hooks, title/end cards, transitions and data reveals come from [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) shot cards. They are adapted and re-skinned in the content repo's `motion/` Remotion workspace, rendered to MP4 and dropped in as `inserts`. See `skills/finish-screencast/references/animations.md`.

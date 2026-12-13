@@ -246,8 +246,13 @@
   ],
   "inserts": [
     {
+      "at": 0,
+      "file": "assets/terminal-run.mp4",
+      "audio": false
+    },
+    {
       "at": 999,
-      "file": "assets/endcard.mp4",
+      "file": "assets/marker-title.mp4",
       "audio": false
     }
   ],

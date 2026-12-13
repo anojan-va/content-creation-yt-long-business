@@ -2,7 +2,7 @@
 name: finish-screencast
 description: "This skill should be used when the user runs /finish-screencast or wants to turn a raw screen recording into a finished faceless YouTube video, e.g. \"finish my screen recording\", \"edit this screencast\", \"cut the silences and retakes\", \"add zooms to my recording\", \"blur my email/API key in the video\", \"add callouts / chapter cards / captions to my tutorial\", \"make Shorts from my long video\", or \"render my Full Setup video\". It transcribes the narration, cuts dead air and retakes, speeds up silent screen work, auto-zooms on the action (or on clicks from a cursor log), blurs private data, adds callouts, spotlights, counters, checklists, chapter cards and captions, inserts 2D/motion-graphics clips, mixes voice + music + subtle SFX at -14 LUFS, and exports a 16:9 MP4 with SRT and YouTube chapters plus 9:16 Shorts."
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # /finish-screencast: raw screen recording → finished video
@@ -45,7 +45,8 @@ Use word anchors (`"t": "@click save"`, `"@DKIM#2"`, `"@propagation+0.5"`) so gr
 Anti-slop rules. Every graphic must make a screen moment easier to follow:
 - **chapter** at each step of the build (becomes the YouTube chapters). **callout/arrow/highlight/box** on the exact button, field or number being talked about. **keys** for shortcuts. **warning** for real mistakes and gotchas. **checklist** to recap a step. **counter** only for real numbers. **text** for the one line people should copy or remember.
 - About 2–6 graphics per minute. None during fast speed-ups. Never cover what the viewer needs to read: move it (`side`, `position`) instead.
-- No stock footage and no AI images. Inserts (`inserts`) are the user's own clips: a 2D cold open from `aitrends-2d-studio` (`/make-2d-video`), a data graphic from the `whatif-3d-studio` mograph engine, or a real screenshot.
+- No stock footage and no AI images. Inserts (`inserts`) are the user's own clips: an animated shot from video-shotcraft, a 2D cold open from `aitrends-2d-studio` (`/make-2d-video`), or a real screenshot.
+- **Animations:** whenever the video needs one (cold-open hook, title/end card, chapter transition, data reveal, how-it-works, recap), build it from a video-shotcraft shot card in the `motion/` Remotion workspace and insert the MP4. Do this without waiting to be asked. Read `references/animations.md` first: it has the card picks for each need, the re-skin rules and the render commands. Reuse the shots already in `motion/` (`TerminalRun`, `MarkerTitle`) before adapting a new card.
 - Shorts: one tactic each, 20–50 s, with a hook in the viewer's words (`"hook"`), `zoom` 1.3–1.6 and `focus` on where the action is. Cut them from moments that make sense on their own.
 
 ## 6. Check and preview

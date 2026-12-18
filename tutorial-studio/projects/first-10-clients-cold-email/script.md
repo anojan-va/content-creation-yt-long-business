@@ -5,9 +5,8 @@ DRAFT v1, written with references/storytelling-playbook.md (last line written fi
 Target: ~10 min at ~140 wpm (about 1,450 words of voice).
 Lines inside HTML comments are production notes and are not voiced.
 
-BEFORE VOICING, the creator fills every [[double-bracket]] spot with real material:
-  [[RESULT ...]]  real numbers from your own Starter Stack campaign (sends, replies, calls). If there are none yet,
-                  delete those lines and keep the "I'm running this now" version in the results section.
+BEFORE VOICING:
+  Results: the creator chose the "I'm running this now" version (no campaign numbers yet). Follow-up video shows real numbers.
   [[STORY ...]]   optional: swap the labelled illustration for a true moment of your own.
 Channel rule: no invented results, quotes or customers. "Picture this" stories stay labelled as illustrations.
 
@@ -117,7 +116,6 @@ Here's what the check looks like, so you know it's not a sales call in disguise.
 Fifteen minutes, one page, and the fixes are yours to keep, whether we work together or not.
 If you've got a real client result, this is the place for it.
 One sentence, one real number.
-<!-- [[RESULT: one real client outcome, e.g. "a clinic in X found their backups had stopped in March". Delete if none.]] -->
 Never invent one.
 A made-up case study is the fastest way to lose a client you haven't even met.
 
@@ -176,10 +174,6 @@ You walk through it.
 
 ## results | What to expect
 <!-- VISUAL: if the creator has a real campaign, the real dashboard (blurred). Otherwise a card "I'm running this now". -->
-<!-- Keep ONE of the two versions below. -->
-<!-- VERSION A (real campaign): -->
-[[RESULT: "I ran this exact sequence to N businesses. X replied, Y booked a check, Z became clients." Real numbers only.]]
-<!-- VERSION B (no campaign yet): -->
 I'm running this exact sequence right now, on a real list, and I'll show you the real numbers, good or bad, in a follow-up video.
 Here's how I'd judge it in the meantime.
 Look at reply rate, not open rate.

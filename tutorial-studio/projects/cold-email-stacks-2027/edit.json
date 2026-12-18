@@ -857,14 +857,14 @@
      },
      "panels": [
       {
-       "logo": "assets/logos/chips/chips/workspace.png",
+       "logo": "assets/logos/chips/workspace.png",
        "label": "3 domains",
        "sub": "2–3 inboxes on each",
        "t": "w:google",
        "tone": "blue"
       },
       {
-       "logo": "assets/logos/chips/chips/outlook.png",
+       "logo": "assets/logos/chips/outlook.png",
        "label": "or Microsoft",
        "sub": "2–3 inboxes on each",
        "t": "w:microsoft",
@@ -1465,19 +1465,19 @@
      },
      "panels": [
       {
-       "logo": "assets/logos/chips/chips/clay.png",
+       "logo": "assets/logos/chips/clay.png",
        "label": "Clay sequencer",
        "t": 0.15,
        "tone": "white"
       },
       {
-       "logo": "assets/logos/chips/chips/instantly.png",
+       "logo": "assets/logos/chips/instantly.png",
        "label": "Instantly",
        "t": "w:instantly",
        "tone": "blue"
       },
       {
-       "logo": "assets/logos/chips/chips/smartlead.png",
+       "logo": "assets/logos/chips/smartlead.png",
        "label": "Smartlead",
        "t": "w:smart",
        "tone": "green"
@@ -1499,13 +1499,13 @@
      },
      "panels": [
       {
-       "logo": "assets/logos/chips/chips/pipedrive.png",
+       "logo": "assets/logos/chips/pipedrive.png",
        "label": "Pipedrive",
        "t": "w:pipe",
        "tone": "green"
       },
       {
-       "logo": "assets/logos/chips/chips/hubspot.png",
+       "logo": "assets/logos/chips/hubspot.png",
        "label": "HubSpot",
        "t": "w:hub",
        "tone": "amber"

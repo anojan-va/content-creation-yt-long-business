@@ -1,6 +1,6 @@
 hook_01|[narration] Here's something most people running cold email still haven't noticed.
 hook_02|For years, a bad cold email just went to spam. Annoying, but you'd survive it. You'd tweak a subject line... and try again.
-hook_03|That era's over. Deliverability teams are now reporting that Gmail and Yahoo reject a lot of non-compliant bulk mail right at the server. Not spam. [dramatic] Rejected.
+hook_03|That era is over. Deliverability teams are now reporting that Gmail and Yahoo reject a lot of non-compliant bulk mail right at the server. Not spam. [dramatic] Rejected.
 hook_04|Your email doesn't even get the chance to be ignored.
 hook_05|So when someone asks, "what's the best cold email tool for twenty twenty-seven?"... honestly? Wrong question.
 hook_06|The real question is: what's the best stack. One tool won't save you. The wrong combination will quietly kill you.
@@ -50,16 +50,16 @@ signal_11|The number that matters here isn't emails sent. It's the share of your
 agency_01|Stack three: the Agency Machine. This is volume. Tens or hundreds of thousands of emails a month, spread across multiple clients.
 agency_02|At this scale, the math changes everything. Watch.
 agency_03|Say you want ten thousand emails a day. At twenty-five per inbox, that's four hundred inboxes.
-agency_04|At around three-fifty each through a reseller, that's about fourteen hundred dollars a month... just for inboxes. Before software. Before data.
+agency_04|At around three dollars fifty each through a reseller, that's about fourteen hundred dollars a month... just for inboxes. Before any software. Before any data.
 agency_05|So here, picking a sender comes down to sub-accounts and cost per email. Tools like Email Bison and Plus Vibe were built for this, with unlimited client workspaces and big monthly caps.
 agency_06|They run roughly five to six hundred dollars a month. That's expensive for a solo sender, but cheap per email for an agency.
 agency_07|Data: Apollo alone won't keep up. Agencies mix databases, Clay or API-based lead sources, and sometimes lists they build themselves, like local businesses pulled from maps listings.
 agency_08|Those leads get far fewer cold emails than the usual LinkedIn crowd.
 agency_09|Verification: bulk, on every single list. At this volume, a three percent bounce rate isn't a stat. It's a fire.
 agency_10|The real risk at this level: one sloppy client campaign can burn shared infrastructure. Give every client separate domains. Always.
-autopilot_01|Stack four is the one everyone wants in twenty twenty-seven: the Autopilot Stack. AI SDRs. Agents that find leads, write emails, handle replies, and book calls. Plug it in, go to the beach.
-autopilot_02|I'll be straight with you. Use AI everywhere in your stack... except the parts that need judgment.
-autopilot_03|AI is incredible at the boring stuff. It cleans names, so no more "Hi JOHN", or "Hi Acme Holdings LLC". It sorts replies, drafts first lines, and scores leads.
+autopilot_01|Stack four is the one everyone wants in twenty twenty-seven: the Autopilot Stack. A I sales reps. Agents that find leads, write emails, handle replies, and book calls. Plug it in, go to the beach.
+autopilot_02|I'll be straight with you. Use AI everywhere in your stack... except for the parts that need judgment.
+autopilot_03|AI is incredible at the boring stuff. It cleans names, so no more "Hey John" in all caps, or "Hey Acme Holdings L L C". It sorts replies, drafts first lines, and scores leads.
 autopilot_04|But choosing who to target, deciding what to offer, and reading a reply that says "maybe next quarter"... are still human jobs.
 autopilot_05|When AI makes those calls, you get thousands of emails that sound like everyone else's, and buyers can smell it now.
 autopilot_06|"I came across your profile and noticed..." Yeah. They've seen that forty times this week.

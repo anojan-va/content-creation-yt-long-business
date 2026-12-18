@@ -1116,7 +1116,8 @@ class Scene:
             badge = ""
             if p.get("to") and p["to"].get("badge"):
                 badge = f'<div class="spbadge" id="{i}b">{esc(p["to"]["badge"])}</div>'
-            content = f'<div class="spc" style="left:{cx0}px;width:{cw0}px">{old}{num}{lab}{sub}{stamp}</div>{badge}'
+            chip = f'<img class="splogo" src="{self.asset(p["logo"])}">' if p.get("logo") else ""
+            content = f'<div class="spc" style="left:{cx0}px;width:{cw0}px">{chip}{old}{num}{lab}{sub}{stamp}</div>{badge}'
             self.html.append(f'<div id="{i}" class="spanel{" spa" if style == "angle" else ""}" style="left:{x:.0f}px;top:{y:.0f}px;width:{w:.0f}px;height:{h:.0f}px;{clip}border-color:{tone}55">{bg}{content}</div>')
             # entrance
             if style == "angle":
@@ -1460,6 +1461,7 @@ html,body{margin:0;background:#000}
 .spbig{font:420px/0.9 Anton;text-shadow:0 20px 60px rgba(0,0,0,.6)}
 .spold{position:relative;font:70px/1 Anton;color:#94a3b8;margin-bottom:10px}
 .spold i{position:absolute;left:-6%;right:-6%;top:48%;height:10px;background:#ef4444;transform-origin:0 50%;border-radius:5px}
+.splogo{width:min(86%,560px);height:auto;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.55);margin-bottom:34px}
 .splab{font:54px/1.1 PopX;color:#fff;margin-top:14px;text-transform:uppercase;letter-spacing:1px}
 .splab .acc{color:#000}
 .spsub{font:32px/1.25 PopS;color:#cbd5e1;margin-top:12px}

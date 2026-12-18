@@ -99,7 +99,7 @@
     {
      "type": "motion",
      "layout": "kinetic",
-     "text": "Bad email → *spam folder*",
+     "text": "Bad email → *spam*",
      "sub": "Annoying. Survivable.",
      "palette": "blue",
      "sync": true,
@@ -359,6 +359,7 @@
      "width": 1100,
      "blocks": [
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -366,6 +367,7 @@
        "logos": []
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -373,6 +375,7 @@
        "logos": []
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -380,6 +383,7 @@
        "logos": []
       },
       {
+       "n": 4,
        "text": "Sender",
        "sub": "sends · rotates · follows up",
        "tone": "white",
@@ -387,6 +391,7 @@
        "logos": []
       },
       {
+       "n": 5,
        "text": "Brain",
        "sub": "signals · enrichment · personalization",
        "tone": "red",
@@ -436,6 +441,7 @@
      "tr": "cut",
      "blocks": [
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -443,6 +449,7 @@
        "logos": []
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -450,6 +457,7 @@
        "logos": []
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -457,6 +465,7 @@
        "logos": []
       },
       {
+       "n": 4,
        "text": "Sender",
        "sub": "sends · rotates · follows up",
        "tone": "white",
@@ -464,6 +473,7 @@
        "logos": []
       },
       {
+       "n": 5,
        "text": "Brain",
        "sub": "signals · enrichment · personalization",
        "tone": "red",
@@ -493,6 +503,7 @@
      "width": 1100,
      "blocks": [
       {
+       "n": 4,
        "text": "Sender",
        "sub": "sends · rotates · follows up",
        "tone": "white",
@@ -500,6 +511,7 @@
        "logos": []
       },
       {
+       "n": 5,
        "text": "Brain",
        "sub": "signals · enrichment · personalization",
        "tone": "red",
@@ -507,6 +519,7 @@
        "logos": []
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -514,6 +527,7 @@
        "logos": []
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -521,6 +535,7 @@
        "logos": []
       },
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -576,7 +591,7 @@
     {
      "type": "motion",
      "layout": "kinetic",
-     "text": "The 2027 *ground rules*",
+     "text": "2027 *ground rules*",
      "sub": "screenshot this part",
      "palette": "paper",
      "sync": true,
@@ -717,7 +732,7 @@
      "layout": "stat",
      "value": 30,
      "prefix": "20–",
-     "unit": "EMAILS PER INBOX / DAY",
+     "unit": "PER INBOX / DAY",
      "sub": "the safe number",
      "palette": "green",
      "sfx": false,
@@ -842,20 +857,14 @@
      },
      "panels": [
       {
-       "src": "assets/logos/chips/workspace.png",
-       "fit": "contain",
-       "pos": "50% 40%",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/workspace.png",
        "label": "3 domains",
        "sub": "2–3 inboxes on each",
        "t": "w:google",
        "tone": "blue"
       },
       {
-       "src": "assets/logos/chips/outlook.png",
-       "fit": "contain",
-       "pos": "50% 40%",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/outlook.png",
        "label": "or Microsoft",
        "sub": "2–3 inboxes on each",
        "t": "w:microsoft",
@@ -1032,6 +1041,7 @@
      "width": 1300,
      "blocks": [
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -1042,6 +1052,7 @@
        ]
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -1051,6 +1062,7 @@
        ]
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -1060,6 +1072,7 @@
        ]
       },
       {
+       "n": 4,
        "text": "Sender",
        "sub": "sends · rotates · follows up",
        "tone": "white",
@@ -1269,7 +1282,7 @@
       ]
      },
      "right": {
-      "title": "Something *happened*",
+      "title": "Something happened",
       "tone": "green",
       "icon": "check",
       "items": [
@@ -1335,6 +1348,7 @@
      "width": 1300,
      "blocks": [
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -1345,6 +1359,7 @@
        ]
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -1352,6 +1367,7 @@
        "logos": []
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -1449,25 +1465,19 @@
      },
      "panels": [
       {
-       "src": "assets/logos/chips/clay.png",
-       "fit": "contain",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/clay.png",
        "label": "Clay sequencer",
        "t": 0.15,
        "tone": "white"
       },
       {
-       "src": "assets/logos/chips/instantly.png",
-       "fit": "contain",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/instantly.png",
        "label": "Instantly",
        "t": "w:instantly",
        "tone": "blue"
       },
       {
-       "src": "assets/logos/chips/smartlead.png",
-       "fit": "contain",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/smartlead.png",
        "label": "Smartlead",
        "t": "w:smart",
        "tone": "green"
@@ -1489,17 +1499,13 @@
      },
      "panels": [
       {
-       "src": "assets/logos/chips/pipedrive.png",
-       "fit": "contain",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/pipedrive.png",
        "label": "Pipedrive",
        "t": "w:pipe",
        "tone": "green"
       },
       {
-       "src": "assets/logos/chips/hubspot.png",
-       "fit": "contain",
-       "dim": 0,
+       "logo": "assets/logos/chips/chips/hubspot.png",
        "label": "HubSpot",
        "t": "w:hub",
        "tone": "amber"
@@ -2015,6 +2021,7 @@
      "width": 1100,
      "blocks": [
       {
+       "n": 1,
        "text": "Inboxes",
        "sub": "domains + mailboxes you send from",
        "tone": "blue",
@@ -2022,6 +2029,7 @@
        "logos": []
       },
       {
+       "n": 2,
        "text": "Data",
        "sub": "who you're emailing",
        "tone": "green",
@@ -2029,6 +2037,7 @@
        "logos": []
       },
       {
+       "n": 3,
        "text": "Verification",
        "sub": "do those addresses exist?",
        "tone": "amber",
@@ -2036,6 +2045,7 @@
        "logos": []
       },
       {
+       "n": 4,
        "text": "Sender",
        "sub": "sends · rotates · follows up",
        "tone": "white",
@@ -2043,6 +2053,7 @@
        "logos": []
       },
       {
+       "n": 5,
        "text": "Brain",
        "sub": "signals · enrichment · personalization",
        "tone": "red",

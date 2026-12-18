@@ -109,8 +109,8 @@ S = {
   (0, M(layout="kinetic", text="Stack *#1*\nThe Starter Stack", sub="solo founder · freelancer · small team", palette="blue", sync=True, style="up", sfx=["whoosh"],
         callouts=[{"text": "Meetings. *Not volume.*", "t": "w:not", "pos": "bottom", "dur": 2.0, "style": "pill", "sfx": ""}])),
   ("inboxes", M(layout="split", style="cols", palette="dark", sfx=False, **CUT, enter="ontime", header={"text": "Layer 1 · *Inboxes*", "t": 0.05}, panels=[
-      {"src": LG + "workspace.png", "fit": "contain", "pos": "50% 40%", "dim": 0, "label": "3 domains", "sub": "2–3 inboxes on each", "t": "w:google", "tone": "blue"},
-      {"src": LG + "outlook.png", "fit": "contain", "pos": "50% 40%", "dim": 0, "label": "or Microsoft", "sub": "2–3 inboxes on each", "t": "w:microsoft", "tone": "blue"}])),
+      {"logo": LG + "chips/workspace.png", "label": "3 domains", "sub": "2–3 inboxes on each", "t": "w:google", "tone": "blue"},
+      {"logo": LG + "chips/outlook.png", "label": "or Microsoft", "sub": "2–3 inboxes on each", "t": "w:microsoft", "tone": "blue"}])),
   ("buy", M(layout="media", src=PG + "workspace.png", move="push", fit="cover", captions=False, sfx=False, **CUT,
         callouts=[SRC("Google Workspace · retail pricing"),
                   {"text": "Reseller: *a few dollars* per inbox", "t": "w:few", "pos": "top-right", "dur": 3.0, "style": "pill", "sfx": "pop"}])),
@@ -153,7 +153,7 @@ S = {
   (0, M(layout="kinetic", text="Stack *#2*\nThe Signal Stack", sub="replies, not just sends", palette="green", sync=True, style="up", sfx=["whoosh"])),
   ("idea", M(layout="compare", palette="dark", sfx=False, **CUT,
         left={"title": "Matches a filter", "tone": "red", "icon": "x", "items": [{"text": "Title · industry · size", "t": "w:filter"}]},
-        right={"title": "Something *happened*", "tone": "green", "icon": "check", "items": [{"text": "A trigger event", "t": "w:happened"}]})),
+        right={"title": "Something happened", "tone": "green", "icon": "check", "items": [{"text": "A trigger event", "t": "w:happened"}]})),
   ("they#2", M(layout="list", title="Signals that give you a *reason*", palette="blue", sfx=False, **CUT, cols=2, items=[
       {"text": "Raised money", "t": "w:raised", "icon": "check"}, {"text": "Hiring salespeople", "t": "w:hiring", "icon": "check"},
       {"text": "New sales leader", "t": "w:leader", "icon": "check"}, {"text": "Switched tools", "t": "w:switched", "icon": "check"}])),
@@ -170,12 +170,12 @@ S = {
                   {"text": "Detect *signals*", "t": "w:detect", "pos": "bottom-left", "dur": 1.8, "style": "pill", "sfx": ""},
                   {"text": "AI writes *one relevant line*", "t": "w:write", "pos": "bottom-right", "dur": 2.4, "style": "pill", "sfx": ""}])),
   ("clay#2", M(layout="split", style="cols", palette="dark", sfx=False, **CUT, enter="ontime", header={"text": "Clay sends · or *push to a sender*", "t": 0.05}, panels=[
-      {"src": LG + "clay.png", "fit": "contain", "dim": 0, "label": "Clay sequencer", "t": 0.15, "tone": "white"},
-      {"src": LG + "instantly.png", "fit": "contain", "dim": 0, "label": "Instantly", "t": "w:instantly", "tone": "blue"},
-      {"src": LG + "smartlead.png", "fit": "contain", "dim": 0, "label": "Smartlead", "t": "w:smart", "tone": "green"}])),
+      {"logo": LG + "chips/clay.png", "label": "Clay sequencer", "t": 0.15, "tone": "white"},
+      {"logo": LG + "chips/instantly.png", "label": "Instantly", "t": "w:instantly", "tone": "blue"},
+      {"logo": LG + "chips/smartlead.png", "label": "Smartlead", "t": "w:smart", "tone": "green"}])),
   ("crm", M(layout="split", style="cols", palette="dark", sfx=False, **CUT, enter="ontime", header={"text": "CRM · so replies *don't die*", "t": 0.05}, panels=[
-      {"src": LG + "pipedrive.png", "fit": "contain", "dim": 0, "label": "Pipedrive", "t": "w:pipe", "tone": "green"},
-      {"src": LG + "hubspot.png", "fit": "contain", "dim": 0, "label": "HubSpot", "t": "w:hub", "tone": "amber"}])),
+      {"logo": LG + "chips/pipedrive.png", "label": "Pipedrive", "t": "w:pipe", "tone": "green"},
+      {"logo": LG + "chips/hubspot.png", "label": "HubSpot", "t": "w:hub", "tone": "amber"}])),
   ("cost", M(layout="browser", src=PG + "clay.png", palette="green", t_zoom=0.3, cursor=False, sfx=False, **CUT,
         steps=[{"find": "500 data credits/mo", "t_hl": "w:credits", "zoom": 2.4}],
         callouts=[{"text": "≈ *$300–700* / mo", "t": "w:300", "pos": "top-left", "dur": 3.0, "style": "pill", "sfx": "cash"},

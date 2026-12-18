@@ -160,8 +160,8 @@ S = {
  "email-1": [
   SC(0, [ENV(1, "The reason", "Day 1", 170, 330, t=0.1, rot=-5, w=380, h=460),
          T("One job:|give them a|*reason to reply.*", 700, 270, size=135, t="w:give", w=1150)], tr="zoomin"),
-  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("← about THEM (from your list)", 1150, 380, size=58, t=10.4, color=RED, anim="up", w=700),
-                                           MARK(1075, 680, 445, 28, t=19.6), MARK(250, 732, 120, 28, t=19.9)]),
+  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("← about THEM (from your list)", 1370, 400, size=50, t=10.4, color=RED, anim="up", w=700),
+                                           MARK(1100, 680, 440, 28, t=19.6), MARK(250, 732, 120, 28, t=19.9)]),
   SC("that's#2", [CNT(0, 61, 180, 150, t=0, size=230, d=0.9, suffix=" words"), H("(the limit: under 80)", 190, 400, size=80, t="w:under", anim="up"),
                   *[x for i, (lab, cue) in enumerate([("links", "links"), ("attachments", "attachments"), ("logo", "logo")])
                     for x in (CROSS((180, 640, 1260)[i], 580, t="w:" + cue, s=110), T(lab, (320, 780, 1400)[i], 585, size=90, t="w:" + cue, sync=False, w=460))],
@@ -176,7 +176,7 @@ S = {
          T("Not because they ~hated~ it.", y=520, size=110, t="w:not"),
          N("They're busy.|It slid down the inbox.", 1150, 700, w=600, t="w:busy", tone="blue", rot=3, size=62)]),
   SC("therefore", [ENV(2, "The nudge", "Day 3", 170, 300, t=0.1, rot=-4, w=380, h=460), T("Day 3.|Same *thread.*", 700, 330, size=170, t="w:day", w=1100, sync=False, stag=0.25)], tr="zoomin"),
-  REC("in#1", "email2", ov=[CIRC(325, 78, 330, 52, t=0.6), MARK(1030, 452, 595, 28, t="w:tested"),
+  REC("in#1", "email2", ov=[CIRC(320, 76, 370, 54, t=0.6), MARK(1030, 452, 595, 28, t="w:tested"),
                              N("one NEW piece of value", 1260, 740, w=520, t="w:far", rot=-3, size=60)]),
   SC("short", [N("Short.", 170, 200, w=380, t=0, rot=-4, size=100), N("One new piece of value.", 650, 220, w=600, t="w:piece", tone="green", rot=2, size=80),
                T("No guilt trip. *Ever.*", y=520, size=120, t="w:no#1", mk="pink"),
@@ -185,7 +185,7 @@ S = {
  "email-3": [
   SC(0, [ENV(3, "The proof", "Day 7", 170, 300, t=0.1, rot=-4, w=380, h=460), T("*Show* them.|Don't tell them.", 700, 330, size=160, t="w:show", w=1150)], tr="zoomin"),
   PIC("for", "assets/pages/report.png", ov=[TAG("The sample report Sam attaches", 40, 1000, t=0.3, color=INK, size=22, chip=True),
-                                            *[CHECK(1300, 230 + i * 115, t=f"w:{'three' if i == 0 else 'green'}", s=90) for i in range(1)],
+                                            CHECK(1290, 240, t="w:three", s=80), CHECK(1290, 355, t="w:three", s=80), CHECK(1290, 470, t="w:green", s=80),
                                             CIRC(600, 575, 720, 120, t="w:red"), MARK(650, 736, 600, 30, t="w:fix")], kenburns=True),
   REC("hi#1", "email3", **{"in": 1.2}, ov=[MARK(830, 452, 740, 28, t="w:disguise")]),
   SC("if#1", [T("Got a real client result?", y=140, size=110),
@@ -198,7 +198,7 @@ S = {
          T("Maybe it's not the ~offer.~", y=150, size=120, t="w:maybe#1"),
          N("Maybe Priya isn't|the right person", 1270, 520, w=520, t="w:priya", tone="pink", rot=4, size=66)]),
   SC("so", [ENV(4, "New door", "Day 12", 170, 300, t=0.1, rot=-4, w=380, h=460), T("Open a|*different door.*", 700, 330, size=170, t="w:opens", w=1150)], tr="zoomin"),
-  REC("hi", "email4", ov=[MARK(440, 452, 760, 28, t="w:computers")]),
+  REC("hi", "email4", ov=[MARK(405, 452, 790, 28, t="w:computers")]),
   SC("this#2", [STAMP("Gold", 760, 140, t=0, rot=-8, size=130, tone="green"),
               N("easy to answer", 170, 520, w=470, t="w:easy", rot=-4, size=76), N("not pushy", 730, 560, w=420, t="w:pushy", tone="blue", rot=2, size=76),
               N("gets you a name & a warm intro", 1230, 520, w=540, t="w:name", tone="green", rot=-2, size=70)]),
@@ -232,7 +232,7 @@ S = {
                H("who you are · your address · an easy opt-out = the honest minimum", 170, 760, size=58, t="w:honest", anim="up", w=1600)]),
  ],
  "replies": [
-  REC(0, "inbox_reply", ov=[CIRC(1210, 300, 620, 170, t="w:sure"), STAMP("A reply!", 1380, 600, t="w:reply", rot=-8, size=70, tone="green")]),
+  REC(0, "inbox_reply", ov=[CIRC(540, 235, 1200, 160, t="w:sure"), STAMP("A reply!", 1380, 600, t="w:reply", rot=-8, size=70, tone="green")]),
   SC("this", [T("This is where most people|*lose* the client.", y=150, size=120, mk="pink"),
               T("They answer the *next day.*", y=560, size=120, t="w:they#2", mk="pink")]),
   SC("answer#2", [T("Minutes.|Not ~hours.~", y=230, size=200, wanim="pop")], push=0.08),

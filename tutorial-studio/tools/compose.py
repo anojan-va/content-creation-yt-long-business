@@ -573,7 +573,7 @@ def main():
         pi, vi, v, d, vst, t_abs, pe, tail = f["pi"], f["vi"], f["v"], f["d"], f["vst"], f["t"], f["pe"], f["tail"]
         typ = v.get("type", "clip")
         key_src = []
-        srcs = [v.get("src")] + [it.get("src") for it in v.get("items", [])] + [(v.get("odd") or {}).get("src")]
+        srcs = [v.get("src")] + [it.get("src") for it in v.get("items", [])] + [(v.get("odd") or {}).get("src")] + [c.get("anim") for c in v.get("callouts") or []]
         for s_ in srcs:
             if s_ and os.path.exists(os.path.join(P, s_)):
                 key_src.append(os.path.getmtime(os.path.join(P, s_)))

@@ -1,0 +1,62 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 63.1
+  },
+  {
+    "section": "offer",
+    "start": 63.1,
+    "dur": 61.01
+  },
+  {
+    "section": "list",
+    "start": 124.11,
+    "dur": 66.81
+  },
+  {
+    "section": "email-1",
+    "start": 190.92,
+    "dur": 53.33
+  },
+  {
+    "section": "email-2",
+    "start": 244.25,
+    "dur": 34.81
+  },
+  {
+    "section": "email-3",
+    "start": 279.06,
+    "dur": 40.55
+  },
+  {
+    "section": "email-4",
+    "start": 319.61,
+    "dur": 31.13
+  },
+  {
+    "section": "email-5",
+    "start": 350.74,
+    "dur": 38.35
+  },
+  {
+    "section": "send",
+    "start": 389.09,
+    "dur": 36.35
+  },
+  {
+    "section": "replies",
+    "start": 425.44,
+    "dur": 26.95
+  },
+  {
+    "section": "results",
+    "start": 452.39,
+    "dur": 33.27
+  },
+  {
+    "section": "recap",
+    "start": 485.66,
+    "dur": 37.95
+  }
+]

@@ -40,3 +40,4 @@ tutorial-studio/showcase/ext/
 tutorial-studio/showcase/**/*.mp4
 tutorial-studio/showcase/physics/bundle.js
 tutorial-studio/showcase/manim/media/
+tutorial-studio/projects/*/assets/scenes/*.hash

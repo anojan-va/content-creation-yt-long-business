@@ -1,76 +1,2340 @@
 {
-  "title": "The 4 Cold Email Stacks That Still Work in 2027",
-  "voice": {
-    "provider": "kokoro",
-    "voice": "am_michael",
-    "speed": 1.0
-  },
-  "captions": {
-    "enabled": false
-  },
-  "music": {
+ "title": "The 4 Cold Email Stacks That Still Work in 2027",
+ "voice": {
+  "provider": "recorded",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "captions": {
+  "enabled": true,
+  "size": 60
+ },
+ "music": {
+  "mood": "calm",
+  "intensity": 0.35,
+  "volume_db": -24,
+  "sections": {
+   "hook": {
+    "mood": "tension",
+    "intensity": 0.45
+   },
+   "layers": {
+    "mood": "mystery",
+    "intensity": 0.4
+   },
+   "rules": {
+    "mood": "dark",
+    "intensity": 0.35
+   },
+   "starter": {
     "mood": "hopeful",
-    "intensity": 0.35,
-    "volume_db": -26
+    "intensity": 0.4
+   },
+   "interrupt": {
+    "mood": "tension",
+    "intensity": 0.4
+   },
+   "signal": {
+    "mood": "wonder",
+    "intensity": 0.4
+   },
+   "agency": {
+    "mood": "action",
+    "intensity": 0.4
+   },
+   "autopilot": {
+    "mood": "playful",
+    "intensity": 0.35
+   },
+   "missing": {
+    "mood": "epic",
+    "intensity": 0.4
+   },
+   "recap": {
+    "mood": "triumph",
+    "intensity": 0.4
+   }
   },
-  "sfx": true,
-  "brand": {
-    "accent": "#FFD400",
-    "accent2": "#22C55E",
-    "channel": "YOUR CHANNEL"
-  },
-  "timeline": [
-    {
-      "section": "hook",
-      "visuals": [
-        {
-          "type": "card",
-          "style": "title",
-          "text": "THE 4 COLD EMAIL STACKS THAT STILL WORK IN 2027",
-          "sub": "FREE METHOD"
-        }
-      ]
-    },
-    {
-      "section": "proof",
-      "visuals": [
-        {
-          "type": "card",
-          "style": "chapter",
-          "text": "Why this niche works"
-        }
-      ]
-    },
-    {
-      "section": "step1",
-      "visuals": [
-        {
-          "type": "card",
-          "style": "chapter",
-          "text": "Step 1"
-        }
-      ]
-    },
-    {
-      "section": "result",
-      "visuals": [
-        {
-          "type": "card",
-          "style": "chapter",
-          "text": "The result"
-        }
-      ]
-    },
-    {
-      "section": "cta",
-      "visuals": [
-        {
-          "type": "card",
-          "style": "cta",
-          "text": "FREE SKILL IN THE DESCRIPTION",
-          "sub": "Subscribe for part 2"
-        }
-      ]
-    }
+  "drops": [
+   {
+    "section": "hook",
+    "at": 0,
+    "lead": 0,
+    "dur": 3.6
+   },
+   {
+    "section": "missing",
+    "at": "w:not",
+    "lead": 0.5,
+    "dur": 1.6
+   }
   ]
+ },
+ "sfx": true,
+ "brand": {
+  "accent": "#4F8CFF",
+  "accent2": "#22D3A6",
+  "channel": ""
+ },
+ "timeline": [
+  {
+   "section": "hook",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Most cold emailers\nhaven't *noticed* this",
+     "palette": "dark",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "fx": {
+      "punch": [
+       "w:noticed"
+      ]
+     },
+     "dur": 3.73
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Bad email → *spam folder*",
+     "sub": "Annoying. Survivable.",
+     "palette": "blue",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 6.22
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Tweak the subject line.\nTry *again.*",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 2.74
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "That era is *over.*",
+     "palette": "red",
+     "sync": true,
+     "style": "strike",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:over"
+      ]
+     },
+     "dur": 1.74
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/google_guide.png",
+     "palette": "dark",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Messages that aren’t authenticated with these methods might be marked as spam or rejected with a 5.7.26 error.",
+       "t_hl": "w:reject",
+       "zoom": 1.7
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Google · Email sender guidelines",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 6.86
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "enter": "ontime",
+     "panels": [
+      {
+       "big": "SPAM",
+       "big_size": 200,
+       "label": "What used to happen",
+       "t": "w:spam",
+       "tone": "amber"
+      },
+      {
+       "big": "REJECTED",
+       "big_size": 170,
+       "label": "What happens now",
+       "t": "w:rejected",
+       "tone": "red"
+      }
+     ],
+     "fx": {
+      "punch": [
+       "w:rejected"
+      ],
+      "flash": [
+       "w:rejected"
+      ]
+     },
+     "dur": 2.76
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/msft.png",
+     "palette": "red",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "550; 5.7.515 Access denied",
+       "t_hl": "w:ignored",
+       "zoom": 2.6
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Microsoft · Outlook sender requirements",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 2.64
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "srcs": [
+      "assets/logos/chips/instantly.png",
+      "assets/logos/chips/smartlead.png",
+      "assets/logos/chips/apollo.png",
+      "assets/logos/chips/clay.png",
+      "assets/logos/chips/emailbison.png",
+      "assets/logos/chips/plusvibe.png",
+      "assets/logos/chips/millionverifier.png",
+      "assets/logos/chips/hubspot.png",
+      "assets/logos/chips/pipedrive.png",
+      "assets/logos/chips/workspace.png",
+      "assets/logos/chips/outlook.png",
+      "assets/logos/chips/gmail.png"
+     ],
+     "tile_aspect": 3.2,
+     "cols": 4,
+     "rows": 3,
+     "intro": "grid",
+     "copy": false,
+     "palette": "blue",
+     "title": "The best cold email *tool?*",
+     "captions": false,
+     "sfx": [
+      "whoosh"
+     ],
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Wrong *question*",
+       "t": "w:wrong",
+       "pos": "center",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": "buzz"
+      }
+     ],
+     "dur": 7.04
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "What's the best *stack?*",
+     "palette": "dark",
+     "sync": true,
+     "style": "pop",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:stack"
+      ]
+     },
+     "dur": 2.54
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "One tool won't save you.\nThe wrong *combination* will.",
+     "palette": "red",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "shake": [
+       "w:kill"
+      ]
+     },
+     "dur": 4.4
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "header": {
+      "text": "*4* complete stacks",
+      "t": 0.1
+     },
+     "panels": [
+      {
+       "big": "01",
+       "big_size": 190,
+       "label": "Starter",
+       "sub": "≈ a gym membership",
+       "t": "w:gym",
+       "tone": "blue"
+      },
+      {
+       "big": "02",
+       "big_size": 190,
+       "label": "Signal",
+       "sub": "more replies",
+       "t": "w:another",
+       "tone": "green"
+      },
+      {
+       "big": "03",
+       "big_size": 190,
+       "label": "Agency Machine",
+       "sub": "10,000 emails a day",
+       "t": "w:machine",
+       "tone": "amber"
+      },
+      {
+       "big": "04",
+       "big_size": 190,
+       "label": "Autopilot",
+       "sub": "with a warning",
+       "t": "w:day",
+       "tone": "red"
+      }
+     ],
+     "dur": 11.24
+    },
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "Stay for the *missing layer*",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "width": 1100,
+     "blocks": [
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": 0.1,
+       "logos": []
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": 0.2,
+       "logos": []
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": 0.3,
+       "logos": []
+      },
+      {
+       "text": "Sender",
+       "sub": "sends · rotates · follows up",
+       "tone": "white",
+       "t": 0.4,
+       "logos": []
+      },
+      {
+       "text": "Brain",
+       "sub": "signals · enrichment · personalization",
+       "tone": "red",
+       "t": 0.5,
+       "logos": []
+      }
+     ],
+     "crown": {
+      "text": "? ? ?",
+      "sub": "costs nothing",
+      "t": "w:missing"
+     },
+     "callouts": [
+      {
+       "text": "Why great tools book *zero calls*",
+       "t": "w:zero",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "layers",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Think in *layers*",
+     "sub": "10 seconds · every tool choice gets obvious",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "dur": 6.21
+    },
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "Every stack has *5 layers*",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "blocks": [
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": "w:inboxes",
+       "logos": []
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": "w:data",
+       "logos": []
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": "w:verification",
+       "logos": []
+      },
+      {
+       "text": "Sender",
+       "sub": "sends · rotates · follows up",
+       "tone": "white",
+       "t": "w:sender",
+       "logos": []
+      },
+      {
+       "text": "Brain",
+       "sub": "signals · enrichment · personalization",
+       "tone": "red",
+       "t": "w:brain",
+       "logos": []
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Why this person? *Why now?*",
+       "t": "w:why",
+       "pos": "top-right",
+       "dur": 3.0,
+       "style": "pill",
+       "sfx": "pop"
+      }
+     ],
+     "dur": 26.72
+    },
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "How most people *build it*",
+     "palette": "red",
+     "sfx": false,
+     "tr": "cut",
+     "width": 1100,
+     "blocks": [
+      {
+       "text": "Sender",
+       "sub": "sends · rotates · follows up",
+       "tone": "white",
+       "t": 0.15,
+       "logos": []
+      },
+      {
+       "text": "Brain",
+       "sub": "signals · enrichment · personalization",
+       "tone": "red",
+       "t": 0.27,
+       "logos": []
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": 0.39,
+       "logos": []
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": 0.51,
+       "logos": []
+      },
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": 0.63,
+       "logos": []
+      }
+     ],
+     "fall": {
+      "t": "w:lands"
+     },
+     "callouts": [
+      {
+       "text": "Layer 4 *first*",
+       "t": "w:layer",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "Shiny *dashboard*",
+       "t": "w:shiny",
+       "pos": "top-left",
+       "dur": 2.0,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.3
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Build from the *bottom up.*",
+     "sub": "Inboxes first. Always.",
+     "palette": "green",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:always"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "rules",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "The 2027 *ground rules*",
+     "sub": "screenshot this part",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": [
+      "flash"
+     ],
+     "fx": {
+      "flash": [
+       "w:screenshot"
+      ]
+     },
+     "dur": 6.31
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "enter": "ontime",
+     "panels": [
+      {
+       "big": "MAIN DOMAIN",
+       "big_size": 120,
+       "label": "your invoices · your team",
+       "t": "w:main",
+       "tone": "red",
+       "stamp": {
+        "text": "NEVER",
+        "t": "w:domain",
+        "tone": "red"
+       }
+      },
+      {
+       "big": "LOOK-ALIKES",
+       "big_size": 120,
+       "label": "separate sending domains",
+       "sub": "e.g. tryacme.com · getacme.io",
+       "t": "w:separate",
+       "tone": "green",
+       "stamp": {
+        "text": "COLD EMAIL",
+        "t": "w:burned",
+        "tone": "green"
+       }
+      }
+     ],
+     "dur": 9.28
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/google_guide.png",
+     "palette": "blue",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Bulk senders: SPF, DKIM, and DMARC",
+       "t_hl": "w:dmarc",
+       "zoom": 2.6
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Google · Email sender guidelines",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 6.4
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/msft.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "For domains sending over 5,000 emails per day, Outlook will soon require compliance with SPF, DKIM, DMARC.",
+       "t_hl": "w:yahoo",
+       "zoom": 1.7
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Microsoft · April 2025 announcement",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 4.5
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/google_guide.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Important: If you send more than 5,000 message per day, your marketing and subscribed messages must support one-click unsubscribe.",
+       "t_hl": "w:header",
+       "zoom": 1.6
+      }
+     ],
+     "callouts": [
+      {
+       "text": "\"Reply STOP\" isn't *enough*",
+       "t": "w:stop",
+       "pos": "top-right",
+       "dur": 2.4,
+       "style": "pill",
+       "sfx": "pop"
+      }
+     ],
+     "dur": 6.56
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 30,
+     "prefix": "20–",
+     "unit": "EMAILS PER INBOX / DAY",
+     "sub": "the safe number",
+     "palette": "green",
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Google's ceiling is *far higher*",
+       "t": "w:far",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "That's the *trap*",
+       "t": "w:trap",
+       "pos": "bottom",
+       "dur": 2.2,
+       "style": "big",
+       "sfx": "dun_dun"
+      }
+     ],
+     "dur": 8.3
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/yahoo.png",
+     "palette": "red",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Keep your spam rate below 0.3%",
+       "t_hl": "w:complaints",
+       "zoom": 2.8
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Yahoo Sender Hub · best practices",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 4.48
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Verify *every list.*\nEvery time.",
+     "sub": "people change jobs constantly",
+     "palette": "blue",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 6.7
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "STACKS.",
+     "palette": "dark",
+     "sync": true,
+     "style": "pop",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:stacks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "starter",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Stack *#1*\nThe Starter Stack",
+     "sub": "solo founder · freelancer · small team",
+     "palette": "blue",
+     "sync": true,
+     "style": "up",
+     "sfx": [
+      "whoosh"
+     ],
+     "callouts": [
+      {
+       "text": "Meetings. *Not volume.*",
+       "t": "w:not",
+       "pos": "bottom",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 10.21
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "enter": "ontime",
+     "header": {
+      "text": "Layer 1 · *Inboxes*",
+      "t": 0.05
+     },
+     "panels": [
+      {
+       "src": "assets/logos/chips/workspace.png",
+       "fit": "contain",
+       "pos": "50% 40%",
+       "dim": 0,
+       "label": "3 domains",
+       "sub": "2–3 inboxes on each",
+       "t": "w:google",
+       "tone": "blue"
+      },
+      {
+       "src": "assets/logos/chips/outlook.png",
+       "fit": "contain",
+       "pos": "50% 40%",
+       "dim": 0,
+       "label": "or Microsoft",
+       "sub": "2–3 inboxes on each",
+       "t": "w:microsoft",
+       "tone": "blue"
+      }
+     ],
+     "dur": 6.3
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pages/workspace.png",
+     "move": "push",
+     "fit": "cover",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Google Workspace · retail pricing",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Reseller: *a few dollars* per inbox",
+       "t": "w:few",
+       "pos": "top-right",
+       "dur": 3.0,
+       "style": "pill",
+       "sfx": "pop"
+      }
+     ],
+     "dur": 6.62
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 200,
+     "prefix": "150–",
+     "unit": "EMAILS / DAY",
+     "sub": "once warmed up · more than enough",
+     "palette": "green",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 6.02
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/apollo.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "$49",
+       "t": "w:paid",
+       "zoom": 2.4
+      },
+      {
+       "find": "Advanced Filters",
+       "t": "w:filters",
+       "zoom": 2.2
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Layer 2 · *Data*",
+       "t": 0.2,
+       "pos": "top-left",
+       "dur": 2.4,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Title · industry · *company size*",
+       "t": "w:title",
+       "pos": "top-right",
+       "dur": 3.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.18
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pages/millionverifier.png",
+     "move": "pull",
+     "fit": "cover",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Layer 3 · *Verification*",
+       "t": 0.2,
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Pay as you go",
+       "t": "w:pays",
+       "pos": "top-right",
+       "dur": 1.8,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "*Not* optional",
+       "t": "w:optional",
+       "pos": "center",
+       "dur": 1.2,
+       "style": "big",
+       "sfx": "hit"
+      }
+     ],
+     "dur": 7.42
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "angle",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/pages/instantly.png",
+       "pos": "50% 8%",
+       "dim": 0.15,
+       "label": "Instantly",
+       "t": "w:instantly",
+       "tone": "blue"
+      },
+      {
+       "src": "assets/pages/smartlead.png",
+       "pos": "50% 8%",
+       "dim": 0.15,
+       "label": "Smartlead",
+       "t": "w:smart",
+       "tone": "green"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Warmup · rotation · *no per-inbox fees*",
+       "t": "w:warm",
+       "pos": "bottom",
+       "dur": 3.6,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 8.36
+    },
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "Starter Stack · *≈ $150–250 / mo*",
+     "palette": "blue",
+     "sfx": [
+      "cash"
+     ],
+     "tr": "cut",
+     "width": 1300,
+     "blocks": [
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": 0.1,
+       "logos": [
+        "assets/logos/chips/workspace.png",
+        "assets/logos/chips/outlook.png"
+       ]
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": 0.25,
+       "logos": [
+        "assets/logos/chips/apollo.png"
+       ]
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": 0.4,
+       "logos": [
+        "assets/logos/chips/millionverifier.png"
+       ]
+      },
+      {
+       "text": "Sender",
+       "sub": "sends · rotates · follows up",
+       "tone": "white",
+       "t": 0.55,
+       "logos": [
+        "assets/logos/chips/instantly.png",
+        "assets/logos/chips/smartlead.png"
+       ]
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Live prices · *in the description*",
+       "t": "w:depending",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 5.76
+    },
+    {
+     "type": "motion",
+     "layout": "compare",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "left": {
+      "title": "Instantly",
+      "tone": "blue",
+      "icon": "check",
+      "items": [
+       {
+        "text": "The easier one",
+        "t": "w:easier"
+       },
+       {
+        "text": "Fast to set up",
+        "t": "w:fast"
+       },
+       {
+        "text": "Deliverability testing built in",
+        "t": "w:testing"
+       }
+      ]
+     },
+     "right": {
+      "title": "Smartlead",
+      "tone": "green",
+      "icon": "check",
+      "items": [
+       {
+        "text": "More control",
+        "t": "w:control"
+       },
+       {
+        "text": "For tinkerers",
+        "t": "w:tinkering"
+       },
+       {
+        "text": "Lots of clients",
+        "t": "w:clients"
+       }
+      ]
+     },
+     "callouts": [
+      {
+       "text": "My *frank* take",
+       "t": 0.2,
+       "pos": "top",
+       "dur": 2.2,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 16.68
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Pick the one you'll\nactually *log into.*",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 3.26
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "Skip at this level",
+     "palette": "red",
+     "sfx": false,
+     "tr": "cut",
+     "items": [
+      {
+       "text": "Lifetime deals",
+       "t": "w:lifetime",
+       "icon": "x"
+      },
+      {
+       "text": "$9 senders",
+       "t": "w:senders",
+       "icon": "x"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Cheap infrastructure → *you* pay",
+       "t": "w:pays",
+       "pos": "bottom",
+       "dur": 2.2,
+       "style": "pill",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "interrupt",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Reply rate\nunder *1%?*",
+     "palette": "dark",
+     "sync": true,
+     "style": "pop",
+     "sfx": [
+      "dun_dun"
+     ],
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:1"
+      ]
+     },
+     "dur": 5.79
+    },
+    {
+     "type": "motion",
+     "layout": "compare",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "left": {
+      "title": "Better tool",
+      "tone": "red",
+      "icon": "x",
+      "items": [
+       {
+        "text": "Almost never fixes it",
+        "t": 0.1
+       }
+      ]
+     },
+     "right": {
+      "title": "Better targeting",
+      "tone": "green",
+      "icon": "check",
+      "items": [
+       {
+        "text": "Does",
+        "t": "w:does"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "signal",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Stack *#2*\nThe Signal Stack",
+     "sub": "replies, not just sends",
+     "palette": "green",
+     "sync": true,
+     "style": "up",
+     "sfx": [
+      "whoosh"
+     ],
+     "dur": 6.07
+    },
+    {
+     "type": "motion",
+     "layout": "compare",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "left": {
+      "title": "Matches a filter",
+      "tone": "red",
+      "icon": "x",
+      "items": [
+       {
+        "text": "Title · industry · size",
+        "t": "w:filter"
+       }
+      ]
+     },
+     "right": {
+      "title": "Something *happened*",
+      "tone": "green",
+      "icon": "check",
+      "items": [
+       {
+        "text": "A trigger event",
+        "t": "w:happened"
+       }
+      ]
+     },
+     "dur": 5.64
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "Signals that give you a *reason*",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "cols": 2,
+     "items": [
+      {
+       "text": "Raised money",
+       "t": "w:raised",
+       "icon": "check"
+      },
+      {
+       "text": "Hiring salespeople",
+       "t": "w:hiring",
+       "icon": "check"
+      },
+      {
+       "text": "New sales leader",
+       "t": "w:leader",
+       "icon": "check"
+      },
+      {
+       "text": "Switched tools",
+       "t": "w:switched",
+       "icon": "check"
+      }
+     ],
+     "dur": 5.94
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "A real *reason*\nto reach out",
+     "sub": "the email almost writes itself",
+     "palette": "paper",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 4.34
+    },
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "Signal Stack · *same base, 2× size*",
+     "palette": "green",
+     "sfx": false,
+     "tr": "cut",
+     "width": 1300,
+     "blocks": [
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": 0.1,
+       "logos": [
+        "assets/logos/chips/workspace.png",
+        "assets/logos/chips/outlook.png"
+       ]
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": 0.25,
+       "logos": []
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": "w:verifier",
+       "logos": [
+        "assets/logos/chips/millionverifier.png"
+       ]
+      }
+     ],
+     "dur": 8.02
+    },
+    {
+     "type": "motion",
+     "layout": "doc",
+     "title": "CATCH-ALL ADDRESSES",
+     "palette": "paper",
+     "sfx": false,
+     "tr": "cut",
+     "note": "Use a verifier that handles them",
+     "lines": [
+      {
+       "text": "The server won't confirm either way",
+       "t": "w:confirm",
+       "hl": false
+      },
+      {
+       "text": "Most people throw them out",
+       "t": "w:throw",
+       "hl": false
+      },
+      {
+       "text": "= a real chunk of a good list",
+       "t": "w:chunk",
+       "hl": true
+      }
+     ],
+     "dur": 6.58
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pages/clay.png",
+     "move": "push",
+     "fit": "cover",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Data + Brain = *Clay*",
+       "t": "w:clay",
+       "pos": "top-left",
+       "dur": 3.0,
+       "style": "tag",
+       "sfx": "pop"
+      },
+      {
+       "text": "Enrich from *several sources*",
+       "t": "w:enrich",
+       "pos": "top-right",
+       "dur": 2.6,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "Detect *signals*",
+       "t": "w:detect",
+       "pos": "bottom-left",
+       "dur": 1.8,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "AI writes *one relevant line*",
+       "t": "w:write",
+       "pos": "bottom-right",
+       "dur": 2.4,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 11.3
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "enter": "ontime",
+     "header": {
+      "text": "Clay sends · or *push to a sender*",
+      "t": 0.05
+     },
+     "panels": [
+      {
+       "src": "assets/logos/chips/clay.png",
+       "fit": "contain",
+       "dim": 0,
+       "label": "Clay sequencer",
+       "t": 0.15,
+       "tone": "white"
+      },
+      {
+       "src": "assets/logos/chips/instantly.png",
+       "fit": "contain",
+       "dim": 0,
+       "label": "Instantly",
+       "t": "w:instantly",
+       "tone": "blue"
+      },
+      {
+       "src": "assets/logos/chips/smartlead.png",
+       "fit": "contain",
+       "dim": 0,
+       "label": "Smartlead",
+       "t": "w:smart",
+       "tone": "green"
+      }
+     ],
+     "dur": 8.7
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "enter": "ontime",
+     "header": {
+      "text": "CRM · so replies *don't die*",
+      "t": 0.05
+     },
+     "panels": [
+      {
+       "src": "assets/logos/chips/pipedrive.png",
+       "fit": "contain",
+       "dim": 0,
+       "label": "Pipedrive",
+       "t": "w:pipe",
+       "tone": "green"
+      },
+      {
+       "src": "assets/logos/chips/hubspot.png",
+       "fit": "contain",
+       "dim": 0,
+       "label": "HubSpot",
+       "t": "w:hub",
+       "tone": "amber"
+      }
+     ],
+     "dur": 5.56
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/clay.png",
+     "palette": "green",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "500 data credits/mo",
+       "t_hl": "w:credits",
+       "zoom": 2.4
+      }
+     ],
+     "callouts": [
+      {
+       "text": "≈ *$300–700* / mo",
+       "t": "w:300",
+       "pos": "top-left",
+       "dur": 3.0,
+       "style": "pill",
+       "sfx": "cash"
+      },
+      {
+       "text": "Credits add up *fast*",
+       "t": "w:fast",
+       "pos": "top-right",
+       "dur": 2.2,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 9.2
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Not emails sent.\nEmails with a *real reason.*",
+     "palette": "gold",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "section": "agency",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Stack *#3*\nThe Agency Machine",
+     "sub": "volume · many clients",
+     "palette": "red",
+     "sync": true,
+     "style": "up",
+     "sfx": [
+      "whoosh"
+     ],
+     "dur": 9.91
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "The math changes\n*everything.*",
+     "sub": "watch",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 1.78
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 10000,
+     "unit": "EMAILS / DAY",
+     "sub": "the goal",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 2.6
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 400,
+     "unit": "INBOXES",
+     "sub": "10,000 ÷ 25 per inbox",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:400"
+      ]
+     },
+     "dur": 3.44
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 1400,
+     "prefix": "$",
+     "unit": "PER MONTH",
+     "sub": "400 × ~$3.50 · just for inboxes",
+     "palette": "red",
+     "sfx": [
+      "cash"
+     ],
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Before *software*",
+       "t": "w:software",
+       "pos": "top-left",
+       "dur": 1.8,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "Before *data*",
+       "t": "w:data",
+       "pos": "top-right",
+       "dur": 1.4,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 10.0
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Choose your sender by\n*sub-accounts* & *cost per email*",
+     "palette": "dark",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 4.62
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/bison.png",
+     "palette": "blue",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "$599",
+       "t": "w:bison",
+       "zoom": 2.4
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Unlimited *client workspaces*",
+       "t": "w:unlimited",
+       "pos": "top-right",
+       "dur": 2.6,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.8
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/plusvibe.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "PlusVibe costs $37 a month for 25,000 emails, $77 for 150,000 and from $497 for 500,000+.",
+       "t_hl": "w:600",
+       "zoom": 1.8
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Pricey solo · *cheap per email*",
+       "t": "w:cheap",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 6.52
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "Agency *data* mix",
+     "palette": "green",
+     "sfx": false,
+     "tr": "cut",
+     "items": [
+      {
+       "text": "Several databases",
+       "t": "w:databases",
+       "icon": "num"
+      },
+      {
+       "text": "Clay · API lead sources",
+       "t": "w:api",
+       "icon": "num"
+      },
+      {
+       "text": "Own lists (local businesses from maps)",
+       "t": "w:build",
+       "icon": "num"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Fewer cold emails than the *LinkedIn crowd*",
+       "t": "w:linkedin",
+       "pos": "bottom",
+       "dur": 2.4,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 15.08
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 3,
+     "suffix": "%",
+     "unit": "BOUNCE RATE",
+     "sub": "at this volume: not a stat",
+     "palette": "red",
+     "embers": true,
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "flash": [
+       "w:fire"
+      ],
+      "shake": [
+       "w:fire"
+      ]
+     },
+     "callouts": [
+      {
+       "text": "It's a *fire*",
+       "t": "w:fire",
+       "pos": "bottom",
+       "dur": 1.4,
+       "style": "big",
+       "sfx": "fire_crackle"
+      }
+     ],
+     "dur": 7.28
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "One sloppy client\nburns *shared infrastructure*",
+     "palette": "red",
+     "sync": true,
+     "style": "strike",
+     "sfx": false,
+     "tr": "cut",
+     "embers": true,
+     "dur": 4.32
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "enter": "ontime",
+     "panels": [
+      {
+       "big": "CLIENT A",
+       "big_size": 110,
+       "label": "own domains",
+       "t": "w:every",
+       "tone": "blue"
+      },
+      {
+       "big": "CLIENT B",
+       "big_size": 110,
+       "label": "own domains",
+       "t": "w:client",
+       "tone": "green"
+      },
+      {
+       "big": "CLIENT C",
+       "big_size": 110,
+       "label": "own domains",
+       "t": "w:separate",
+       "tone": "amber",
+       "stamp": {
+        "text": "ALWAYS",
+        "t": "w:always",
+        "tone": "green"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "autopilot",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Stack *#4*\nThe Autopilot Stack",
+     "sub": "AI sales reps",
+     "palette": "purple",
+     "sync": true,
+     "style": "up",
+     "sfx": [
+      "whoosh"
+     ],
+     "dur": 7.31
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "The *pitch*",
+     "palette": "purple",
+     "sfx": false,
+     "tr": "cut",
+     "cols": 2,
+     "items": [
+      {
+       "text": "Find leads",
+       "t": "w:find",
+       "icon": "check"
+      },
+      {
+       "text": "Write emails",
+       "t": "w:write",
+       "icon": "check"
+      },
+      {
+       "text": "Handle replies",
+       "t": "w:handle",
+       "icon": "check"
+      },
+      {
+       "text": "Book calls",
+       "t": "w:book",
+       "icon": "check"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "…go to the *beach*",
+       "t": "w:beach",
+       "pos": "bottom",
+       "dur": 1.4,
+       "style": "big",
+       "sfx": "record_scratch"
+      }
+     ],
+     "dur": 7.94
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "AI everywhere.\nExcept *judgment.*",
+     "palette": "dark",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:judgment"
+      ]
+     },
+     "dur": 5.72
+    },
+    {
+     "type": "motion",
+     "layout": "compare",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "left": {
+      "title": "AI: let it do",
+      "tone": "green",
+      "icon": "check",
+      "items": [
+       {
+        "text": "Clean names (no \"Hi JOHN\")",
+        "t": "w:cleans"
+       },
+       {
+        "text": "Sort replies",
+        "t": "w:sorts"
+       },
+       {
+        "text": "Draft first lines · score leads",
+        "t": "w:drafts"
+       }
+      ]
+     },
+     "right": {
+      "title": "Human jobs",
+      "tone": "amber",
+      "icon": "warn",
+      "items": [
+       {
+        "text": "Who to target",
+        "t": "w:target"
+       },
+       {
+        "text": "What to offer",
+        "t": "w:deciding"
+       },
+       {
+        "text": "Reading \"maybe next quarter\"",
+        "t": "w:quarter"
+       }
+      ]
+     },
+     "dur": 20.74
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "src": "assets/gfx/opener.png",
+     "cols": 6,
+     "rows": 4,
+     "t_clone": 0.6,
+     "intro": "clone",
+     "tile_aspect": 1.7777777777777777,
+     "palette": "red",
+     "title": "Sounds like *everyone else*",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Buyers can *smell it*",
+       "t": "w:smell",
+       "pos": "top-right",
+       "dur": 1.6,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "Seen *40×* this week",
+       "t": "w:40",
+       "pos": "center",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": "hit"
+      }
+     ],
+     "dur": 11.26
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "AI = the *assistant.*\nNot the boss.",
+     "palette": "green",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:boss"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "missing",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "tower",
+     "title": "The *missing* layer",
+     "palette": "dark",
+     "sfx": false,
+     "width": 1100,
+     "blocks": [
+      {
+       "text": "Inboxes",
+       "sub": "domains + mailboxes you send from",
+       "tone": "blue",
+       "t": 0.1,
+       "logos": []
+      },
+      {
+       "text": "Data",
+       "sub": "who you're emailing",
+       "tone": "green",
+       "t": 0.2,
+       "logos": []
+      },
+      {
+       "text": "Verification",
+       "sub": "do those addresses exist?",
+       "tone": "amber",
+       "t": 0.3,
+       "logos": []
+      },
+      {
+       "text": "Sender",
+       "sub": "sends · rotates · follows up",
+       "tone": "white",
+       "t": 0.4,
+       "logos": []
+      },
+      {
+       "text": "Brain",
+       "sub": "signals · enrichment · personalization",
+       "tone": "red",
+       "t": 0.5,
+       "logos": []
+      }
+     ],
+     "crown": {
+      "text": "The offer + the follow-up",
+      "t": "w:offer"
+     },
+     "dur": 9.97
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Perfect inboxes. Verified data.\nBeautiful *signals.*",
+     "palette": "blue",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 5.22
+    },
+    {
+     "type": "motion",
+     "layout": "doc",
+     "title": "YOUR OFFER",
+     "palette": "paper",
+     "sfx": false,
+     "tr": "cut",
+     "note": "",
+     "from": "\"Want to hop on a quick call to learn about our services?\"",
+     "to": "A free audit with a specific result",
+     "t_to": "w:audit",
+     "lines": [
+      {
+       "text": "Makes yes easy & low-risk",
+       "t": "w:easy",
+       "hl": true
+      },
+      {
+       "text": "A teardown of their actual funnel",
+       "t": "w:teardown",
+       "hl": false
+      },
+      {
+       "text": "Worth it even if they never buy",
+       "t": "w:never",
+       "hl": true
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Nobody *cares*",
+       "t": "w:nobody",
+       "pos": "top-right",
+       "dur": 1.2,
+       "style": "big",
+       "sfx": "buzz"
+      }
+     ],
+     "dur": 14.9
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "enter": "ontime",
+     "header": {
+      "text": "Part two · *speed*",
+      "t": 0.05
+     },
+     "panels": [
+      {
+       "value": 5,
+       "suffix": " MIN",
+       "label": "Reply answered",
+       "sub": "one conversation",
+       "t": "w:five",
+       "tone": "green"
+      },
+      {
+       "big": "NEXT DAY",
+       "big_size": 140,
+       "label": "Reply answered",
+       "sub": "a different one",
+       "t": "w:next",
+       "tone": "red"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Most stacks just *sit there*",
+       "t": "w:sit",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 11.22
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Email opens the door.\nA *human* walks through it.",
+     "palette": "gold",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "+ a quick *phone call*",
+       "t": "w:phone",
+       "pos": "top-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": "phonering"
+      }
+     ],
+     "dur": 7.72
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Costs *$0.*",
+     "sub": "beats any tool upgrade",
+     "palette": "green",
+     "sync": true,
+     "style": "pop",
+     "sfx": [
+      "cash"
+     ],
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "recap",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "enter": "ontime",
+     "header": {
+      "text": "Which stack are *you?*",
+      "t": 0.05
+     },
+     "panels": [
+      {
+       "big": "STARTER",
+       "big_size": 84,
+       "label": "Lean · protect your domains",
+       "t": "w:starter",
+       "tone": "blue"
+      },
+      {
+       "big": "SIGNAL",
+       "big_size": 84,
+       "label": "Fewer, smarter emails",
+       "t": "w:signal",
+       "tone": "green"
+      },
+      {
+       "big": "AGENCY",
+       "big_size": 84,
+       "label": "Do the inbox math first",
+       "t": "w:agency",
+       "tone": "amber"
+      },
+      {
+       "big": "AUTOPILOT",
+       "big_size": 84,
+       "label": "AI assists · humans judge",
+       "t": "w:autopilot",
+       "tone": "red"
+      }
+     ],
+     "dur": 19.89
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Fix the *offer*\nbefore you blame the tool.",
+     "palette": "red",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 4.16
+    },
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "Current prices · *in the description*",
+     "palette": "blue",
+     "aspect": "16:10",
+     "stagger": 0.2,
+     "sfx": false,
+     "captions": false,
+     "tr": "cut",
+     "items": [
+      {
+       "src": "assets/pages/instantly.png",
+       "label": "Instantly"
+      },
+      {
+       "src": "assets/pages/smartlead.png",
+       "label": "Smartlead"
+      },
+      {
+       "src": "assets/pages/apollo.png",
+       "label": "Apollo"
+      },
+      {
+       "src": "assets/pages/clay.png",
+       "label": "Clay"
+      },
+      {
+       "src": "assets/pages/bison.png",
+       "label": "Email Bison"
+      }
+     ],
+     "dur": 3.58
+    },
+    {
+     "type": "motion",
+     "layout": "cta",
+     "text": "Which stack are you *running?*",
+     "sub": "Starter · Signal · Agency · Autopilot",
+     "t_click": "w:comment",
+     "sfx": false,
+     "tr": "cut",
+     "items": [
+      {
+       "src": "assets/logos/chips/instantly.png"
+      },
+      {
+       "src": "assets/logos/chips/clay.png"
+      },
+      {
+       "src": "assets/logos/chips/apollo.png"
+      }
+     ],
+     "dur": 4.76
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Next: the *5-email sequence*\nfor the Starter Stack",
+     "sub": "on screen now",
+     "palette": "blue",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "dur": 10,
+   "chapter": false,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Watch *next*",
+     "sub": "the 5-email sequence for the Starter Stack",
+     "palette": "dark",
+     "style": "up",
+     "sfx": false,
+     "captions": false
+    }
+   ]
+  }
+ ],
+ "grade": {
+  "grain": 3,
+  "vignette": true
+ }
 }

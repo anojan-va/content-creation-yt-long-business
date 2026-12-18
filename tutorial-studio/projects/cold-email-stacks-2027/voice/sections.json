@@ -1,0 +1,7737 @@
+[
+  {
+    "id": "hook",
+    "title": "Hook",
+    "text": "Here's something most people running cold email still haven't noticed. For years, a bad cold email just went to spam. Annoying, but you'd survive it. You'd tweak a subject line... and try again. That era is over. Deliverability teams are now reporting that Gmail and Yahoo reject a lot of non-compliant bulk mail right at the server. Not spam. Rejected. Your email doesn't even get the chance to be ignored. So when someone asks, \"what's the best cold email tool for twenty twenty-seven?\"... honestly? Wrong question. The real question is: what's the best stack. One tool won't save you. The wrong combination will quietly kill you. In the next ten minutes, I'm giving you four complete stacks. One costs about as much as a gym membership. Another is the machine agencies use to send ten thousand emails a day. And stay for the end... because almost every stack is missing one layer. It costs nothing, and it's usually why people with great tools still book zero calls.",
+    "source": "recording",
+    "dur": 60.49,
+    "words": [
+      {
+        "w": "Here's",
+        "s": 0.0,
+        "e": 0.42
+      },
+      {
+        "w": "something",
+        "s": 0.42,
+        "e": 0.6
+      },
+      {
+        "w": "most",
+        "s": 0.6,
+        "e": 0.88
+      },
+      {
+        "w": "people",
+        "s": 0.88,
+        "e": 1.16
+      },
+      {
+        "w": "running",
+        "s": 1.16,
+        "e": 1.48
+      },
+      {
+        "w": "cold",
+        "s": 1.48,
+        "e": 1.8
+      },
+      {
+        "w": "emails",
+        "s": 1.8,
+        "e": 2.1
+      },
+      {
+        "w": "still",
+        "s": 2.1,
+        "e": 2.44
+      },
+      {
+        "w": "haven't",
+        "s": 2.44,
+        "e": 2.74
+      },
+      {
+        "w": "noticed.",
+        "s": 2.74,
+        "e": 3.12
+      },
+      {
+        "w": "For",
+        "s": 3.88,
+        "e": 3.96
+      },
+      {
+        "w": "years,",
+        "s": 3.96,
+        "e": 4.38
+      },
+      {
+        "w": "a",
+        "s": 5.02,
+        "e": 5.18
+      },
+      {
+        "w": "bad",
+        "s": 5.18,
+        "e": 5.44
+      },
+      {
+        "w": "cold",
+        "s": 5.44,
+        "e": 5.66
+      },
+      {
+        "w": "email",
+        "s": 5.66,
+        "e": 6.02
+      },
+      {
+        "w": "just",
+        "s": 6.02,
+        "e": 6.28
+      },
+      {
+        "w": "went",
+        "s": 6.28,
+        "e": 6.44
+      },
+      {
+        "w": "to",
+        "s": 6.44,
+        "e": 6.6
+      },
+      {
+        "w": "spam.",
+        "s": 6.6,
+        "e": 6.82
+      },
+      {
+        "w": "Annoying",
+        "s": 7.8,
+        "e": 8.36
+      },
+      {
+        "w": "but",
+        "s": 8.36,
+        "e": 8.48
+      },
+      {
+        "w": "you'd",
+        "s": 8.48,
+        "e": 8.68
+      },
+      {
+        "w": "survive",
+        "s": 8.68,
+        "e": 8.94
+      },
+      {
+        "w": "it.",
+        "s": 8.94,
+        "e": 9.24
+      },
+      {
+        "w": "You'd",
+        "s": 9.86,
+        "e": 10.1
+      },
+      {
+        "w": "tweak",
+        "s": 10.1,
+        "e": 10.32
+      },
+      {
+        "w": "a",
+        "s": 10.32,
+        "e": 10.5
+      },
+      {
+        "w": "subject",
+        "s": 10.5,
+        "e": 10.72
+      },
+      {
+        "w": "line",
+        "s": 10.72,
+        "e": 11.08
+      },
+      {
+        "w": "and",
+        "s": 11.08,
+        "e": 11.66
+      },
+      {
+        "w": "try",
+        "s": 11.66,
+        "e": 11.9
+      },
+      {
+        "w": "again.",
+        "s": 11.9,
+        "e": 12.18
+      },
+      {
+        "w": "That",
+        "s": 12.84,
+        "e": 12.98
+      },
+      {
+        "w": "era",
+        "s": 12.98,
+        "e": 13.32
+      },
+      {
+        "w": "is",
+        "s": 13.32,
+        "e": 13.54
+      },
+      {
+        "w": "over.",
+        "s": 13.54,
+        "e": 13.78
+      },
+      {
+        "w": "Deliverability",
+        "s": 14.58,
+        "e": 15.14
+      },
+      {
+        "w": "teams",
+        "s": 15.14,
+        "e": 15.46
+      },
+      {
+        "w": "are",
+        "s": 15.46,
+        "e": 15.66
+      },
+      {
+        "w": "now",
+        "s": 15.66,
+        "e": 15.92
+      },
+      {
+        "w": "reporting",
+        "s": 15.92,
+        "e": 16.32
+      },
+      {
+        "w": "that",
+        "s": 16.32,
+        "e": 16.56
+      },
+      {
+        "w": "Gmail",
+        "s": 16.56,
+        "e": 16.86
+      },
+      {
+        "w": "and",
+        "s": 16.86,
+        "e": 17.2
+      },
+      {
+        "w": "Yahoo",
+        "s": 17.2,
+        "e": 17.48
+      },
+      {
+        "w": "reject",
+        "s": 17.48,
+        "e": 17.9
+      },
+      {
+        "w": "a",
+        "s": 17.9,
+        "e": 18.14
+      },
+      {
+        "w": "lot",
+        "s": 18.14,
+        "e": 18.36
+      },
+      {
+        "w": "of",
+        "s": 18.36,
+        "e": 18.48
+      },
+      {
+        "w": "non",
+        "s": 18.48,
+        "e": 18.7
+      },
+      {
+        "w": "-compliant",
+        "s": 18.7,
+        "e": 19.2
+      },
+      {
+        "w": "bulk",
+        "s": 19.2,
+        "e": 19.46
+      },
+      {
+        "w": "mail",
+        "s": 19.46,
+        "e": 19.78
+      },
+      {
+        "w": "right",
+        "s": 19.78,
+        "e": 20.18
+      },
+      {
+        "w": "at",
+        "s": 20.18,
+        "e": 20.4
+      },
+      {
+        "w": "the",
+        "s": 20.4,
+        "e": 20.5
+      },
+      {
+        "w": "server.",
+        "s": 20.5,
+        "e": 20.78
+      },
+      {
+        "w": "Not",
+        "s": 21.44,
+        "e": 21.94
+      },
+      {
+        "w": "spam.",
+        "s": 21.94,
+        "e": 22.2
+      },
+      {
+        "w": "Rejected.",
+        "s": 23.18,
+        "e": 23.74
+      },
+      {
+        "w": "Your",
+        "s": 24.2,
+        "e": 24.42
+      },
+      {
+        "w": "email",
+        "s": 24.42,
+        "e": 24.72
+      },
+      {
+        "w": "doesn't",
+        "s": 24.72,
+        "e": 25.02
+      },
+      {
+        "w": "even",
+        "s": 25.02,
+        "e": 25.18
+      },
+      {
+        "w": "get",
+        "s": 25.18,
+        "e": 25.34
+      },
+      {
+        "w": "the",
+        "s": 25.34,
+        "e": 25.48
+      },
+      {
+        "w": "chance",
+        "s": 25.48,
+        "e": 25.7
+      },
+      {
+        "w": "to",
+        "s": 25.7,
+        "e": 25.86
+      },
+      {
+        "w": "be",
+        "s": 25.86,
+        "e": 25.98
+      },
+      {
+        "w": "ignored.",
+        "s": 25.98,
+        "e": 26.22
+      },
+      {
+        "w": "So",
+        "s": 26.84,
+        "e": 27.06
+      },
+      {
+        "w": "when",
+        "s": 27.06,
+        "e": 27.18
+      },
+      {
+        "w": "someone",
+        "s": 27.18,
+        "e": 27.42
+      },
+      {
+        "w": "asks,",
+        "s": 27.42,
+        "e": 27.78
+      },
+      {
+        "w": "what's",
+        "s": 28.12,
+        "e": 28.38
+      },
+      {
+        "w": "the",
+        "s": 28.38,
+        "e": 28.48
+      },
+      {
+        "w": "best",
+        "s": 28.48,
+        "e": 28.7
+      },
+      {
+        "w": "cold",
+        "s": 28.7,
+        "e": 29.08
+      },
+      {
+        "w": "email",
+        "s": 29.08,
+        "e": 29.44
+      },
+      {
+        "w": "tool",
+        "s": 29.44,
+        "e": 29.78
+      },
+      {
+        "w": "for",
+        "s": 29.78,
+        "e": 30.04
+      },
+      {
+        "w": "2027?",
+        "s": 30.04,
+        "e": 30.7
+      },
+      {
+        "w": "Honestly?",
+        "s": 31.32,
+        "e": 31.84
+      },
+      {
+        "w": "Wrong",
+        "s": 32.5,
+        "e": 32.74
+      },
+      {
+        "w": "question.",
+        "s": 32.74,
+        "e": 33.12
+      },
+      {
+        "w": "The",
+        "s": 33.76,
+        "e": 33.88
+      },
+      {
+        "w": "real",
+        "s": 33.88,
+        "e": 34.08
+      },
+      {
+        "w": "question",
+        "s": 34.08,
+        "e": 34.38
+      },
+      {
+        "w": "is,",
+        "s": 34.38,
+        "e": 34.62
+      },
+      {
+        "w": "what's",
+        "s": 34.96,
+        "e": 35.26
+      },
+      {
+        "w": "the",
+        "s": 35.26,
+        "e": 35.38
+      },
+      {
+        "w": "best",
+        "s": 35.38,
+        "e": 35.56
+      },
+      {
+        "w": "stack?",
+        "s": 35.56,
+        "e": 35.84
+      },
+      {
+        "w": "One",
+        "s": 36.42,
+        "e": 36.64
+      },
+      {
+        "w": "tool",
+        "s": 36.64,
+        "e": 36.84
+      },
+      {
+        "w": "won't",
+        "s": 36.84,
+        "e": 37.16
+      },
+      {
+        "w": "save",
+        "s": 37.16,
+        "e": 37.38
+      },
+      {
+        "w": "you.",
+        "s": 37.38,
+        "e": 37.58
+      },
+      {
+        "w": "The",
+        "s": 38.2,
+        "e": 38.32
+      },
+      {
+        "w": "wrong",
+        "s": 38.32,
+        "e": 38.58
+      },
+      {
+        "w": "combination",
+        "s": 38.58,
+        "e": 39.1
+      },
+      {
+        "w": "will",
+        "s": 39.1,
+        "e": 39.34
+      },
+      {
+        "w": "quietly",
+        "s": 39.34,
+        "e": 39.78
+      },
+      {
+        "w": "kill",
+        "s": 39.78,
+        "e": 40.12
+      },
+      {
+        "w": "you.",
+        "s": 40.12,
+        "e": 40.28
+      },
+      {
+        "w": "In",
+        "s": 40.82,
+        "e": 40.96
+      },
+      {
+        "w": "the",
+        "s": 40.96,
+        "e": 41.04
+      },
+      {
+        "w": "next",
+        "s": 41.04,
+        "e": 41.18
+      },
+      {
+        "w": "10",
+        "s": 41.18,
+        "e": 41.42
+      },
+      {
+        "w": "minutes,",
+        "s": 41.42,
+        "e": 41.6
+      },
+      {
+        "w": "I'm",
+        "s": 41.94,
+        "e": 42.1
+      },
+      {
+        "w": "giving",
+        "s": 42.1,
+        "e": 42.26
+      },
+      {
+        "w": "you",
+        "s": 42.26,
+        "e": 42.46
+      },
+      {
+        "w": "four",
+        "s": 42.46,
+        "e": 42.8
+      },
+      {
+        "w": "complete",
+        "s": 42.8,
+        "e": 43.36
+      },
+      {
+        "w": "stacks.",
+        "s": 43.36,
+        "e": 43.78
+      },
+      {
+        "w": "One",
+        "s": 44.46,
+        "e": 44.78
+      },
+      {
+        "w": "costs",
+        "s": 44.78,
+        "e": 45.14
+      },
+      {
+        "w": "about",
+        "s": 45.14,
+        "e": 45.4
+      },
+      {
+        "w": "as",
+        "s": 45.4,
+        "e": 45.56
+      },
+      {
+        "w": "much",
+        "s": 45.56,
+        "e": 45.82
+      },
+      {
+        "w": "as",
+        "s": 45.82,
+        "e": 46.02
+      },
+      {
+        "w": "a",
+        "s": 46.02,
+        "e": 46.1
+      },
+      {
+        "w": "gym",
+        "s": 46.1,
+        "e": 46.3
+      },
+      {
+        "w": "membership.",
+        "s": 46.3,
+        "e": 46.54
+      },
+      {
+        "w": "Another",
+        "s": 47.14,
+        "e": 47.46
+      },
+      {
+        "w": "is",
+        "s": 47.46,
+        "e": 47.92
+      },
+      {
+        "w": "the",
+        "s": 47.92,
+        "e": 48.04
+      },
+      {
+        "w": "machine",
+        "s": 48.04,
+        "e": 48.32
+      },
+      {
+        "w": "agencies",
+        "s": 48.32,
+        "e": 48.82
+      },
+      {
+        "w": "use",
+        "s": 48.82,
+        "e": 49.18
+      },
+      {
+        "w": "to",
+        "s": 49.18,
+        "e": 49.38
+      },
+      {
+        "w": "send",
+        "s": 49.38,
+        "e": 49.62
+      },
+      {
+        "w": "10",
+        "s": 49.62,
+        "e": 50.0
+      },
+      {
+        "w": ",000",
+        "s": 50.0,
+        "e": 50.46
+      },
+      {
+        "w": "emails",
+        "s": 50.46,
+        "e": 50.88
+      },
+      {
+        "w": "a",
+        "s": 50.88,
+        "e": 51.12
+      },
+      {
+        "w": "day.",
+        "s": 51.12,
+        "e": 51.36
+      },
+      {
+        "w": "And",
+        "s": 51.86,
+        "e": 52.06
+      },
+      {
+        "w": "stay",
+        "s": 52.06,
+        "e": 52.28
+      },
+      {
+        "w": "for",
+        "s": 52.28,
+        "e": 52.44
+      },
+      {
+        "w": "the",
+        "s": 52.44,
+        "e": 52.6
+      },
+      {
+        "w": "end.",
+        "s": 52.6,
+        "e": 52.86
+      },
+      {
+        "w": "Because",
+        "s": 53.12,
+        "e": 53.34
+      },
+      {
+        "w": "almost",
+        "s": 53.34,
+        "e": 53.7
+      },
+      {
+        "w": "every",
+        "s": 53.7,
+        "e": 54.06
+      },
+      {
+        "w": "stack",
+        "s": 54.06,
+        "e": 54.36
+      },
+      {
+        "w": "is",
+        "s": 54.36,
+        "e": 54.56
+      },
+      {
+        "w": "missing",
+        "s": 54.56,
+        "e": 54.84
+      },
+      {
+        "w": "one",
+        "s": 54.84,
+        "e": 55.06
+      },
+      {
+        "w": "layer.",
+        "s": 55.06,
+        "e": 55.3
+      },
+      {
+        "w": "It",
+        "s": 55.68,
+        "e": 55.76
+      },
+      {
+        "w": "costs",
+        "s": 55.76,
+        "e": 56.04
+      },
+      {
+        "w": "nothing.",
+        "s": 56.04,
+        "e": 56.36
+      },
+      {
+        "w": "And",
+        "s": 56.64,
+        "e": 56.86
+      },
+      {
+        "w": "it's",
+        "s": 56.86,
+        "e": 57.02
+      },
+      {
+        "w": "usually",
+        "s": 57.02,
+        "e": 57.28
+      },
+      {
+        "w": "why",
+        "s": 57.28,
+        "e": 57.54
+      },
+      {
+        "w": "people",
+        "s": 57.54,
+        "e": 57.82
+      },
+      {
+        "w": "with",
+        "s": 57.82,
+        "e": 58.0
+      },
+      {
+        "w": "great",
+        "s": 58.0,
+        "e": 58.22
+      },
+      {
+        "w": "tools",
+        "s": 58.22,
+        "e": 58.56
+      },
+      {
+        "w": "still",
+        "s": 58.56,
+        "e": 58.96
+      },
+      {
+        "w": "book",
+        "s": 58.96,
+        "e": 59.18
+      },
+      {
+        "w": "zero",
+        "s": 59.18,
+        "e": 59.46
+      },
+      {
+        "w": "calls.",
+        "s": 59.46,
+        "e": 59.78
+      }
+    ],
+    "wav": "voice/hook.wav"
+  },
+  {
+    "id": "layers",
+    "title": "The 5 layers",
+    "text": "Before the stacks, give me ten seconds on how to think about this. It'll make every tool choice obvious. Every cold email stack has five layers. One: Inboxes. The domains and mailboxes you send from. Two: Data. Who you're emailing. Three: Verification. Making sure those addresses actually exist. Four: the Sender. The software that sends, rotates, and follows up. Five: the Brain. Signals, enrichment, personalization. The stuff that answers... why this person, why now? Most people buy layer four first. Shiny dashboard, nice onboarding. Then they wonder why nothing lands. That's backwards. Build from the bottom up. Inboxes first. Always.",
+    "source": "recording",
+    "dur": 44.38,
+    "words": [
+      {
+        "w": "Before",
+        "s": 0.0,
+        "e": 0.6
+      },
+      {
+        "w": "the",
+        "s": 0.6,
+        "e": 0.78
+      },
+      {
+        "w": "stacks,",
+        "s": 0.78,
+        "e": 1.08
+      },
+      {
+        "w": "give",
+        "s": 1.54,
+        "e": 1.76
+      },
+      {
+        "w": "me",
+        "s": 1.76,
+        "e": 1.94
+      },
+      {
+        "w": "10",
+        "s": 1.94,
+        "e": 2.2
+      },
+      {
+        "w": "seconds",
+        "s": 2.2,
+        "e": 2.54
+      },
+      {
+        "w": "on",
+        "s": 2.54,
+        "e": 2.72
+      },
+      {
+        "w": "how",
+        "s": 2.72,
+        "e": 2.88
+      },
+      {
+        "w": "to",
+        "s": 2.88,
+        "e": 2.96
+      },
+      {
+        "w": "think",
+        "s": 2.96,
+        "e": 3.14
+      },
+      {
+        "w": "about",
+        "s": 3.14,
+        "e": 3.36
+      },
+      {
+        "w": "this.",
+        "s": 3.36,
+        "e": 3.62
+      },
+      {
+        "w": "It'll",
+        "s": 4.02,
+        "e": 4.28
+      },
+      {
+        "w": "make",
+        "s": 4.28,
+        "e": 4.44
+      },
+      {
+        "w": "every",
+        "s": 4.44,
+        "e": 4.74
+      },
+      {
+        "w": "tool",
+        "s": 4.74,
+        "e": 4.96
+      },
+      {
+        "w": "choice",
+        "s": 4.96,
+        "e": 5.28
+      },
+      {
+        "w": "obvious.",
+        "s": 5.28,
+        "e": 5.68
+      },
+      {
+        "w": "Every",
+        "s": 6.36,
+        "e": 6.6
+      },
+      {
+        "w": "cold",
+        "s": 6.6,
+        "e": 6.84
+      },
+      {
+        "w": "email",
+        "s": 6.84,
+        "e": 7.02
+      },
+      {
+        "w": "stack",
+        "s": 7.02,
+        "e": 7.3
+      },
+      {
+        "w": "has",
+        "s": 7.3,
+        "e": 7.58
+      },
+      {
+        "w": "5",
+        "s": 7.58,
+        "e": 7.88
+      },
+      {
+        "w": "layers.",
+        "s": 7.88,
+        "e": 8.18
+      },
+      {
+        "w": "1.",
+        "s": 8.84,
+        "e": 9.04
+      },
+      {
+        "w": "Inboxes.",
+        "s": 9.8,
+        "e": 10.1
+      },
+      {
+        "w": "The",
+        "s": 10.4,
+        "e": 10.58
+      },
+      {
+        "w": "domains",
+        "s": 10.58,
+        "e": 10.94
+      },
+      {
+        "w": "and",
+        "s": 10.94,
+        "e": 11.12
+      },
+      {
+        "w": "mailboxes",
+        "s": 11.12,
+        "e": 11.76
+      },
+      {
+        "w": "you",
+        "s": 11.76,
+        "e": 11.88
+      },
+      {
+        "w": "send",
+        "s": 11.88,
+        "e": 12.06
+      },
+      {
+        "w": "from.",
+        "s": 12.06,
+        "e": 12.28
+      },
+      {
+        "w": "2.",
+        "s": 12.84,
+        "e": 13.1
+      },
+      {
+        "w": "Data.",
+        "s": 13.64,
+        "e": 13.76
+      },
+      {
+        "w": "Who",
+        "s": 14.48,
+        "e": 14.68
+      },
+      {
+        "w": "you're",
+        "s": 14.68,
+        "e": 14.86
+      },
+      {
+        "w": "emailing.",
+        "s": 14.86,
+        "e": 15.38
+      },
+      {
+        "w": "3.",
+        "s": 15.68,
+        "e": 16.06
+      },
+      {
+        "w": "Verification.",
+        "s": 16.7,
+        "e": 17.06
+      },
+      {
+        "w": "Making",
+        "s": 17.7,
+        "e": 17.86
+      },
+      {
+        "w": "sure",
+        "s": 17.86,
+        "e": 18.18
+      },
+      {
+        "w": "those",
+        "s": 18.18,
+        "e": 18.36
+      },
+      {
+        "w": "addresses",
+        "s": 18.36,
+        "e": 18.84
+      },
+      {
+        "w": "actually",
+        "s": 18.84,
+        "e": 19.4
+      },
+      {
+        "w": "exist.",
+        "s": 19.4,
+        "e": 19.84
+      },
+      {
+        "w": "4.",
+        "s": 20.36,
+        "e": 20.72
+      },
+      {
+        "w": "The",
+        "s": 21.36,
+        "e": 21.4
+      },
+      {
+        "w": "Sender.",
+        "s": 21.4,
+        "e": 21.7
+      },
+      {
+        "w": "The",
+        "s": 22.3,
+        "e": 22.44
+      },
+      {
+        "w": "software",
+        "s": 22.44,
+        "e": 22.78
+      },
+      {
+        "w": "that",
+        "s": 22.78,
+        "e": 23.0
+      },
+      {
+        "w": "sends,",
+        "s": 23.0,
+        "e": 23.32
+      },
+      {
+        "w": "rotates",
+        "s": 23.72,
+        "e": 24.04
+      },
+      {
+        "w": "and",
+        "s": 24.04,
+        "e": 24.36
+      },
+      {
+        "w": "follows",
+        "s": 24.36,
+        "e": 24.68
+      },
+      {
+        "w": "up.",
+        "s": 24.68,
+        "e": 25.0
+      },
+      {
+        "w": "5.",
+        "s": 25.42,
+        "e": 25.78
+      },
+      {
+        "w": "The",
+        "s": 26.22,
+        "e": 26.24
+      },
+      {
+        "w": "Brain.",
+        "s": 26.24,
+        "e": 26.46
+      },
+      {
+        "w": "Signals.",
+        "s": 26.92,
+        "e": 27.38
+      },
+      {
+        "w": "Enrichment.",
+        "s": 27.6,
+        "e": 28.02
+      },
+      {
+        "w": "Personalization.",
+        "s": 28.02,
+        "e": 28.8
+      },
+      {
+        "w": "The",
+        "s": 29.26,
+        "e": 29.34
+      },
+      {
+        "w": "stuff",
+        "s": 29.34,
+        "e": 29.56
+      },
+      {
+        "w": "that",
+        "s": 29.56,
+        "e": 29.72
+      },
+      {
+        "w": "answers",
+        "s": 29.72,
+        "e": 30.08
+      },
+      {
+        "w": "why",
+        "s": 30.08,
+        "e": 31.0
+      },
+      {
+        "w": "this",
+        "s": 31.0,
+        "e": 31.26
+      },
+      {
+        "w": "person,",
+        "s": 31.26,
+        "e": 31.68
+      },
+      {
+        "w": "why",
+        "s": 31.9,
+        "e": 32.12
+      },
+      {
+        "w": "now.",
+        "s": 32.12,
+        "e": 32.42
+      },
+      {
+        "w": "Most",
+        "s": 33.08,
+        "e": 33.28
+      },
+      {
+        "w": "people",
+        "s": 33.28,
+        "e": 33.54
+      },
+      {
+        "w": "buy",
+        "s": 33.54,
+        "e": 33.76
+      },
+      {
+        "w": "Layer",
+        "s": 33.76,
+        "e": 34.04
+      },
+      {
+        "w": "4",
+        "s": 34.04,
+        "e": 34.3
+      },
+      {
+        "w": "first.",
+        "s": 34.3,
+        "e": 34.7
+      },
+      {
+        "w": "Shiny",
+        "s": 35.36,
+        "e": 35.68
+      },
+      {
+        "w": "Dashboard.",
+        "s": 35.68,
+        "e": 36.24
+      },
+      {
+        "w": "Nice",
+        "s": 36.62,
+        "e": 36.8
+      },
+      {
+        "w": "onboarding.",
+        "s": 36.8,
+        "e": 37.4
+      },
+      {
+        "w": "Then",
+        "s": 37.94,
+        "e": 38.18
+      },
+      {
+        "w": "they",
+        "s": 38.18,
+        "e": 38.3
+      },
+      {
+        "w": "wonder",
+        "s": 38.3,
+        "e": 38.58
+      },
+      {
+        "w": "why",
+        "s": 38.58,
+        "e": 38.84
+      },
+      {
+        "w": "nothing",
+        "s": 38.84,
+        "e": 39.2
+      },
+      {
+        "w": "lands.",
+        "s": 39.2,
+        "e": 39.64
+      },
+      {
+        "w": "That's",
+        "s": 40.38,
+        "e": 40.52
+      },
+      {
+        "w": "backwards.",
+        "s": 40.52,
+        "e": 40.8
+      },
+      {
+        "w": "Build",
+        "s": 41.32,
+        "e": 41.52
+      },
+      {
+        "w": "from",
+        "s": 41.52,
+        "e": 41.74
+      },
+      {
+        "w": "the",
+        "s": 41.74,
+        "e": 41.84
+      },
+      {
+        "w": "bottom",
+        "s": 41.84,
+        "e": 42.02
+      },
+      {
+        "w": "up.",
+        "s": 42.02,
+        "e": 42.26
+      },
+      {
+        "w": "Inboxes",
+        "s": 42.64,
+        "e": 43.16
+      },
+      {
+        "w": "first,",
+        "s": 43.16,
+        "e": 43.34
+      },
+      {
+        "w": "always.",
+        "s": 43.56,
+        "e": 43.8
+      }
+    ],
+    "wav": "voice/layers.wav"
+  },
+  {
+    "id": "rules",
+    "title": "2027 ground rules",
+    "text": "Quick ground rules, because every stack below assumes them. Seriously, screenshot this part. Never send cold email from your main company domain. Buy separate look-alike domains. If one gets burned, your invoices and your team's email don't go down with it. Authenticate everything: S P F, D KIM, and D MARC. That's not optional at any volume, and Outlook adopted nearly the same rules as Gmail and Yahoo back in twenty twenty-five. Add a one-click unsubscribe in the email header. A \"reply stop\" line at the bottom isn't enough anymore. Keep each inbox around twenty to thirty emails a day. Google will let you send far more. That's the trap... the ceiling isn't the safe number. Keep spam complaints under zero point three percent, and ideally way under. And verify every list, every time. People change jobs constantly, so last quarter's clean list isn't clean anymore. Okay. Stacks.",
+    "source": "recording",
+    "dur": 54.6,
+    "words": [
+      {
+        "w": "Quick",
+        "s": 0.0,
+        "e": 0.72
+      },
+      {
+        "w": "ground",
+        "s": 0.72,
+        "e": 0.96
+      },
+      {
+        "w": "rules,",
+        "s": 0.96,
+        "e": 1.22
+      },
+      {
+        "w": "because",
+        "s": 1.5,
+        "e": 1.82
+      },
+      {
+        "w": "every",
+        "s": 1.82,
+        "e": 2.14
+      },
+      {
+        "w": "stack",
+        "s": 2.14,
+        "e": 2.4
+      },
+      {
+        "w": "below",
+        "s": 2.4,
+        "e": 2.74
+      },
+      {
+        "w": "assumes",
+        "s": 2.74,
+        "e": 3.24
+      },
+      {
+        "w": "them.",
+        "s": 3.24,
+        "e": 3.48
+      },
+      {
+        "w": "Seriously,",
+        "s": 4.3,
+        "e": 4.68
+      },
+      {
+        "w": "screenshot",
+        "s": 5.06,
+        "e": 5.36
+      },
+      {
+        "w": "this",
+        "s": 5.36,
+        "e": 5.64
+      },
+      {
+        "w": "part.",
+        "s": 5.64,
+        "e": 5.88
+      },
+      {
+        "w": "Never",
+        "s": 6.46,
+        "e": 6.66
+      },
+      {
+        "w": "send",
+        "s": 6.66,
+        "e": 6.96
+      },
+      {
+        "w": "cold",
+        "s": 6.96,
+        "e": 7.24
+      },
+      {
+        "w": "email",
+        "s": 7.24,
+        "e": 7.6
+      },
+      {
+        "w": "from",
+        "s": 7.6,
+        "e": 7.86
+      },
+      {
+        "w": "your",
+        "s": 7.86,
+        "e": 8.0
+      },
+      {
+        "w": "main",
+        "s": 8.0,
+        "e": 8.22
+      },
+      {
+        "w": "company",
+        "s": 8.22,
+        "e": 8.58
+      },
+      {
+        "w": "domain.",
+        "s": 8.58,
+        "e": 8.96
+      },
+      {
+        "w": "By",
+        "s": 9.44,
+        "e": 9.6
+      },
+      {
+        "w": "separate",
+        "s": 9.6,
+        "e": 9.98
+      },
+      {
+        "w": "look",
+        "s": 9.98,
+        "e": 10.18
+      },
+      {
+        "w": "-alike",
+        "s": 10.18,
+        "e": 10.42
+      },
+      {
+        "w": "domains.",
+        "s": 10.42,
+        "e": 10.78
+      },
+      {
+        "w": "If",
+        "s": 11.3,
+        "e": 11.46
+      },
+      {
+        "w": "one",
+        "s": 11.46,
+        "e": 11.66
+      },
+      {
+        "w": "gets",
+        "s": 11.66,
+        "e": 11.82
+      },
+      {
+        "w": "burned,",
+        "s": 11.82,
+        "e": 12.16
+      },
+      {
+        "w": "your",
+        "s": 12.68,
+        "e": 12.84
+      },
+      {
+        "w": "invoices",
+        "s": 12.84,
+        "e": 13.36
+      },
+      {
+        "w": "in",
+        "s": 13.36,
+        "e": 13.5
+      },
+      {
+        "w": "your",
+        "s": 13.5,
+        "e": 13.62
+      },
+      {
+        "w": "team's",
+        "s": 13.62,
+        "e": 13.98
+      },
+      {
+        "w": "email",
+        "s": 13.98,
+        "e": 14.16
+      },
+      {
+        "w": "don't",
+        "s": 14.16,
+        "e": 14.62
+      },
+      {
+        "w": "go",
+        "s": 14.62,
+        "e": 14.76
+      },
+      {
+        "w": "down",
+        "s": 14.76,
+        "e": 14.98
+      },
+      {
+        "w": "with",
+        "s": 14.98,
+        "e": 15.18
+      },
+      {
+        "w": "it.",
+        "s": 15.18,
+        "e": 15.34
+      },
+      {
+        "w": "Authenticate",
+        "s": 15.74,
+        "e": 16.28
+      },
+      {
+        "w": "everything,",
+        "s": 16.28,
+        "e": 16.76
+      },
+      {
+        "w": "SPF,",
+        "s": 17.38,
+        "e": 18.08
+      },
+      {
+        "w": "DKEM,",
+        "s": 18.3,
+        "e": 18.74
+      },
+      {
+        "w": "and",
+        "s": 18.92,
+        "e": 19.04
+      },
+      {
+        "w": "DMARC.",
+        "s": 19.04,
+        "e": 19.6
+      },
+      {
+        "w": "That's",
+        "s": 20.04,
+        "e": 20.36
+      },
+      {
+        "w": "not",
+        "s": 20.36,
+        "e": 20.5
+      },
+      {
+        "w": "optional",
+        "s": 20.5,
+        "e": 20.94
+      },
+      {
+        "w": "at",
+        "s": 20.94,
+        "e": 21.24
+      },
+      {
+        "w": "any",
+        "s": 21.24,
+        "e": 21.4
+      },
+      {
+        "w": "volume,",
+        "s": 21.4,
+        "e": 21.74
+      },
+      {
+        "w": "and",
+        "s": 21.96,
+        "e": 22.14
+      },
+      {
+        "w": "Outlook",
+        "s": 22.14,
+        "e": 22.5
+      },
+      {
+        "w": "adopted",
+        "s": 22.5,
+        "e": 22.96
+      },
+      {
+        "w": "nearly",
+        "s": 22.96,
+        "e": 23.18
+      },
+      {
+        "w": "the",
+        "s": 23.18,
+        "e": 23.44
+      },
+      {
+        "w": "same",
+        "s": 23.44,
+        "e": 23.62
+      },
+      {
+        "w": "rules",
+        "s": 23.62,
+        "e": 23.9
+      },
+      {
+        "w": "as",
+        "s": 23.9,
+        "e": 24.12
+      },
+      {
+        "w": "Gmail",
+        "s": 24.12,
+        "e": 24.36
+      },
+      {
+        "w": "and",
+        "s": 24.36,
+        "e": 24.62
+      },
+      {
+        "w": "Yahoo",
+        "s": 24.62,
+        "e": 24.9
+      },
+      {
+        "w": "back",
+        "s": 24.9,
+        "e": 25.2
+      },
+      {
+        "w": "in",
+        "s": 25.2,
+        "e": 25.34
+      },
+      {
+        "w": "2025.",
+        "s": 25.34,
+        "e": 25.92
+      },
+      {
+        "w": "Add",
+        "s": 26.64,
+        "e": 26.92
+      },
+      {
+        "w": "a",
+        "s": 26.92,
+        "e": 27.0
+      },
+      {
+        "w": "one",
+        "s": 27.0,
+        "e": 27.22
+      },
+      {
+        "w": "-click",
+        "s": 27.22,
+        "e": 27.44
+      },
+      {
+        "w": "unsubscribe",
+        "s": 27.44,
+        "e": 28.1
+      },
+      {
+        "w": "in",
+        "s": 28.1,
+        "e": 28.32
+      },
+      {
+        "w": "the",
+        "s": 28.32,
+        "e": 28.42
+      },
+      {
+        "w": "email",
+        "s": 28.42,
+        "e": 28.64
+      },
+      {
+        "w": "header.",
+        "s": 28.64,
+        "e": 28.9
+      },
+      {
+        "w": "A",
+        "s": 28.9,
+        "e": 29.32
+      },
+      {
+        "w": "reply",
+        "s": 29.32,
+        "e": 30.1
+      },
+      {
+        "w": "stop",
+        "s": 30.1,
+        "e": 30.5
+      },
+      {
+        "w": "line",
+        "s": 30.5,
+        "e": 30.86
+      },
+      {
+        "w": "at",
+        "s": 30.86,
+        "e": 31.08
+      },
+      {
+        "w": "the",
+        "s": 31.08,
+        "e": 31.16
+      },
+      {
+        "w": "bottom",
+        "s": 31.16,
+        "e": 31.46
+      },
+      {
+        "w": "isn't",
+        "s": 31.46,
+        "e": 32.02
+      },
+      {
+        "w": "enough",
+        "s": 32.02,
+        "e": 32.28
+      },
+      {
+        "w": "anymore.",
+        "s": 32.28,
+        "e": 32.54
+      },
+      {
+        "w": "Keep",
+        "s": 33.2,
+        "e": 33.36
+      },
+      {
+        "w": "each",
+        "s": 33.36,
+        "e": 33.7
+      },
+      {
+        "w": "inbox",
+        "s": 33.7,
+        "e": 34.04
+      },
+      {
+        "w": "around",
+        "s": 34.04,
+        "e": 34.42
+      },
+      {
+        "w": "20",
+        "s": 34.42,
+        "e": 34.8
+      },
+      {
+        "w": "to",
+        "s": 34.8,
+        "e": 34.92
+      },
+      {
+        "w": "30",
+        "s": 34.92,
+        "e": 35.2
+      },
+      {
+        "w": "emails",
+        "s": 35.2,
+        "e": 35.58
+      },
+      {
+        "w": "a",
+        "s": 35.58,
+        "e": 35.8
+      },
+      {
+        "w": "day.",
+        "s": 35.8,
+        "e": 36.02
+      },
+      {
+        "w": "Google",
+        "s": 36.4,
+        "e": 36.6
+      },
+      {
+        "w": "will",
+        "s": 36.6,
+        "e": 36.88
+      },
+      {
+        "w": "let",
+        "s": 36.88,
+        "e": 37.06
+      },
+      {
+        "w": "you",
+        "s": 37.06,
+        "e": 37.18
+      },
+      {
+        "w": "send",
+        "s": 37.18,
+        "e": 37.4
+      },
+      {
+        "w": "far",
+        "s": 37.4,
+        "e": 37.7
+      },
+      {
+        "w": "more.",
+        "s": 37.7,
+        "e": 37.9
+      },
+      {
+        "w": "That's",
+        "s": 38.32,
+        "e": 38.6
+      },
+      {
+        "w": "the",
+        "s": 38.6,
+        "e": 38.72
+      },
+      {
+        "w": "trap.",
+        "s": 38.72,
+        "e": 38.96
+      },
+      {
+        "w": "The",
+        "s": 39.56,
+        "e": 39.66
+      },
+      {
+        "w": "ceiling",
+        "s": 39.66,
+        "e": 39.94
+      },
+      {
+        "w": "isn't",
+        "s": 39.94,
+        "e": 40.42
+      },
+      {
+        "w": "the",
+        "s": 40.42,
+        "e": 40.5
+      },
+      {
+        "w": "safe",
+        "s": 40.5,
+        "e": 40.72
+      },
+      {
+        "w": "number.",
+        "s": 40.72,
+        "e": 40.94
+      },
+      {
+        "w": "Keep",
+        "s": 41.5,
+        "e": 41.74
+      },
+      {
+        "w": "spam",
+        "s": 41.74,
+        "e": 42.04
+      },
+      {
+        "w": "complaints",
+        "s": 42.04,
+        "e": 42.46
+      },
+      {
+        "w": "under",
+        "s": 42.46,
+        "e": 42.7
+      },
+      {
+        "w": "0",
+        "s": 42.7,
+        "e": 43.02
+      },
+      {
+        "w": ".3",
+        "s": 43.02,
+        "e": 43.58
+      },
+      {
+        "w": "%",
+        "s": 43.58,
+        "e": 43.98
+      },
+      {
+        "w": "and",
+        "s": 43.98,
+        "e": 44.28
+      },
+      {
+        "w": "ideally",
+        "s": 44.28,
+        "e": 44.64
+      },
+      {
+        "w": "way",
+        "s": 44.64,
+        "e": 45.0
+      },
+      {
+        "w": "under,",
+        "s": 45.0,
+        "e": 45.28
+      },
+      {
+        "w": "and",
+        "s": 45.76,
+        "e": 45.98
+      },
+      {
+        "w": "verify",
+        "s": 45.98,
+        "e": 46.34
+      },
+      {
+        "w": "every",
+        "s": 46.34,
+        "e": 46.7
+      },
+      {
+        "w": "list",
+        "s": 46.7,
+        "e": 47.04
+      },
+      {
+        "w": "every",
+        "s": 47.04,
+        "e": 47.48
+      },
+      {
+        "w": "time.",
+        "s": 47.48,
+        "e": 47.78
+      },
+      {
+        "w": "People",
+        "s": 48.16,
+        "e": 48.36
+      },
+      {
+        "w": "change",
+        "s": 48.36,
+        "e": 48.66
+      },
+      {
+        "w": "jobs",
+        "s": 48.66,
+        "e": 49.04
+      },
+      {
+        "w": "constantly,",
+        "s": 49.04,
+        "e": 49.58
+      },
+      {
+        "w": "so",
+        "s": 50.0,
+        "e": 50.2
+      },
+      {
+        "w": "last",
+        "s": 50.2,
+        "e": 50.38
+      },
+      {
+        "w": "quarter's",
+        "s": 50.38,
+        "e": 50.82
+      },
+      {
+        "w": "clean",
+        "s": 50.82,
+        "e": 51.04
+      },
+      {
+        "w": "list",
+        "s": 51.04,
+        "e": 51.34
+      },
+      {
+        "w": "isn't",
+        "s": 51.34,
+        "e": 51.62
+      },
+      {
+        "w": "clean",
+        "s": 51.62,
+        "e": 51.82
+      },
+      {
+        "w": "anymore.",
+        "s": 51.82,
+        "e": 52.12
+      },
+      {
+        "w": "Okay?",
+        "s": 52.68,
+        "e": 52.96
+      },
+      {
+        "w": "Stacks.",
+        "s": 53.54,
+        "e": 53.98
+      }
+    ],
+    "wav": "voice/rules.wav"
+  },
+  {
+    "id": "starter",
+    "title": "Starter Stack",
+    "text": "Stack number one. I call it the Starter Stack. It's for the solo founder, the freelancer, the small team that just needs meetings. Not volume. Meetings. Inboxes: three secondary domains, with two or three Google Workspace or Microsoft inboxes on each. Buy them through a cold email inbox reseller, and you'll often pay a few dollars per inbox instead of full retail. Once warmed up, that's roughly a hundred and fifty to two hundred emails a day. That's more than enough. Data: Apollo's paid plan. Its filters are still some of the best for narrowing by job title, industry, and company size. Verification: Million Verifier, or something similar. It's pay-as-you-go, cheap, and not optional. Sender: Instantly or Smartlead. Both have warmup, inbox rotation, and plans that don't charge per inbox, which matters later. The total usually lands somewhere around a hundred and fifty to two hundred and fifty dollars a month, depending on the plans you pick. Now, my frank take on Instantly versus Smartlead, because everyone asks. Instantly is the easier one: clean, fast to set up, with solid deliverability testing built in. Smartlead gives you more control, and it tends to win with people who like tinkering, or who manage lots of clients. Neither is wrong. Pick the one you'll actually log into. What I'd skip at this level: lifetime deals and nine-dollar senders. When your sender cuts corners on infrastructure, you're the one who pays for it.",
+    "source": "recording",
+    "dur": 87.04,
+    "words": [
+      {
+        "w": "Stack",
+        "s": 0.0,
+        "e": 0.7
+      },
+      {
+        "w": "number",
+        "s": 0.7,
+        "e": 0.92
+      },
+      {
+        "w": "one.",
+        "s": 0.92,
+        "e": 1.24
+      },
+      {
+        "w": "I",
+        "s": 1.72,
+        "e": 1.88
+      },
+      {
+        "w": "call",
+        "s": 1.88,
+        "e": 2.14
+      },
+      {
+        "w": "it",
+        "s": 2.14,
+        "e": 2.24
+      },
+      {
+        "w": "the",
+        "s": 2.24,
+        "e": 2.38
+      },
+      {
+        "w": "starter",
+        "s": 2.38,
+        "e": 2.68
+      },
+      {
+        "w": "stack.",
+        "s": 2.68,
+        "e": 3.06
+      },
+      {
+        "w": "It's",
+        "s": 3.58,
+        "e": 3.82
+      },
+      {
+        "w": "for",
+        "s": 3.82,
+        "e": 3.98
+      },
+      {
+        "w": "the",
+        "s": 3.98,
+        "e": 4.12
+      },
+      {
+        "w": "solo",
+        "s": 4.12,
+        "e": 4.4
+      },
+      {
+        "w": "founder,",
+        "s": 4.4,
+        "e": 4.8
+      },
+      {
+        "w": "the",
+        "s": 5.14,
+        "e": 5.2
+      },
+      {
+        "w": "freelancer,",
+        "s": 5.2,
+        "e": 5.78
+      },
+      {
+        "w": "the",
+        "s": 6.12,
+        "e": 6.2
+      },
+      {
+        "w": "small",
+        "s": 6.2,
+        "e": 6.46
+      },
+      {
+        "w": "team",
+        "s": 6.46,
+        "e": 6.74
+      },
+      {
+        "w": "that",
+        "s": 6.74,
+        "e": 6.9
+      },
+      {
+        "w": "just",
+        "s": 6.9,
+        "e": 7.06
+      },
+      {
+        "w": "needs",
+        "s": 7.06,
+        "e": 7.26
+      },
+      {
+        "w": "meetings.",
+        "s": 7.26,
+        "e": 7.5
+      },
+      {
+        "w": "Not",
+        "s": 8.0,
+        "e": 8.22
+      },
+      {
+        "w": "volume.",
+        "s": 8.22,
+        "e": 8.58
+      },
+      {
+        "w": "Meetings.",
+        "s": 9.2,
+        "e": 9.74
+      },
+      {
+        "w": "Inboxes.",
+        "s": 10.36,
+        "e": 10.96
+      },
+      {
+        "w": "Three",
+        "s": 11.3,
+        "e": 11.56
+      },
+      {
+        "w": "secondary",
+        "s": 11.56,
+        "e": 12.0
+      },
+      {
+        "w": "domains.",
+        "s": 12.0,
+        "e": 12.46
+      },
+      {
+        "w": "With",
+        "s": 12.92,
+        "e": 13.08
+      },
+      {
+        "w": "two",
+        "s": 13.08,
+        "e": 13.38
+      },
+      {
+        "w": "or",
+        "s": 13.38,
+        "e": 13.5
+      },
+      {
+        "w": "three",
+        "s": 13.5,
+        "e": 13.8
+      },
+      {
+        "w": "Google",
+        "s": 13.8,
+        "e": 14.02
+      },
+      {
+        "w": "Workspace",
+        "s": 14.02,
+        "e": 14.52
+      },
+      {
+        "w": "or",
+        "s": 14.52,
+        "e": 14.8
+      },
+      {
+        "w": "Microsoft",
+        "s": 14.8,
+        "e": 15.18
+      },
+      {
+        "w": "inboxes",
+        "s": 15.18,
+        "e": 15.84
+      },
+      {
+        "w": "on",
+        "s": 15.84,
+        "e": 15.98
+      },
+      {
+        "w": "each.",
+        "s": 15.98,
+        "e": 16.22
+      },
+      {
+        "w": "Buy",
+        "s": 16.66,
+        "e": 16.94
+      },
+      {
+        "w": "them",
+        "s": 16.94,
+        "e": 17.12
+      },
+      {
+        "w": "through",
+        "s": 17.12,
+        "e": 17.34
+      },
+      {
+        "w": "a",
+        "s": 17.34,
+        "e": 17.5
+      },
+      {
+        "w": "cold",
+        "s": 17.5,
+        "e": 17.8
+      },
+      {
+        "w": "email",
+        "s": 17.8,
+        "e": 18.12
+      },
+      {
+        "w": "inbox",
+        "s": 18.12,
+        "e": 18.58
+      },
+      {
+        "w": "reseller,",
+        "s": 18.58,
+        "e": 19.12
+      },
+      {
+        "w": "and",
+        "s": 19.44,
+        "e": 19.64
+      },
+      {
+        "w": "you'll",
+        "s": 19.64,
+        "e": 19.82
+      },
+      {
+        "w": "often",
+        "s": 19.82,
+        "e": 20.14
+      },
+      {
+        "w": "pay",
+        "s": 20.14,
+        "e": 20.4
+      },
+      {
+        "w": "a",
+        "s": 20.4,
+        "e": 20.54
+      },
+      {
+        "w": "few",
+        "s": 20.54,
+        "e": 20.74
+      },
+      {
+        "w": "dollars",
+        "s": 20.74,
+        "e": 21.04
+      },
+      {
+        "w": "per",
+        "s": 21.04,
+        "e": 21.3
+      },
+      {
+        "w": "inbox",
+        "s": 21.3,
+        "e": 21.68
+      },
+      {
+        "w": "instead",
+        "s": 21.68,
+        "e": 22.04
+      },
+      {
+        "w": "of",
+        "s": 22.04,
+        "e": 22.24
+      },
+      {
+        "w": "full",
+        "s": 22.24,
+        "e": 22.42
+      },
+      {
+        "w": "retail.",
+        "s": 22.42,
+        "e": 22.76
+      },
+      {
+        "w": "Once",
+        "s": 23.28,
+        "e": 23.6
+      },
+      {
+        "w": "warmed",
+        "s": 23.6,
+        "e": 23.86
+      },
+      {
+        "w": "up,",
+        "s": 23.86,
+        "e": 24.1
+      },
+      {
+        "w": "that's",
+        "s": 24.4,
+        "e": 24.7
+      },
+      {
+        "w": "roughly",
+        "s": 24.7,
+        "e": 24.96
+      },
+      {
+        "w": "150",
+        "s": 24.96,
+        "e": 25.72
+      },
+      {
+        "w": "to",
+        "s": 25.72,
+        "e": 25.96
+      },
+      {
+        "w": "200",
+        "s": 25.96,
+        "e": 26.44
+      },
+      {
+        "w": "emails",
+        "s": 26.44,
+        "e": 26.86
+      },
+      {
+        "w": "a",
+        "s": 26.86,
+        "e": 27.08
+      },
+      {
+        "w": "day.",
+        "s": 27.08,
+        "e": 27.3
+      },
+      {
+        "w": "That's",
+        "s": 27.62,
+        "e": 27.92
+      },
+      {
+        "w": "more",
+        "s": 27.92,
+        "e": 28.14
+      },
+      {
+        "w": "than",
+        "s": 28.14,
+        "e": 28.32
+      },
+      {
+        "w": "enough.",
+        "s": 28.32,
+        "e": 28.62
+      },
+      {
+        "w": "Data.",
+        "s": 29.3,
+        "e": 29.5
+      },
+      {
+        "w": "Apollo's",
+        "s": 29.8,
+        "e": 30.26
+      },
+      {
+        "w": "paid",
+        "s": 30.26,
+        "e": 30.44
+      },
+      {
+        "w": "plan.",
+        "s": 30.44,
+        "e": 30.78
+      },
+      {
+        "w": "Its",
+        "s": 31.32,
+        "e": 31.42
+      },
+      {
+        "w": "filters",
+        "s": 31.42,
+        "e": 31.7
+      },
+      {
+        "w": "are",
+        "s": 31.7,
+        "e": 31.94
+      },
+      {
+        "w": "still",
+        "s": 31.94,
+        "e": 32.18
+      },
+      {
+        "w": "some",
+        "s": 32.18,
+        "e": 32.4
+      },
+      {
+        "w": "of",
+        "s": 32.4,
+        "e": 32.5
+      },
+      {
+        "w": "the",
+        "s": 32.5,
+        "e": 32.56
+      },
+      {
+        "w": "best",
+        "s": 32.56,
+        "e": 32.8
+      },
+      {
+        "w": "for",
+        "s": 32.8,
+        "e": 33.0
+      },
+      {
+        "w": "narrowing",
+        "s": 33.0,
+        "e": 33.4
+      },
+      {
+        "w": "by",
+        "s": 33.4,
+        "e": 33.56
+      },
+      {
+        "w": "job",
+        "s": 33.56,
+        "e": 33.78
+      },
+      {
+        "w": "title,",
+        "s": 33.78,
+        "e": 34.06
+      },
+      {
+        "w": "industry,",
+        "s": 34.36,
+        "e": 34.78
+      },
+      {
+        "w": "and",
+        "s": 35.0,
+        "e": 35.06
+      },
+      {
+        "w": "company",
+        "s": 35.06,
+        "e": 35.34
+      },
+      {
+        "w": "size.",
+        "s": 35.34,
+        "e": 35.76
+      },
+      {
+        "w": "Verification.",
+        "s": 36.48,
+        "e": 36.96
+      },
+      {
+        "w": "Lian",
+        "s": 37.66,
+        "e": 37.96
+      },
+      {
+        "w": "Verifier.",
+        "s": 37.96,
+        "e": 38.4
+      },
+      {
+        "w": "Or",
+        "s": 39.02,
+        "e": 39.2
+      },
+      {
+        "w": "something",
+        "s": 39.2,
+        "e": 39.46
+      },
+      {
+        "w": "similar.",
+        "s": 39.46,
+        "e": 39.8
+      },
+      {
+        "w": "It",
+        "s": 40.62,
+        "e": 40.7
+      },
+      {
+        "w": "pays",
+        "s": 40.7,
+        "e": 40.98
+      },
+      {
+        "w": "you",
+        "s": 40.98,
+        "e": 41.18
+      },
+      {
+        "w": "go",
+        "s": 41.18,
+        "e": 41.4
+      },
+      {
+        "w": "cheap",
+        "s": 41.4,
+        "e": 41.86
+      },
+      {
+        "w": "and",
+        "s": 41.86,
+        "e": 42.6
+      },
+      {
+        "w": "not",
+        "s": 42.6,
+        "e": 42.8
+      },
+      {
+        "w": "optional.",
+        "s": 42.8,
+        "e": 43.22
+      },
+      {
+        "w": "Sender.",
+        "s": 43.9,
+        "e": 44.12
+      },
+      {
+        "w": "Instantly",
+        "s": 44.56,
+        "e": 45.08
+      },
+      {
+        "w": "or",
+        "s": 45.08,
+        "e": 45.46
+      },
+      {
+        "w": "smart",
+        "s": 45.46,
+        "e": 45.66
+      },
+      {
+        "w": "lead.",
+        "s": 45.66,
+        "e": 45.94
+      },
+      {
+        "w": "Both",
+        "s": 46.56,
+        "e": 46.72
+      },
+      {
+        "w": "have",
+        "s": 46.72,
+        "e": 46.92
+      },
+      {
+        "w": "warm",
+        "s": 46.92,
+        "e": 47.14
+      },
+      {
+        "w": "up",
+        "s": 47.14,
+        "e": 47.36
+      },
+      {
+        "w": "inbox",
+        "s": 47.36,
+        "e": 47.8
+      },
+      {
+        "w": "rotation",
+        "s": 47.8,
+        "e": 48.38
+      },
+      {
+        "w": "and",
+        "s": 48.38,
+        "e": 48.8
+      },
+      {
+        "w": "plans",
+        "s": 48.8,
+        "e": 49.12
+      },
+      {
+        "w": "that",
+        "s": 49.12,
+        "e": 49.34
+      },
+      {
+        "w": "don't",
+        "s": 49.34,
+        "e": 49.6
+      },
+      {
+        "w": "charge",
+        "s": 49.6,
+        "e": 49.9
+      },
+      {
+        "w": "per",
+        "s": 49.9,
+        "e": 50.2
+      },
+      {
+        "w": "inbox,",
+        "s": 50.2,
+        "e": 50.48
+      },
+      {
+        "w": "which",
+        "s": 50.86,
+        "e": 50.98
+      },
+      {
+        "w": "matters",
+        "s": 50.98,
+        "e": 51.28
+      },
+      {
+        "w": "later.",
+        "s": 51.28,
+        "e": 51.58
+      },
+      {
+        "w": "The",
+        "s": 52.18,
+        "e": 52.26
+      },
+      {
+        "w": "total",
+        "s": 52.26,
+        "e": 52.52
+      },
+      {
+        "w": "usually",
+        "s": 52.52,
+        "e": 52.9
+      },
+      {
+        "w": "lands",
+        "s": 52.9,
+        "e": 53.22
+      },
+      {
+        "w": "somewhere",
+        "s": 53.22,
+        "e": 53.58
+      },
+      {
+        "w": "around",
+        "s": 53.58,
+        "e": 53.92
+      },
+      {
+        "w": "150",
+        "s": 53.92,
+        "e": 54.58
+      },
+      {
+        "w": "to",
+        "s": 54.58,
+        "e": 54.84
+      },
+      {
+        "w": "$250",
+        "s": 54.84,
+        "e": 55.3
+      },
+      {
+        "w": "a",
+        "s": 55.3,
+        "e": 55.88
+      },
+      {
+        "w": "month,",
+        "s": 55.88,
+        "e": 56.1
+      },
+      {
+        "w": "depending",
+        "s": 56.36,
+        "e": 56.64
+      },
+      {
+        "w": "on",
+        "s": 56.64,
+        "e": 56.86
+      },
+      {
+        "w": "the",
+        "s": 56.86,
+        "e": 56.96
+      },
+      {
+        "w": "plans",
+        "s": 56.96,
+        "e": 57.16
+      },
+      {
+        "w": "you",
+        "s": 57.16,
+        "e": 57.28
+      },
+      {
+        "w": "pick.",
+        "s": 57.28,
+        "e": 57.44
+      },
+      {
+        "w": "Now",
+        "s": 58.02,
+        "e": 58.16
+      },
+      {
+        "w": "my",
+        "s": 58.16,
+        "e": 58.34
+      },
+      {
+        "w": "frank",
+        "s": 58.34,
+        "e": 58.58
+      },
+      {
+        "w": "take",
+        "s": 58.58,
+        "e": 58.84
+      },
+      {
+        "w": "on",
+        "s": 58.84,
+        "e": 59.02
+      },
+      {
+        "w": "instantly",
+        "s": 59.02,
+        "e": 59.38
+      },
+      {
+        "w": "versus",
+        "s": 59.38,
+        "e": 59.7
+      },
+      {
+        "w": "smart",
+        "s": 59.7,
+        "e": 59.96
+      },
+      {
+        "w": "lead,",
+        "s": 59.96,
+        "e": 60.16
+      },
+      {
+        "w": "because",
+        "s": 60.34,
+        "e": 60.52
+      },
+      {
+        "w": "everyone",
+        "s": 60.52,
+        "e": 60.84
+      },
+      {
+        "w": "asks.",
+        "s": 60.84,
+        "e": 61.22
+      },
+      {
+        "w": "Instantly",
+        "s": 61.82,
+        "e": 62.3
+      },
+      {
+        "w": "is",
+        "s": 62.3,
+        "e": 62.7
+      },
+      {
+        "w": "the",
+        "s": 62.7,
+        "e": 62.8
+      },
+      {
+        "w": "easier",
+        "s": 62.8,
+        "e": 63.1
+      },
+      {
+        "w": "one.",
+        "s": 63.1,
+        "e": 63.34
+      },
+      {
+        "w": "Clean,",
+        "s": 63.68,
+        "e": 63.92
+      },
+      {
+        "w": "fast",
+        "s": 64.2,
+        "e": 64.52
+      },
+      {
+        "w": "to",
+        "s": 64.52,
+        "e": 64.72
+      },
+      {
+        "w": "set",
+        "s": 64.72,
+        "e": 64.84
+      },
+      {
+        "w": "up",
+        "s": 64.84,
+        "e": 65.06
+      },
+      {
+        "w": "with",
+        "s": 65.06,
+        "e": 65.44
+      },
+      {
+        "w": "solid",
+        "s": 65.44,
+        "e": 65.8
+      },
+      {
+        "w": "deliverability",
+        "s": 65.8,
+        "e": 66.46
+      },
+      {
+        "w": "testing",
+        "s": 66.46,
+        "e": 66.84
+      },
+      {
+        "w": "built",
+        "s": 66.84,
+        "e": 67.18
+      },
+      {
+        "w": "in.",
+        "s": 67.18,
+        "e": 67.48
+      },
+      {
+        "w": "Smart",
+        "s": 68.26,
+        "e": 68.54
+      },
+      {
+        "w": "lead",
+        "s": 68.54,
+        "e": 68.78
+      },
+      {
+        "w": "gives",
+        "s": 68.78,
+        "e": 69.22
+      },
+      {
+        "w": "you",
+        "s": 69.22,
+        "e": 69.36
+      },
+      {
+        "w": "more",
+        "s": 69.36,
+        "e": 69.54
+      },
+      {
+        "w": "control",
+        "s": 69.54,
+        "e": 70.0
+      },
+      {
+        "w": "and",
+        "s": 70.0,
+        "e": 70.4
+      },
+      {
+        "w": "it",
+        "s": 70.4,
+        "e": 70.52
+      },
+      {
+        "w": "tends",
+        "s": 70.52,
+        "e": 70.72
+      },
+      {
+        "w": "to",
+        "s": 70.72,
+        "e": 70.9
+      },
+      {
+        "w": "win",
+        "s": 70.9,
+        "e": 71.06
+      },
+      {
+        "w": "with",
+        "s": 71.06,
+        "e": 71.2
+      },
+      {
+        "w": "people",
+        "s": 71.2,
+        "e": 71.48
+      },
+      {
+        "w": "who",
+        "s": 71.48,
+        "e": 71.64
+      },
+      {
+        "w": "like",
+        "s": 71.64,
+        "e": 71.82
+      },
+      {
+        "w": "tinkering",
+        "s": 71.82,
+        "e": 72.22
+      },
+      {
+        "w": "or",
+        "s": 72.22,
+        "e": 72.72
+      },
+      {
+        "w": "who",
+        "s": 72.72,
+        "e": 72.9
+      },
+      {
+        "w": "manage",
+        "s": 72.9,
+        "e": 73.14
+      },
+      {
+        "w": "lots",
+        "s": 73.14,
+        "e": 73.46
+      },
+      {
+        "w": "of",
+        "s": 73.46,
+        "e": 73.62
+      },
+      {
+        "w": "clients.",
+        "s": 73.62,
+        "e": 74.02
+      },
+      {
+        "w": "Neither",
+        "s": 74.7,
+        "e": 74.96
+      },
+      {
+        "w": "is",
+        "s": 74.96,
+        "e": 75.18
+      },
+      {
+        "w": "wrong.",
+        "s": 75.18,
+        "e": 75.38
+      },
+      {
+        "w": "Pick",
+        "s": 75.82,
+        "e": 75.98
+      },
+      {
+        "w": "the",
+        "s": 75.98,
+        "e": 76.12
+      },
+      {
+        "w": "one",
+        "s": 76.12,
+        "e": 76.28
+      },
+      {
+        "w": "you'll",
+        "s": 76.28,
+        "e": 76.44
+      },
+      {
+        "w": "actually",
+        "s": 76.44,
+        "e": 76.82
+      },
+      {
+        "w": "log",
+        "s": 76.82,
+        "e": 77.1
+      },
+      {
+        "w": "into.",
+        "s": 77.1,
+        "e": 77.36
+      },
+      {
+        "w": "What",
+        "s": 77.96,
+        "e": 78.12
+      },
+      {
+        "w": "I'd",
+        "s": 78.12,
+        "e": 78.3
+      },
+      {
+        "w": "skip",
+        "s": 78.3,
+        "e": 78.64
+      },
+      {
+        "w": "at",
+        "s": 78.64,
+        "e": 78.84
+      },
+      {
+        "w": "this",
+        "s": 78.84,
+        "e": 78.98
+      },
+      {
+        "w": "level.",
+        "s": 78.98,
+        "e": 79.24
+      },
+      {
+        "w": "Lifetime",
+        "s": 79.84,
+        "e": 80.24
+      },
+      {
+        "w": "deals",
+        "s": 80.24,
+        "e": 80.56
+      },
+      {
+        "w": "and",
+        "s": 80.56,
+        "e": 80.8
+      },
+      {
+        "w": "$9",
+        "s": 80.8,
+        "e": 81.24
+      },
+      {
+        "w": "senders.",
+        "s": 81.24,
+        "e": 81.86
+      },
+      {
+        "w": "When",
+        "s": 82.52,
+        "e": 82.66
+      },
+      {
+        "w": "your",
+        "s": 82.66,
+        "e": 82.76
+      },
+      {
+        "w": "sender",
+        "s": 82.76,
+        "e": 83.08
+      },
+      {
+        "w": "cuts",
+        "s": 83.08,
+        "e": 83.26
+      },
+      {
+        "w": "corners",
+        "s": 83.26,
+        "e": 83.6
+      },
+      {
+        "w": "on",
+        "s": 83.6,
+        "e": 83.84
+      },
+      {
+        "w": "infrastructure,",
+        "s": 83.84,
+        "e": 84.24
+      },
+      {
+        "w": "you're",
+        "s": 84.82,
+        "e": 85.1
+      },
+      {
+        "w": "the",
+        "s": 85.1,
+        "e": 85.2
+      },
+      {
+        "w": "one",
+        "s": 85.2,
+        "e": 85.36
+      },
+      {
+        "w": "who",
+        "s": 85.36,
+        "e": 85.5
+      },
+      {
+        "w": "pays",
+        "s": 85.5,
+        "e": 85.72
+      },
+      {
+        "w": "for",
+        "s": 85.72,
+        "e": 85.98
+      },
+      {
+        "w": "it.",
+        "s": 85.98,
+        "e": 86.12
+      }
+    ],
+    "wav": "voice/starter.wav"
+  },
+  {
+    "id": "interrupt",
+    "title": "Gut check",
+    "text": "Quick gut check. If your reply rate is under one percent, a better tool almost never fixes it. Better targeting does. Which is exactly what stack two is built for.",
+    "source": "recording",
+    "dur": 11.46,
+    "words": [
+      {
+        "w": "Quick",
+        "s": 0.0,
+        "e": 0.16
+      },
+      {
+        "w": "gut",
+        "s": 0.16,
+        "e": 0.34
+      },
+      {
+        "w": "check.",
+        "s": 0.34,
+        "e": 0.62
+      },
+      {
+        "w": "If",
+        "s": 1.08,
+        "e": 1.3
+      },
+      {
+        "w": "your",
+        "s": 1.3,
+        "e": 1.42
+      },
+      {
+        "w": "reply",
+        "s": 1.42,
+        "e": 1.74
+      },
+      {
+        "w": "rate",
+        "s": 1.74,
+        "e": 2.0
+      },
+      {
+        "w": "is",
+        "s": 2.0,
+        "e": 2.16
+      },
+      {
+        "w": "under",
+        "s": 2.16,
+        "e": 2.4
+      },
+      {
+        "w": "1%,",
+        "s": 2.4,
+        "e": 3.0
+      },
+      {
+        "w": "a",
+        "s": 3.0,
+        "e": 3.52
+      },
+      {
+        "w": "better",
+        "s": 3.52,
+        "e": 3.78
+      },
+      {
+        "w": "tool",
+        "s": 3.78,
+        "e": 4.08
+      },
+      {
+        "w": "almost",
+        "s": 4.08,
+        "e": 4.46
+      },
+      {
+        "w": "never",
+        "s": 4.46,
+        "e": 4.8
+      },
+      {
+        "w": "fixes",
+        "s": 4.8,
+        "e": 5.16
+      },
+      {
+        "w": "it.",
+        "s": 5.16,
+        "e": 5.42
+      },
+      {
+        "w": "Better",
+        "s": 5.94,
+        "e": 6.16
+      },
+      {
+        "w": "targeting",
+        "s": 6.16,
+        "e": 6.6
+      },
+      {
+        "w": "does,",
+        "s": 6.6,
+        "e": 6.96
+      },
+      {
+        "w": "which",
+        "s": 7.54,
+        "e": 7.78
+      },
+      {
+        "w": "is",
+        "s": 7.78,
+        "e": 7.92
+      },
+      {
+        "w": "exactly",
+        "s": 7.92,
+        "e": 8.26
+      },
+      {
+        "w": "what",
+        "s": 8.26,
+        "e": 8.48
+      },
+      {
+        "w": "Stack2",
+        "s": 8.48,
+        "e": 9.02
+      },
+      {
+        "w": "is",
+        "s": 9.02,
+        "e": 9.26
+      },
+      {
+        "w": "built",
+        "s": 9.26,
+        "e": 9.42
+      },
+      {
+        "w": "for.",
+        "s": 9.42,
+        "e": 9.72
+      },
+      {
+        "w": "Stack2",
+        "s": 10.74,
+        "e": 11.34
+      }
+    ],
+    "wav": "voice/interrupt.wav"
+  },
+  {
+    "id": "signal",
+    "title": "Signal Stack",
+    "text": "Stack two: the Signal Stack. It's for teams that have the basics down, and now want replies... not just sends. The idea is simple. Stop emailing people because they match a filter. Email them because something just happened. They raised money. They're hiring salespeople. A new sales leader just started. They switched tools. A trigger gives you a real reason to reach out, and the email almost writes itself. Inboxes and verification: the same as the Starter Stack, maybe twice the size. Upgrade to a verifier that handles catch-all addresses. Those are emails a server won't confirm either way, and most people just throw them out... which wastes a real chunk of a good list. Data and Brain: this is where Clay comes in. Pull leads, enrich them from several sources at once, detect those signals, and use AI to write one relevant line per prospect. Clay now has its own sequencer too, though plenty of teams still push leads into Instantly or Smartlead. Sender: Smartlead or Instantly. CRM: Pipedrive or HubSpot, so replies don't go to die in an inbox nobody checks. Cost: roughly three hundred to seven hundred dollars a month, mostly depending on how many credits you burn. Clay credits add up fast, so watch them. The number that matters here isn't emails sent. It's the share of your emails that had a real reason to exist.",
+    "source": "recording",
+    "dur": 77.26,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.26
+      },
+      {
+        "w": "signal",
+        "s": 0.26,
+        "e": 0.5
+      },
+      {
+        "w": "stack.",
+        "s": 0.5,
+        "e": 0.78
+      },
+      {
+        "w": "It's",
+        "s": 1.36,
+        "e": 1.5
+      },
+      {
+        "w": "for",
+        "s": 1.5,
+        "e": 1.62
+      },
+      {
+        "w": "teams",
+        "s": 1.62,
+        "e": 1.88
+      },
+      {
+        "w": "that",
+        "s": 1.88,
+        "e": 2.08
+      },
+      {
+        "w": "have",
+        "s": 2.08,
+        "e": 2.24
+      },
+      {
+        "w": "the",
+        "s": 2.24,
+        "e": 2.4
+      },
+      {
+        "w": "basics",
+        "s": 2.4,
+        "e": 2.68
+      },
+      {
+        "w": "down",
+        "s": 2.68,
+        "e": 3.04
+      },
+      {
+        "w": "and",
+        "s": 3.04,
+        "e": 3.34
+      },
+      {
+        "w": "now",
+        "s": 3.34,
+        "e": 3.54
+      },
+      {
+        "w": "want",
+        "s": 3.54,
+        "e": 3.78
+      },
+      {
+        "w": "replies,",
+        "s": 3.78,
+        "e": 4.12
+      },
+      {
+        "w": "not",
+        "s": 4.64,
+        "e": 4.86
+      },
+      {
+        "w": "just",
+        "s": 4.86,
+        "e": 5.12
+      },
+      {
+        "w": "sends.",
+        "s": 5.12,
+        "e": 5.44
+      },
+      {
+        "w": "The",
+        "s": 6.06,
+        "e": 6.22
+      },
+      {
+        "w": "idea",
+        "s": 6.22,
+        "e": 6.5
+      },
+      {
+        "w": "is",
+        "s": 6.5,
+        "e": 6.72
+      },
+      {
+        "w": "simple.",
+        "s": 6.72,
+        "e": 6.96
+      },
+      {
+        "w": "Stop",
+        "s": 7.36,
+        "e": 7.58
+      },
+      {
+        "w": "emailing",
+        "s": 7.58,
+        "e": 8.08
+      },
+      {
+        "w": "people",
+        "s": 8.08,
+        "e": 8.3
+      },
+      {
+        "w": "because",
+        "s": 8.3,
+        "e": 8.6
+      },
+      {
+        "w": "they",
+        "s": 8.6,
+        "e": 8.76
+      },
+      {
+        "w": "match",
+        "s": 8.76,
+        "e": 8.98
+      },
+      {
+        "w": "a",
+        "s": 8.98,
+        "e": 9.08
+      },
+      {
+        "w": "filter.",
+        "s": 9.08,
+        "e": 9.38
+      },
+      {
+        "w": "Email",
+        "s": 9.78,
+        "e": 10.02
+      },
+      {
+        "w": "them",
+        "s": 10.02,
+        "e": 10.2
+      },
+      {
+        "w": "because",
+        "s": 10.2,
+        "e": 10.42
+      },
+      {
+        "w": "something",
+        "s": 10.42,
+        "e": 10.74
+      },
+      {
+        "w": "just",
+        "s": 10.74,
+        "e": 10.96
+      },
+      {
+        "w": "happened.",
+        "s": 10.96,
+        "e": 11.28
+      },
+      {
+        "w": "They",
+        "s": 11.86,
+        "e": 12.02
+      },
+      {
+        "w": "raised",
+        "s": 12.02,
+        "e": 12.3
+      },
+      {
+        "w": "money.",
+        "s": 12.3,
+        "e": 12.52
+      },
+      {
+        "w": "They're",
+        "s": 13.06,
+        "e": 13.2
+      },
+      {
+        "w": "hiring",
+        "s": 13.2,
+        "e": 13.5
+      },
+      {
+        "w": "salespeople.",
+        "s": 13.5,
+        "e": 14.08
+      },
+      {
+        "w": "A",
+        "s": 14.54,
+        "e": 14.66
+      },
+      {
+        "w": "new",
+        "s": 14.66,
+        "e": 14.78
+      },
+      {
+        "w": "sales",
+        "s": 14.78,
+        "e": 15.08
+      },
+      {
+        "w": "leader",
+        "s": 15.08,
+        "e": 15.3
+      },
+      {
+        "w": "just",
+        "s": 15.3,
+        "e": 15.52
+      },
+      {
+        "w": "started.",
+        "s": 15.52,
+        "e": 15.82
+      },
+      {
+        "w": "They",
+        "s": 16.32,
+        "e": 16.46
+      },
+      {
+        "w": "switched",
+        "s": 16.46,
+        "e": 16.72
+      },
+      {
+        "w": "tools.",
+        "s": 16.72,
+        "e": 17.04
+      },
+      {
+        "w": "A",
+        "s": 17.68,
+        "e": 17.8
+      },
+      {
+        "w": "trigger",
+        "s": 17.8,
+        "e": 18.04
+      },
+      {
+        "w": "gives",
+        "s": 18.04,
+        "e": 18.38
+      },
+      {
+        "w": "you",
+        "s": 18.38,
+        "e": 18.54
+      },
+      {
+        "w": "a",
+        "s": 18.54,
+        "e": 18.66
+      },
+      {
+        "w": "real",
+        "s": 18.66,
+        "e": 18.88
+      },
+      {
+        "w": "reason",
+        "s": 18.88,
+        "e": 19.18
+      },
+      {
+        "w": "to",
+        "s": 19.18,
+        "e": 19.38
+      },
+      {
+        "w": "reach",
+        "s": 19.38,
+        "e": 19.54
+      },
+      {
+        "w": "out",
+        "s": 19.54,
+        "e": 19.82
+      },
+      {
+        "w": "and",
+        "s": 19.82,
+        "e": 20.04
+      },
+      {
+        "w": "the",
+        "s": 20.04,
+        "e": 20.16
+      },
+      {
+        "w": "email",
+        "s": 20.16,
+        "e": 20.38
+      },
+      {
+        "w": "almost",
+        "s": 20.38,
+        "e": 20.84
+      },
+      {
+        "w": "writes",
+        "s": 20.84,
+        "e": 21.08
+      },
+      {
+        "w": "itself.",
+        "s": 21.08,
+        "e": 21.48
+      },
+      {
+        "w": "Inboxes",
+        "s": 22.14,
+        "e": 22.66
+      },
+      {
+        "w": "and",
+        "s": 22.66,
+        "e": 22.74
+      },
+      {
+        "w": "verification",
+        "s": 22.74,
+        "e": 23.06
+      },
+      {
+        "w": "the",
+        "s": 23.06,
+        "e": 23.5
+      },
+      {
+        "w": "same",
+        "s": 23.5,
+        "e": 23.8
+      },
+      {
+        "w": "as",
+        "s": 23.8,
+        "e": 23.94
+      },
+      {
+        "w": "the",
+        "s": 23.94,
+        "e": 24.1
+      },
+      {
+        "w": "starter",
+        "s": 24.1,
+        "e": 24.3
+      },
+      {
+        "w": "stack.",
+        "s": 24.3,
+        "e": 24.62
+      },
+      {
+        "w": "Maybe",
+        "s": 25.02,
+        "e": 25.36
+      },
+      {
+        "w": "twice",
+        "s": 25.36,
+        "e": 25.64
+      },
+      {
+        "w": "the",
+        "s": 25.64,
+        "e": 25.88
+      },
+      {
+        "w": "size.",
+        "s": 25.88,
+        "e": 26.18
+      },
+      {
+        "w": "Upgrade",
+        "s": 26.88,
+        "e": 27.4
+      },
+      {
+        "w": "to",
+        "s": 27.4,
+        "e": 27.56
+      },
+      {
+        "w": "a",
+        "s": 27.56,
+        "e": 27.68
+      },
+      {
+        "w": "verifier",
+        "s": 27.68,
+        "e": 28.06
+      },
+      {
+        "w": "that",
+        "s": 28.06,
+        "e": 28.28
+      },
+      {
+        "w": "handles",
+        "s": 28.28,
+        "e": 28.64
+      },
+      {
+        "w": "catchall",
+        "s": 28.64,
+        "e": 29.12
+      },
+      {
+        "w": "addresses.",
+        "s": 29.12,
+        "e": 29.44
+      },
+      {
+        "w": "Those",
+        "s": 30.16,
+        "e": 30.34
+      },
+      {
+        "w": "or",
+        "s": 30.34,
+        "e": 30.48
+      },
+      {
+        "w": "emails",
+        "s": 30.48,
+        "e": 30.78
+      },
+      {
+        "w": "a",
+        "s": 30.78,
+        "e": 31.08
+      },
+      {
+        "w": "server",
+        "s": 31.08,
+        "e": 31.28
+      },
+      {
+        "w": "won't",
+        "s": 31.28,
+        "e": 31.62
+      },
+      {
+        "w": "confirm",
+        "s": 31.62,
+        "e": 31.96
+      },
+      {
+        "w": "either",
+        "s": 31.96,
+        "e": 32.28
+      },
+      {
+        "w": "way",
+        "s": 32.28,
+        "e": 32.6
+      },
+      {
+        "w": "and",
+        "s": 32.6,
+        "e": 32.9
+      },
+      {
+        "w": "most",
+        "s": 32.9,
+        "e": 33.12
+      },
+      {
+        "w": "people",
+        "s": 33.12,
+        "e": 33.36
+      },
+      {
+        "w": "just",
+        "s": 33.36,
+        "e": 33.62
+      },
+      {
+        "w": "throw",
+        "s": 33.62,
+        "e": 33.84
+      },
+      {
+        "w": "them",
+        "s": 33.84,
+        "e": 33.96
+      },
+      {
+        "w": "out,",
+        "s": 33.96,
+        "e": 34.2
+      },
+      {
+        "w": "which",
+        "s": 34.54,
+        "e": 34.72
+      },
+      {
+        "w": "wastes",
+        "s": 34.72,
+        "e": 35.06
+      },
+      {
+        "w": "a",
+        "s": 35.06,
+        "e": 35.18
+      },
+      {
+        "w": "real",
+        "s": 35.18,
+        "e": 35.36
+      },
+      {
+        "w": "chunk",
+        "s": 35.36,
+        "e": 35.64
+      },
+      {
+        "w": "of",
+        "s": 35.64,
+        "e": 35.78
+      },
+      {
+        "w": "a",
+        "s": 35.78,
+        "e": 35.86
+      },
+      {
+        "w": "good",
+        "s": 35.86,
+        "e": 35.98
+      },
+      {
+        "w": "list.",
+        "s": 35.98,
+        "e": 36.24
+      },
+      {
+        "w": "Data",
+        "s": 36.74,
+        "e": 37.04
+      },
+      {
+        "w": "and",
+        "s": 37.04,
+        "e": 37.3
+      },
+      {
+        "w": "brain.",
+        "s": 37.3,
+        "e": 37.56
+      },
+      {
+        "w": "This",
+        "s": 37.94,
+        "e": 38.22
+      },
+      {
+        "w": "is",
+        "s": 38.22,
+        "e": 38.46
+      },
+      {
+        "w": "where",
+        "s": 38.46,
+        "e": 38.62
+      },
+      {
+        "w": "clay",
+        "s": 38.62,
+        "e": 38.8
+      },
+      {
+        "w": "comes",
+        "s": 38.8,
+        "e": 39.08
+      },
+      {
+        "w": "in.",
+        "s": 39.08,
+        "e": 39.3
+      },
+      {
+        "w": "Pull",
+        "s": 40.28,
+        "e": 40.48
+      },
+      {
+        "w": "leads.",
+        "s": 40.48,
+        "e": 40.88
+      },
+      {
+        "w": "Enrich",
+        "s": 41.28,
+        "e": 41.52
+      },
+      {
+        "w": "them",
+        "s": 41.52,
+        "e": 41.76
+      },
+      {
+        "w": "from",
+        "s": 41.76,
+        "e": 41.92
+      },
+      {
+        "w": "several",
+        "s": 41.92,
+        "e": 42.28
+      },
+      {
+        "w": "sources",
+        "s": 42.28,
+        "e": 42.62
+      },
+      {
+        "w": "at",
+        "s": 42.62,
+        "e": 42.82
+      },
+      {
+        "w": "once.",
+        "s": 42.82,
+        "e": 43.04
+      },
+      {
+        "w": "Detect",
+        "s": 43.52,
+        "e": 43.82
+      },
+      {
+        "w": "those",
+        "s": 43.82,
+        "e": 44.04
+      },
+      {
+        "w": "signals",
+        "s": 44.04,
+        "e": 44.38
+      },
+      {
+        "w": "and",
+        "s": 44.38,
+        "e": 45.02
+      },
+      {
+        "w": "use",
+        "s": 45.02,
+        "e": 45.24
+      },
+      {
+        "w": "AI",
+        "s": 45.24,
+        "e": 45.5
+      },
+      {
+        "w": "to",
+        "s": 45.5,
+        "e": 45.78
+      },
+      {
+        "w": "write",
+        "s": 45.78,
+        "e": 45.92
+      },
+      {
+        "w": "one",
+        "s": 45.92,
+        "e": 46.22
+      },
+      {
+        "w": "relevant",
+        "s": 46.22,
+        "e": 46.6
+      },
+      {
+        "w": "line",
+        "s": 46.6,
+        "e": 46.92
+      },
+      {
+        "w": "per",
+        "s": 46.92,
+        "e": 47.12
+      },
+      {
+        "w": "prospect.",
+        "s": 47.12,
+        "e": 47.48
+      },
+      {
+        "w": "Clay",
+        "s": 48.04,
+        "e": 48.34
+      },
+      {
+        "w": "now",
+        "s": 48.34,
+        "e": 48.58
+      },
+      {
+        "w": "has",
+        "s": 48.58,
+        "e": 48.8
+      },
+      {
+        "w": "its",
+        "s": 48.8,
+        "e": 48.96
+      },
+      {
+        "w": "own",
+        "s": 48.96,
+        "e": 49.1
+      },
+      {
+        "w": "sequence",
+        "s": 49.1,
+        "e": 49.38
+      },
+      {
+        "w": "or",
+        "s": 49.38,
+        "e": 49.58
+      },
+      {
+        "w": "two,",
+        "s": 49.58,
+        "e": 49.82
+      },
+      {
+        "w": "though",
+        "s": 50.12,
+        "e": 50.2
+      },
+      {
+        "w": "plenty",
+        "s": 50.2,
+        "e": 50.46
+      },
+      {
+        "w": "of",
+        "s": 50.46,
+        "e": 50.58
+      },
+      {
+        "w": "teams",
+        "s": 50.58,
+        "e": 50.78
+      },
+      {
+        "w": "still",
+        "s": 50.78,
+        "e": 51.08
+      },
+      {
+        "w": "push",
+        "s": 51.08,
+        "e": 51.3
+      },
+      {
+        "w": "leads",
+        "s": 51.3,
+        "e": 51.56
+      },
+      {
+        "w": "into",
+        "s": 51.56,
+        "e": 51.78
+      },
+      {
+        "w": "instantly",
+        "s": 51.78,
+        "e": 52.24
+      },
+      {
+        "w": "or",
+        "s": 52.24,
+        "e": 52.72
+      },
+      {
+        "w": "smart",
+        "s": 52.72,
+        "e": 52.96
+      },
+      {
+        "w": "lead.",
+        "s": 52.96,
+        "e": 53.24
+      },
+      {
+        "w": "Sender,",
+        "s": 53.86,
+        "e": 54.12
+      },
+      {
+        "w": "smart",
+        "s": 54.46,
+        "e": 54.76
+      },
+      {
+        "w": "lead,",
+        "s": 54.76,
+        "e": 55.04
+      },
+      {
+        "w": "or",
+        "s": 55.46,
+        "e": 55.54
+      },
+      {
+        "w": "instantly.",
+        "s": 55.54,
+        "e": 55.88
+      },
+      {
+        "w": "CRM.",
+        "s": 56.74,
+        "e": 57.26
+      },
+      {
+        "w": "Pipe,",
+        "s": 57.84,
+        "e": 58.1
+      },
+      {
+        "w": "drive,",
+        "s": 58.1,
+        "e": 58.3
+      },
+      {
+        "w": "or",
+        "s": 58.48,
+        "e": 58.5
+      },
+      {
+        "w": "hub",
+        "s": 58.5,
+        "e": 58.68
+      },
+      {
+        "w": "spot.",
+        "s": 58.68,
+        "e": 58.96
+      },
+      {
+        "w": "So",
+        "s": 59.3,
+        "e": 59.38
+      },
+      {
+        "w": "replies",
+        "s": 59.38,
+        "e": 59.74
+      },
+      {
+        "w": "don't",
+        "s": 59.74,
+        "e": 60.06
+      },
+      {
+        "w": "go",
+        "s": 60.06,
+        "e": 60.16
+      },
+      {
+        "w": "to",
+        "s": 60.16,
+        "e": 60.26
+      },
+      {
+        "w": "die",
+        "s": 60.26,
+        "e": 60.44
+      },
+      {
+        "w": "in",
+        "s": 60.44,
+        "e": 60.54
+      },
+      {
+        "w": "an",
+        "s": 60.54,
+        "e": 60.62
+      },
+      {
+        "w": "inbox.",
+        "s": 60.62,
+        "e": 60.88
+      },
+      {
+        "w": "Nobody",
+        "s": 61.28,
+        "e": 61.42
+      },
+      {
+        "w": "checks.",
+        "s": 61.42,
+        "e": 61.74
+      },
+      {
+        "w": "Cost",
+        "s": 62.3,
+        "e": 62.74
+      },
+      {
+        "w": "roughly",
+        "s": 62.74,
+        "e": 63.62
+      },
+      {
+        "w": "$300",
+        "s": 63.62,
+        "e": 64.18
+      },
+      {
+        "w": "to",
+        "s": 64.18,
+        "e": 64.34
+      },
+      {
+        "w": "$700",
+        "s": 64.34,
+        "e": 64.76
+      },
+      {
+        "w": "a",
+        "s": 64.76,
+        "e": 65.2
+      },
+      {
+        "w": "month.",
+        "s": 65.2,
+        "e": 65.42
+      },
+      {
+        "w": "Mostly",
+        "s": 65.74,
+        "e": 66.18
+      },
+      {
+        "w": "depending",
+        "s": 66.18,
+        "e": 66.44
+      },
+      {
+        "w": "on",
+        "s": 66.44,
+        "e": 66.7
+      },
+      {
+        "w": "how",
+        "s": 66.7,
+        "e": 66.86
+      },
+      {
+        "w": "many",
+        "s": 66.86,
+        "e": 66.98
+      },
+      {
+        "w": "credits",
+        "s": 66.98,
+        "e": 67.24
+      },
+      {
+        "w": "you",
+        "s": 67.24,
+        "e": 67.42
+      },
+      {
+        "w": "burn.",
+        "s": 67.42,
+        "e": 67.62
+      },
+      {
+        "w": "Clay",
+        "s": 68.2,
+        "e": 68.6
+      },
+      {
+        "w": "credits",
+        "s": 68.6,
+        "e": 69.02
+      },
+      {
+        "w": "add",
+        "s": 69.02,
+        "e": 69.32
+      },
+      {
+        "w": "up",
+        "s": 69.32,
+        "e": 69.42
+      },
+      {
+        "w": "fast.",
+        "s": 69.42,
+        "e": 69.74
+      },
+      {
+        "w": "So",
+        "s": 70.26,
+        "e": 70.48
+      },
+      {
+        "w": "watch",
+        "s": 70.48,
+        "e": 70.72
+      },
+      {
+        "w": "them.",
+        "s": 70.72,
+        "e": 70.9
+      },
+      {
+        "w": "The",
+        "s": 71.4,
+        "e": 71.5
+      },
+      {
+        "w": "number",
+        "s": 71.5,
+        "e": 71.72
+      },
+      {
+        "w": "that",
+        "s": 71.72,
+        "e": 71.88
+      },
+      {
+        "w": "matters",
+        "s": 71.88,
+        "e": 72.16
+      },
+      {
+        "w": "here",
+        "s": 72.16,
+        "e": 72.44
+      },
+      {
+        "w": "isn't",
+        "s": 72.44,
+        "e": 72.82
+      },
+      {
+        "w": "email",
+        "s": 72.82,
+        "e": 73.08
+      },
+      {
+        "w": "sent.",
+        "s": 73.08,
+        "e": 73.4
+      },
+      {
+        "w": "It's",
+        "s": 73.92,
+        "e": 74.1
+      },
+      {
+        "w": "the",
+        "s": 74.1,
+        "e": 74.22
+      },
+      {
+        "w": "share",
+        "s": 74.22,
+        "e": 74.48
+      },
+      {
+        "w": "of",
+        "s": 74.48,
+        "e": 74.64
+      },
+      {
+        "w": "your",
+        "s": 74.64,
+        "e": 74.74
+      },
+      {
+        "w": "emails",
+        "s": 74.74,
+        "e": 75.06
+      },
+      {
+        "w": "that",
+        "s": 75.06,
+        "e": 75.3
+      },
+      {
+        "w": "had",
+        "s": 75.3,
+        "e": 75.46
+      },
+      {
+        "w": "a",
+        "s": 75.46,
+        "e": 75.54
+      },
+      {
+        "w": "real",
+        "s": 75.54,
+        "e": 75.78
+      },
+      {
+        "w": "reason",
+        "s": 75.78,
+        "e": 76.1
+      },
+      {
+        "w": "to",
+        "s": 76.1,
+        "e": 76.26
+      },
+      {
+        "w": "exist.",
+        "s": 76.26,
+        "e": 76.62
+      }
+    ],
+    "wav": "voice/signal.wav"
+  },
+  {
+    "id": "agency",
+    "title": "Agency Machine",
+    "text": "Stack three: the Agency Machine. This is volume. Tens or hundreds of thousands of emails a month, spread across multiple clients. At this scale, the math changes everything. Watch. Say you want ten thousand emails a day. At twenty-five per inbox, that's four hundred inboxes. At around three dollars fifty each through a reseller, that's about fourteen hundred dollars a month... just for inboxes. Before any software. Before any data. So here, picking a sender comes down to sub-accounts and cost per email. Tools like Email Bison and Plus Vibe were built for this, with unlimited client workspaces and big monthly caps. They run roughly five to six hundred dollars a month. That's expensive for a solo sender, but cheap per email for an agency. Data: Apollo alone won't keep up. Agencies mix databases, Clay or API-based lead sources, and sometimes lists they build themselves, like local businesses pulled from maps listings. Those leads get far fewer cold emails than the usual LinkedIn crowd. Verification: bulk, on every single list. At this volume, a three percent bounce rate isn't a stat. It's a fire. The real risk at this level: one sloppy client campaign can burn shared infrastructure. Give every client separate domains. Always.",
+    "source": "recording",
+    "dur": 77.06,
+    "words": [
+      {
+        "w": "Stack",
+        "s": 0.0,
+        "e": 0.82
+      },
+      {
+        "w": "3.",
+        "s": 0.82,
+        "e": 1.26
+      },
+      {
+        "w": "The",
+        "s": 1.58,
+        "e": 1.62
+      },
+      {
+        "w": "Agency",
+        "s": 1.62,
+        "e": 1.96
+      },
+      {
+        "w": "Machine",
+        "s": 1.96,
+        "e": 2.34
+      },
+      {
+        "w": "This",
+        "s": 2.34,
+        "e": 3.48
+      },
+      {
+        "w": "is",
+        "s": 3.48,
+        "e": 3.64
+      },
+      {
+        "w": "volume.",
+        "s": 3.64,
+        "e": 3.98
+      },
+      {
+        "w": "Tens",
+        "s": 4.7,
+        "e": 5.04
+      },
+      {
+        "w": "or",
+        "s": 5.04,
+        "e": 5.22
+      },
+      {
+        "w": "hundreds",
+        "s": 5.22,
+        "e": 5.54
+      },
+      {
+        "w": "of",
+        "s": 5.54,
+        "e": 5.72
+      },
+      {
+        "w": "thousands",
+        "s": 5.72,
+        "e": 6.0
+      },
+      {
+        "w": "of",
+        "s": 6.0,
+        "e": 6.2
+      },
+      {
+        "w": "emails",
+        "s": 6.2,
+        "e": 6.42
+      },
+      {
+        "w": "a",
+        "s": 6.42,
+        "e": 6.66
+      },
+      {
+        "w": "month",
+        "s": 6.66,
+        "e": 6.86
+      },
+      {
+        "w": "spread",
+        "s": 6.86,
+        "e": 7.18
+      },
+      {
+        "w": "across",
+        "s": 7.18,
+        "e": 7.42
+      },
+      {
+        "w": "multiple",
+        "s": 7.42,
+        "e": 7.86
+      },
+      {
+        "w": "clients.",
+        "s": 7.86,
+        "e": 8.3
+      },
+      {
+        "w": "At",
+        "s": 9.06,
+        "e": 9.28
+      },
+      {
+        "w": "this",
+        "s": 9.28,
+        "e": 9.46
+      },
+      {
+        "w": "scale,",
+        "s": 9.46,
+        "e": 9.7
+      },
+      {
+        "w": "the",
+        "s": 10.02,
+        "e": 10.06
+      },
+      {
+        "w": "math",
+        "s": 10.06,
+        "e": 10.26
+      },
+      {
+        "w": "changes",
+        "s": 10.26,
+        "e": 10.58
+      },
+      {
+        "w": "everything.",
+        "s": 10.58,
+        "e": 10.94
+      },
+      {
+        "w": "Watch.",
+        "s": 11.14,
+        "e": 11.28
+      },
+      {
+        "w": "Say",
+        "s": 11.84,
+        "e": 12.1
+      },
+      {
+        "w": "you",
+        "s": 12.1,
+        "e": 12.26
+      },
+      {
+        "w": "want",
+        "s": 12.26,
+        "e": 12.44
+      },
+      {
+        "w": "10",
+        "s": 12.44,
+        "e": 12.72
+      },
+      {
+        "w": ",000",
+        "s": 12.72,
+        "e": 13.18
+      },
+      {
+        "w": "emails",
+        "s": 13.18,
+        "e": 13.44
+      },
+      {
+        "w": "a",
+        "s": 13.44,
+        "e": 13.7
+      },
+      {
+        "w": "day.",
+        "s": 13.7,
+        "e": 13.92
+      },
+      {
+        "w": "At",
+        "s": 14.26,
+        "e": 14.44
+      },
+      {
+        "w": "25",
+        "s": 14.44,
+        "e": 14.76
+      },
+      {
+        "w": "per",
+        "s": 14.76,
+        "e": 15.08
+      },
+      {
+        "w": "inbox,",
+        "s": 15.08,
+        "e": 15.38
+      },
+      {
+        "w": "that's",
+        "s": 15.72,
+        "e": 15.92
+      },
+      {
+        "w": "400",
+        "s": 15.92,
+        "e": 16.28
+      },
+      {
+        "w": "inboxes.",
+        "s": 16.28,
+        "e": 17.14
+      },
+      {
+        "w": "At",
+        "s": 17.62,
+        "e": 17.88
+      },
+      {
+        "w": "around",
+        "s": 17.88,
+        "e": 18.08
+      },
+      {
+        "w": "$3",
+        "s": 18.08,
+        "e": 18.34
+      },
+      {
+        "w": ".50",
+        "s": 18.34,
+        "e": 19.02
+      },
+      {
+        "w": "each",
+        "s": 19.02,
+        "e": 19.4
+      },
+      {
+        "w": "through",
+        "s": 19.4,
+        "e": 19.58
+      },
+      {
+        "w": "a",
+        "s": 19.58,
+        "e": 19.72
+      },
+      {
+        "w": "reseller,",
+        "s": 19.72,
+        "e": 20.1
+      },
+      {
+        "w": "that's",
+        "s": 20.52,
+        "e": 20.7
+      },
+      {
+        "w": "about",
+        "s": 20.7,
+        "e": 20.88
+      },
+      {
+        "w": "$1",
+        "s": 20.88,
+        "e": 21.06
+      },
+      {
+        "w": ",400",
+        "s": 21.06,
+        "e": 21.54
+      },
+      {
+        "w": "a",
+        "s": 21.54,
+        "e": 22.0
+      },
+      {
+        "w": "month.",
+        "s": 22.0,
+        "e": 22.24
+      },
+      {
+        "w": "Just",
+        "s": 22.64,
+        "e": 23.0
+      },
+      {
+        "w": "for",
+        "s": 23.0,
+        "e": 23.16
+      },
+      {
+        "w": "inboxes.",
+        "s": 23.16,
+        "e": 23.84
+      },
+      {
+        "w": "Before",
+        "s": 23.84,
+        "e": 24.6
+      },
+      {
+        "w": "any",
+        "s": 24.6,
+        "e": 24.88
+      },
+      {
+        "w": "software.",
+        "s": 24.88,
+        "e": 25.28
+      },
+      {
+        "w": "Before",
+        "s": 26.34,
+        "e": 26.7
+      },
+      {
+        "w": "any",
+        "s": 26.7,
+        "e": 27.04
+      },
+      {
+        "w": "data.",
+        "s": 27.04,
+        "e": 27.28
+      },
+      {
+        "w": "So",
+        "s": 27.88,
+        "e": 28.06
+      },
+      {
+        "w": "here,",
+        "s": 28.06,
+        "e": 28.38
+      },
+      {
+        "w": "picking",
+        "s": 28.76,
+        "e": 28.92
+      },
+      {
+        "w": "a",
+        "s": 28.92,
+        "e": 29.14
+      },
+      {
+        "w": "sender",
+        "s": 29.14,
+        "e": 29.38
+      },
+      {
+        "w": "comes",
+        "s": 29.38,
+        "e": 29.58
+      },
+      {
+        "w": "down",
+        "s": 29.58,
+        "e": 29.84
+      },
+      {
+        "w": "to",
+        "s": 29.84,
+        "e": 30.0
+      },
+      {
+        "w": "sub",
+        "s": 30.0,
+        "e": 30.22
+      },
+      {
+        "w": "-accounts",
+        "s": 30.22,
+        "e": 30.9
+      },
+      {
+        "w": "and",
+        "s": 30.9,
+        "e": 31.02
+      },
+      {
+        "w": "cost",
+        "s": 31.02,
+        "e": 31.32
+      },
+      {
+        "w": "per",
+        "s": 31.32,
+        "e": 31.52
+      },
+      {
+        "w": "email.",
+        "s": 31.52,
+        "e": 31.78
+      },
+      {
+        "w": "Tools",
+        "s": 32.5,
+        "e": 32.8
+      },
+      {
+        "w": "like",
+        "s": 32.8,
+        "e": 33.16
+      },
+      {
+        "w": "email",
+        "s": 33.16,
+        "e": 33.52
+      },
+      {
+        "w": "bison",
+        "s": 33.52,
+        "e": 34.04
+      },
+      {
+        "w": "and",
+        "s": 34.04,
+        "e": 34.36
+      },
+      {
+        "w": "plus",
+        "s": 34.36,
+        "e": 34.6
+      },
+      {
+        "w": "vibe",
+        "s": 34.6,
+        "e": 34.94
+      },
+      {
+        "w": "were",
+        "s": 34.94,
+        "e": 35.28
+      },
+      {
+        "w": "built",
+        "s": 35.28,
+        "e": 35.48
+      },
+      {
+        "w": "for",
+        "s": 35.48,
+        "e": 35.66
+      },
+      {
+        "w": "this",
+        "s": 35.66,
+        "e": 35.9
+      },
+      {
+        "w": "with",
+        "s": 35.9,
+        "e": 36.36
+      },
+      {
+        "w": "unlimited",
+        "s": 36.36,
+        "e": 36.84
+      },
+      {
+        "w": "client",
+        "s": 36.84,
+        "e": 37.36
+      },
+      {
+        "w": "workspaces",
+        "s": 37.36,
+        "e": 38.04
+      },
+      {
+        "w": "and",
+        "s": 38.04,
+        "e": 38.52
+      },
+      {
+        "w": "big",
+        "s": 38.52,
+        "e": 38.84
+      },
+      {
+        "w": "monthly",
+        "s": 38.84,
+        "e": 39.28
+      },
+      {
+        "w": "caps.",
+        "s": 39.28,
+        "e": 39.68
+      },
+      {
+        "w": "They",
+        "s": 40.3,
+        "e": 40.44
+      },
+      {
+        "w": "run",
+        "s": 40.44,
+        "e": 40.6
+      },
+      {
+        "w": "roughly",
+        "s": 40.6,
+        "e": 40.9
+      },
+      {
+        "w": "$5",
+        "s": 40.9,
+        "e": 41.18
+      },
+      {
+        "w": "to",
+        "s": 41.18,
+        "e": 41.34
+      },
+      {
+        "w": "$600",
+        "s": 41.34,
+        "e": 41.72
+      },
+      {
+        "w": "a",
+        "s": 41.72,
+        "e": 42.12
+      },
+      {
+        "w": "month.",
+        "s": 42.12,
+        "e": 42.3
+      },
+      {
+        "w": "That's",
+        "s": 42.7,
+        "e": 43.0
+      },
+      {
+        "w": "expensive",
+        "s": 43.0,
+        "e": 43.36
+      },
+      {
+        "w": "for",
+        "s": 43.36,
+        "e": 43.64
+      },
+      {
+        "w": "a",
+        "s": 43.64,
+        "e": 43.74
+      },
+      {
+        "w": "solo",
+        "s": 43.74,
+        "e": 43.94
+      },
+      {
+        "w": "sender,",
+        "s": 43.94,
+        "e": 44.4
+      },
+      {
+        "w": "but",
+        "s": 44.52,
+        "e": 44.6
+      },
+      {
+        "w": "cheap",
+        "s": 44.6,
+        "e": 44.86
+      },
+      {
+        "w": "per",
+        "s": 44.86,
+        "e": 45.18
+      },
+      {
+        "w": "email",
+        "s": 45.18,
+        "e": 45.54
+      },
+      {
+        "w": "for",
+        "s": 45.54,
+        "e": 45.78
+      },
+      {
+        "w": "an",
+        "s": 45.78,
+        "e": 45.92
+      },
+      {
+        "w": "agency.",
+        "s": 45.92,
+        "e": 46.2
+      },
+      {
+        "w": "Data?",
+        "s": 46.82,
+        "e": 47.06
+      },
+      {
+        "w": "Apollo",
+        "s": 47.44,
+        "e": 47.86
+      },
+      {
+        "w": "alone",
+        "s": 47.86,
+        "e": 48.24
+      },
+      {
+        "w": "won't",
+        "s": 48.24,
+        "e": 48.52
+      },
+      {
+        "w": "keep",
+        "s": 48.52,
+        "e": 48.7
+      },
+      {
+        "w": "up.",
+        "s": 48.7,
+        "e": 48.92
+      },
+      {
+        "w": "Agencies",
+        "s": 48.92,
+        "e": 49.86
+      },
+      {
+        "w": "mix",
+        "s": 49.86,
+        "e": 50.1
+      },
+      {
+        "w": "databases,",
+        "s": 50.1,
+        "e": 50.5
+      },
+      {
+        "w": "clay",
+        "s": 51.1,
+        "e": 51.38
+      },
+      {
+        "w": "or",
+        "s": 51.38,
+        "e": 51.68
+      },
+      {
+        "w": "API",
+        "s": 51.68,
+        "e": 52.08
+      },
+      {
+        "w": "based",
+        "s": 52.08,
+        "e": 52.4
+      },
+      {
+        "w": "lead",
+        "s": 52.4,
+        "e": 52.62
+      },
+      {
+        "w": "sources,",
+        "s": 52.62,
+        "e": 52.96
+      },
+      {
+        "w": "and",
+        "s": 53.58,
+        "e": 53.7
+      },
+      {
+        "w": "sometimes",
+        "s": 53.7,
+        "e": 54.0
+      },
+      {
+        "w": "lists",
+        "s": 54.0,
+        "e": 54.34
+      },
+      {
+        "w": "they",
+        "s": 54.34,
+        "e": 54.52
+      },
+      {
+        "w": "build",
+        "s": 54.52,
+        "e": 54.7
+      },
+      {
+        "w": "themselves,",
+        "s": 54.7,
+        "e": 55.1
+      },
+      {
+        "w": "like",
+        "s": 55.54,
+        "e": 55.72
+      },
+      {
+        "w": "local",
+        "s": 55.72,
+        "e": 55.94
+      },
+      {
+        "w": "businesses",
+        "s": 55.94,
+        "e": 56.38
+      },
+      {
+        "w": "pulled",
+        "s": 56.38,
+        "e": 56.7
+      },
+      {
+        "w": "from",
+        "s": 56.7,
+        "e": 56.9
+      },
+      {
+        "w": "maps",
+        "s": 56.9,
+        "e": 57.16
+      },
+      {
+        "w": "listings.",
+        "s": 57.16,
+        "e": 57.5
+      },
+      {
+        "w": "Those",
+        "s": 58.22,
+        "e": 58.4
+      },
+      {
+        "w": "leads",
+        "s": 58.4,
+        "e": 58.64
+      },
+      {
+        "w": "get",
+        "s": 58.64,
+        "e": 58.82
+      },
+      {
+        "w": "far",
+        "s": 58.82,
+        "e": 59.02
+      },
+      {
+        "w": "fewer",
+        "s": 59.02,
+        "e": 59.32
+      },
+      {
+        "w": "cold",
+        "s": 59.32,
+        "e": 59.6
+      },
+      {
+        "w": "emails",
+        "s": 59.6,
+        "e": 60.04
+      },
+      {
+        "w": "than",
+        "s": 60.04,
+        "e": 60.24
+      },
+      {
+        "w": "the",
+        "s": 60.24,
+        "e": 60.34
+      },
+      {
+        "w": "usual",
+        "s": 60.34,
+        "e": 60.64
+      },
+      {
+        "w": "LinkedIn",
+        "s": 60.64,
+        "e": 60.94
+      },
+      {
+        "w": "crowd.",
+        "s": 60.94,
+        "e": 61.34
+      },
+      {
+        "w": "Verification.",
+        "s": 61.9,
+        "e": 62.34
+      },
+      {
+        "w": "Book.",
+        "s": 62.78,
+        "e": 63.0
+      },
+      {
+        "w": "On",
+        "s": 63.36,
+        "e": 63.44
+      },
+      {
+        "w": "every",
+        "s": 63.44,
+        "e": 63.7
+      },
+      {
+        "w": "single",
+        "s": 63.7,
+        "e": 64.0
+      },
+      {
+        "w": "list.",
+        "s": 64.0,
+        "e": 64.38
+      },
+      {
+        "w": "At",
+        "s": 65.06,
+        "e": 65.2
+      },
+      {
+        "w": "this",
+        "s": 65.2,
+        "e": 65.36
+      },
+      {
+        "w": "volume,",
+        "s": 65.36,
+        "e": 65.68
+      },
+      {
+        "w": "a",
+        "s": 65.78,
+        "e": 65.84
+      },
+      {
+        "w": "3",
+        "s": 65.84,
+        "e": 66.0
+      },
+      {
+        "w": "%",
+        "s": 66.0,
+        "e": 66.34
+      },
+      {
+        "w": "bounce",
+        "s": 66.34,
+        "e": 66.6
+      },
+      {
+        "w": "rate",
+        "s": 66.6,
+        "e": 66.84
+      },
+      {
+        "w": "isn't",
+        "s": 66.84,
+        "e": 67.16
+      },
+      {
+        "w": "a",
+        "s": 67.16,
+        "e": 67.26
+      },
+      {
+        "w": "stat.",
+        "s": 67.26,
+        "e": 67.46
+      },
+      {
+        "w": "It's",
+        "s": 67.88,
+        "e": 68.02
+      },
+      {
+        "w": "a",
+        "s": 68.02,
+        "e": 68.04
+      },
+      {
+        "w": "fire.",
+        "s": 68.04,
+        "e": 68.3
+      },
+      {
+        "w": "The",
+        "s": 68.84,
+        "e": 69.0
+      },
+      {
+        "w": "real",
+        "s": 69.0,
+        "e": 69.18
+      },
+      {
+        "w": "risk",
+        "s": 69.18,
+        "e": 69.44
+      },
+      {
+        "w": "at",
+        "s": 69.44,
+        "e": 69.58
+      },
+      {
+        "w": "this",
+        "s": 69.58,
+        "e": 69.78
+      },
+      {
+        "w": "level,",
+        "s": 69.78,
+        "e": 70.04
+      },
+      {
+        "w": "one",
+        "s": 70.26,
+        "e": 70.48
+      },
+      {
+        "w": "sloppy",
+        "s": 70.48,
+        "e": 70.8
+      },
+      {
+        "w": "client",
+        "s": 70.8,
+        "e": 71.2
+      },
+      {
+        "w": "campaign",
+        "s": 71.2,
+        "e": 71.64
+      },
+      {
+        "w": "can",
+        "s": 71.64,
+        "e": 71.86
+      },
+      {
+        "w": "burn",
+        "s": 71.86,
+        "e": 72.14
+      },
+      {
+        "w": "shared",
+        "s": 72.14,
+        "e": 72.46
+      },
+      {
+        "w": "infrastructure.",
+        "s": 72.46,
+        "e": 73.04
+      },
+      {
+        "w": "Give",
+        "s": 73.5,
+        "e": 73.78
+      },
+      {
+        "w": "every",
+        "s": 73.78,
+        "e": 74.0
+      },
+      {
+        "w": "client",
+        "s": 74.0,
+        "e": 74.34
+      },
+      {
+        "w": "separate",
+        "s": 74.34,
+        "e": 74.72
+      },
+      {
+        "w": "domains.",
+        "s": 74.72,
+        "e": 75.16
+      },
+      {
+        "w": "Always.",
+        "s": 76.0,
+        "e": 76.32
+      }
+    ],
+    "wav": "voice/agency.wav"
+  },
+  {
+    "id": "autopilot",
+    "title": "Autopilot Stack",
+    "text": "Stack four is the one everyone wants in twenty twenty-seven: the Autopilot Stack. A I sales reps. Agents that find leads, write emails, handle replies, and book calls. Plug it in, go to the beach. I'll be straight with you. Use AI everywhere in your stack... except for the parts that need judgment. AI is incredible at the boring stuff. It cleans names, so no more \"Hey John\" in all caps, or \"Hey Acme Holdings L L C\". It sorts replies, drafts first lines, and scores leads. But choosing who to target, deciding what to offer, and reading a reply that says \"maybe next quarter\"... are still human jobs. When AI makes those calls, you get thousands of emails that sound like everyone else's, and buyers can smell it now. \"I came across your profile and noticed...\" Yeah. They've seen that forty times this week. So the Autopilot Stack is really any of the stacks above, plus AI as the assistant. Not the boss.",
+    "source": "recording",
+    "dur": 59.14,
+    "words": [
+      {
+        "w": "Stack",
+        "s": 0.0,
+        "e": 0.82
+      },
+      {
+        "w": "4",
+        "s": 0.82,
+        "e": 1.26
+      },
+      {
+        "w": "is",
+        "s": 1.26,
+        "e": 1.58
+      },
+      {
+        "w": "the",
+        "s": 1.58,
+        "e": 1.7
+      },
+      {
+        "w": "one",
+        "s": 1.7,
+        "e": 1.84
+      },
+      {
+        "w": "everyone",
+        "s": 1.84,
+        "e": 2.18
+      },
+      {
+        "w": "wants",
+        "s": 2.18,
+        "e": 2.64
+      },
+      {
+        "w": "in",
+        "s": 2.64,
+        "e": 3.0
+      },
+      {
+        "w": "2027,",
+        "s": 3.0,
+        "e": 3.76
+      },
+      {
+        "w": "the",
+        "s": 4.18,
+        "e": 4.28
+      },
+      {
+        "w": "autopilot",
+        "s": 4.28,
+        "e": 4.74
+      },
+      {
+        "w": "stack.",
+        "s": 4.74,
+        "e": 5.1
+      },
+      {
+        "w": "AI",
+        "s": 5.74,
+        "e": 6.02
+      },
+      {
+        "w": "sales",
+        "s": 6.02,
+        "e": 6.48
+      },
+      {
+        "w": "reps.",
+        "s": 6.48,
+        "e": 6.78
+      },
+      {
+        "w": "Agents",
+        "s": 7.46,
+        "e": 7.96
+      },
+      {
+        "w": "that",
+        "s": 7.96,
+        "e": 8.14
+      },
+      {
+        "w": "find",
+        "s": 8.14,
+        "e": 8.42
+      },
+      {
+        "w": "leads,",
+        "s": 8.42,
+        "e": 8.78
+      },
+      {
+        "w": "write",
+        "s": 9.14,
+        "e": 9.28
+      },
+      {
+        "w": "emails,",
+        "s": 9.28,
+        "e": 9.68
+      },
+      {
+        "w": "handle",
+        "s": 10.28,
+        "e": 10.5
+      },
+      {
+        "w": "replies,",
+        "s": 10.5,
+        "e": 10.86
+      },
+      {
+        "w": "and",
+        "s": 11.38,
+        "e": 11.58
+      },
+      {
+        "w": "book",
+        "s": 11.58,
+        "e": 11.74
+      },
+      {
+        "w": "calls.",
+        "s": 11.74,
+        "e": 12.02
+      },
+      {
+        "w": "Plug",
+        "s": 12.8,
+        "e": 13.04
+      },
+      {
+        "w": "it",
+        "s": 13.04,
+        "e": 13.18
+      },
+      {
+        "w": "in,",
+        "s": 13.18,
+        "e": 13.4
+      },
+      {
+        "w": "go",
+        "s": 13.92,
+        "e": 14.1
+      },
+      {
+        "w": "to",
+        "s": 14.1,
+        "e": 14.2
+      },
+      {
+        "w": "the",
+        "s": 14.2,
+        "e": 14.3
+      },
+      {
+        "w": "beach.",
+        "s": 14.3,
+        "e": 14.5
+      },
+      {
+        "w": "I'll",
+        "s": 15.1,
+        "e": 15.3
+      },
+      {
+        "w": "be",
+        "s": 15.3,
+        "e": 15.4
+      },
+      {
+        "w": "straight",
+        "s": 15.4,
+        "e": 15.66
+      },
+      {
+        "w": "with",
+        "s": 15.66,
+        "e": 15.84
+      },
+      {
+        "w": "you.",
+        "s": 15.84,
+        "e": 16.0
+      },
+      {
+        "w": "Use",
+        "s": 16.4,
+        "e": 16.58
+      },
+      {
+        "w": "AI",
+        "s": 16.58,
+        "e": 16.92
+      },
+      {
+        "w": "everywhere",
+        "s": 16.92,
+        "e": 17.36
+      },
+      {
+        "w": "in",
+        "s": 17.36,
+        "e": 17.62
+      },
+      {
+        "w": "your",
+        "s": 17.62,
+        "e": 17.72
+      },
+      {
+        "w": "stack,",
+        "s": 17.72,
+        "e": 18.02
+      },
+      {
+        "w": "except",
+        "s": 18.36,
+        "e": 18.7
+      },
+      {
+        "w": "for",
+        "s": 18.7,
+        "e": 18.9
+      },
+      {
+        "w": "the",
+        "s": 18.9,
+        "e": 18.98
+      },
+      {
+        "w": "parts",
+        "s": 18.98,
+        "e": 19.2
+      },
+      {
+        "w": "that",
+        "s": 19.2,
+        "e": 19.36
+      },
+      {
+        "w": "need",
+        "s": 19.36,
+        "e": 19.5
+      },
+      {
+        "w": "judgment.",
+        "s": 19.5,
+        "e": 19.86
+      },
+      {
+        "w": "AI",
+        "s": 20.4,
+        "e": 20.76
+      },
+      {
+        "w": "is",
+        "s": 20.76,
+        "e": 21.12
+      },
+      {
+        "w": "incredible",
+        "s": 21.12,
+        "e": 21.6
+      },
+      {
+        "w": "at",
+        "s": 21.6,
+        "e": 21.88
+      },
+      {
+        "w": "the",
+        "s": 21.88,
+        "e": 21.96
+      },
+      {
+        "w": "boring",
+        "s": 21.96,
+        "e": 22.2
+      },
+      {
+        "w": "stuff.",
+        "s": 22.2,
+        "e": 22.5
+      },
+      {
+        "w": "It",
+        "s": 23.02,
+        "e": 23.16
+      },
+      {
+        "w": "cleans",
+        "s": 23.16,
+        "e": 23.42
+      },
+      {
+        "w": "names",
+        "s": 23.42,
+        "e": 23.84
+      },
+      {
+        "w": "so",
+        "s": 23.84,
+        "e": 24.1
+      },
+      {
+        "w": "no",
+        "s": 24.1,
+        "e": 24.26
+      },
+      {
+        "w": "more,",
+        "s": 24.26,
+        "e": 24.54
+      },
+      {
+        "w": "Hey",
+        "s": 24.9,
+        "e": 25.02
+      },
+      {
+        "w": "John",
+        "s": 25.02,
+        "e": 25.38
+      },
+      {
+        "w": "in",
+        "s": 25.38,
+        "e": 25.76
+      },
+      {
+        "w": "all",
+        "s": 25.76,
+        "e": 25.92
+      },
+      {
+        "w": "caps,",
+        "s": 25.92,
+        "e": 26.22
+      },
+      {
+        "w": "or",
+        "s": 26.64,
+        "e": 26.92
+      },
+      {
+        "w": "Hey",
+        "s": 26.92,
+        "e": 27.46
+      },
+      {
+        "w": "Acme",
+        "s": 27.46,
+        "e": 27.9
+      },
+      {
+        "w": "Holdings",
+        "s": 27.9,
+        "e": 28.48
+      },
+      {
+        "w": "LC.",
+        "s": 28.48,
+        "e": 28.92
+      },
+      {
+        "w": "It",
+        "s": 29.7,
+        "e": 29.96
+      },
+      {
+        "w": "sorts",
+        "s": 29.96,
+        "e": 30.18
+      },
+      {
+        "w": "replies,",
+        "s": 30.18,
+        "e": 30.64
+      },
+      {
+        "w": "drafts,",
+        "s": 31.18,
+        "e": 31.68
+      },
+      {
+        "w": "first",
+        "s": 31.7,
+        "e": 31.78
+      },
+      {
+        "w": "lines,",
+        "s": 31.78,
+        "e": 32.12
+      },
+      {
+        "w": "and",
+        "s": 32.44,
+        "e": 32.56
+      },
+      {
+        "w": "scores",
+        "s": 32.56,
+        "e": 32.82
+      },
+      {
+        "w": "leads.",
+        "s": 32.82,
+        "e": 33.16
+      },
+      {
+        "w": "But",
+        "s": 33.72,
+        "e": 33.96
+      },
+      {
+        "w": "choosing",
+        "s": 33.96,
+        "e": 34.32
+      },
+      {
+        "w": "who",
+        "s": 34.32,
+        "e": 34.58
+      },
+      {
+        "w": "to",
+        "s": 34.58,
+        "e": 34.68
+      },
+      {
+        "w": "target,",
+        "s": 34.68,
+        "e": 34.98
+      },
+      {
+        "w": "deciding",
+        "s": 35.46,
+        "e": 35.84
+      },
+      {
+        "w": "what",
+        "s": 35.84,
+        "e": 36.12
+      },
+      {
+        "w": "to",
+        "s": 36.12,
+        "e": 36.28
+      },
+      {
+        "w": "offer,",
+        "s": 36.28,
+        "e": 36.56
+      },
+      {
+        "w": "and",
+        "s": 36.9,
+        "e": 37.08
+      },
+      {
+        "w": "reading",
+        "s": 37.08,
+        "e": 37.32
+      },
+      {
+        "w": "a",
+        "s": 37.32,
+        "e": 37.48
+      },
+      {
+        "w": "reply",
+        "s": 37.48,
+        "e": 37.76
+      },
+      {
+        "w": "that",
+        "s": 37.76,
+        "e": 37.98
+      },
+      {
+        "w": "says,",
+        "s": 37.98,
+        "e": 38.22
+      },
+      {
+        "w": "maybe",
+        "s": 38.6,
+        "e": 38.74
+      },
+      {
+        "w": "next",
+        "s": 38.74,
+        "e": 38.98
+      },
+      {
+        "w": "quarter,",
+        "s": 38.98,
+        "e": 39.34
+      },
+      {
+        "w": "are",
+        "s": 40.1,
+        "e": 40.24
+      },
+      {
+        "w": "still",
+        "s": 40.24,
+        "e": 40.54
+      },
+      {
+        "w": "human",
+        "s": 40.54,
+        "e": 40.88
+      },
+      {
+        "w": "jobs.",
+        "s": 40.88,
+        "e": 41.26
+      },
+      {
+        "w": "When",
+        "s": 41.86,
+        "e": 42.02
+      },
+      {
+        "w": "AI",
+        "s": 42.02,
+        "e": 42.2
+      },
+      {
+        "w": "makes",
+        "s": 42.2,
+        "e": 42.56
+      },
+      {
+        "w": "those",
+        "s": 42.56,
+        "e": 42.76
+      },
+      {
+        "w": "calls,",
+        "s": 42.76,
+        "e": 43.08
+      },
+      {
+        "w": "you",
+        "s": 43.28,
+        "e": 43.36
+      },
+      {
+        "w": "get",
+        "s": 43.36,
+        "e": 43.52
+      },
+      {
+        "w": "thousands",
+        "s": 43.52,
+        "e": 43.98
+      },
+      {
+        "w": "of",
+        "s": 43.98,
+        "e": 44.22
+      },
+      {
+        "w": "emails",
+        "s": 44.22,
+        "e": 44.5
+      },
+      {
+        "w": "that",
+        "s": 44.5,
+        "e": 44.74
+      },
+      {
+        "w": "sound",
+        "s": 44.74,
+        "e": 44.94
+      },
+      {
+        "w": "like",
+        "s": 44.94,
+        "e": 45.12
+      },
+      {
+        "w": "everyone",
+        "s": 45.12,
+        "e": 45.4
+      },
+      {
+        "w": "else's,",
+        "s": 45.4,
+        "e": 45.9
+      },
+      {
+        "w": "and",
+        "s": 46.14,
+        "e": 46.3
+      },
+      {
+        "w": "buyers",
+        "s": 46.3,
+        "e": 46.56
+      },
+      {
+        "w": "can",
+        "s": 46.56,
+        "e": 46.8
+      },
+      {
+        "w": "smell",
+        "s": 46.8,
+        "e": 47.04
+      },
+      {
+        "w": "it",
+        "s": 47.04,
+        "e": 47.18
+      },
+      {
+        "w": "now.",
+        "s": 47.18,
+        "e": 47.4
+      },
+      {
+        "w": "I",
+        "s": 47.86,
+        "e": 48.12
+      },
+      {
+        "w": "came",
+        "s": 48.12,
+        "e": 48.3
+      },
+      {
+        "w": "across",
+        "s": 48.3,
+        "e": 48.54
+      },
+      {
+        "w": "your",
+        "s": 48.54,
+        "e": 48.76
+      },
+      {
+        "w": "profile",
+        "s": 48.76,
+        "e": 49.08
+      },
+      {
+        "w": "and",
+        "s": 49.08,
+        "e": 49.34
+      },
+      {
+        "w": "noticed,",
+        "s": 49.34,
+        "e": 49.6
+      },
+      {
+        "w": "yeah,",
+        "s": 50.06,
+        "e": 50.24
+      },
+      {
+        "w": "they've",
+        "s": 50.56,
+        "e": 50.76
+      },
+      {
+        "w": "seen",
+        "s": 50.76,
+        "e": 50.92
+      },
+      {
+        "w": "that",
+        "s": 50.92,
+        "e": 51.1
+      },
+      {
+        "w": "40",
+        "s": 51.1,
+        "e": 51.4
+      },
+      {
+        "w": "times",
+        "s": 51.4,
+        "e": 51.76
+      },
+      {
+        "w": "this",
+        "s": 51.76,
+        "e": 51.98
+      },
+      {
+        "w": "week.",
+        "s": 51.98,
+        "e": 52.22
+      },
+      {
+        "w": "So",
+        "s": 52.74,
+        "e": 52.96
+      },
+      {
+        "w": "the",
+        "s": 52.96,
+        "e": 53.12
+      },
+      {
+        "w": "autopilot",
+        "s": 53.12,
+        "e": 53.54
+      },
+      {
+        "w": "stack",
+        "s": 53.54,
+        "e": 53.88
+      },
+      {
+        "w": "is",
+        "s": 53.88,
+        "e": 54.34
+      },
+      {
+        "w": "really",
+        "s": 54.34,
+        "e": 54.62
+      },
+      {
+        "w": "any",
+        "s": 54.62,
+        "e": 54.86
+      },
+      {
+        "w": "of",
+        "s": 54.86,
+        "e": 55.0
+      },
+      {
+        "w": "the",
+        "s": 55.0,
+        "e": 55.08
+      },
+      {
+        "w": "stacks",
+        "s": 55.08,
+        "e": 55.34
+      },
+      {
+        "w": "above,",
+        "s": 55.34,
+        "e": 55.7
+      },
+      {
+        "w": "plus",
+        "s": 56.02,
+        "e": 56.24
+      },
+      {
+        "w": "AI",
+        "s": 56.24,
+        "e": 56.6
+      },
+      {
+        "w": "as",
+        "s": 56.6,
+        "e": 56.92
+      },
+      {
+        "w": "the",
+        "s": 56.92,
+        "e": 57.06
+      },
+      {
+        "w": "assistant,",
+        "s": 57.06,
+        "e": 57.42
+      },
+      {
+        "w": "not",
+        "s": 57.42,
+        "e": 58.06
+      },
+      {
+        "w": "the",
+        "s": 58.06,
+        "e": 58.22
+      },
+      {
+        "w": "boss.",
+        "s": 58.22,
+        "e": 58.4
+      }
+    ],
+    "wav": "voice/autopilot.wav"
+  },
+  {
+    "id": "missing",
+    "title": "The missing layer",
+    "text": "Okay. The layer I promised you. The one missing from almost every stack. It's not software. It's your offer... and what happens after someone replies. You can have perfect inboxes, verified data, and beautiful signals. But if your offer is \"want to hop on a quick call to learn about our services?\"... nobody cares. A good offer makes yes easy, and low risk. A free audit with a specific result. A teardown of their actual funnel. Something they'd want even if they never bought from you. Part two is speed. When someone replies \"interested\", most stacks just... sit there. A reply answered in five minutes, and one answered the next day, are two different conversations. Some of the best operators even follow a positive reply with a quick phone call. Email opens the door. A human walks through it. This layer costs zero dollars, and it usually does more than any tool upgrade.",
+    "source": "recording",
+    "dur": 53.48,
+    "words": [
+      {
+        "w": "Okay,",
+        "s": 0.0,
+        "e": 0.66
+      },
+      {
+        "w": "the",
+        "s": 1.06,
+        "e": 1.22
+      },
+      {
+        "w": "layer",
+        "s": 1.22,
+        "e": 1.4
+      },
+      {
+        "w": "I",
+        "s": 1.4,
+        "e": 1.54
+      },
+      {
+        "w": "promised",
+        "s": 1.54,
+        "e": 1.82
+      },
+      {
+        "w": "you,",
+        "s": 1.82,
+        "e": 2.06
+      },
+      {
+        "w": "the",
+        "s": 2.24,
+        "e": 2.34
+      },
+      {
+        "w": "one",
+        "s": 2.34,
+        "e": 2.54
+      },
+      {
+        "w": "missing",
+        "s": 2.54,
+        "e": 2.84
+      },
+      {
+        "w": "from",
+        "s": 2.84,
+        "e": 3.04
+      },
+      {
+        "w": "almost",
+        "s": 3.04,
+        "e": 3.36
+      },
+      {
+        "w": "every",
+        "s": 3.36,
+        "e": 3.7
+      },
+      {
+        "w": "stack.",
+        "s": 3.7,
+        "e": 4.02
+      },
+      {
+        "w": "It's",
+        "s": 4.56,
+        "e": 4.78
+      },
+      {
+        "w": "not",
+        "s": 4.78,
+        "e": 4.92
+      },
+      {
+        "w": "software.",
+        "s": 4.92,
+        "e": 5.38
+      },
+      {
+        "w": "It's",
+        "s": 5.9,
+        "e": 6.14
+      },
+      {
+        "w": "your",
+        "s": 6.14,
+        "e": 6.26
+      },
+      {
+        "w": "offer.",
+        "s": 6.26,
+        "e": 6.56
+      },
+      {
+        "w": "And",
+        "s": 7.2,
+        "e": 7.38
+      },
+      {
+        "w": "what",
+        "s": 7.38,
+        "e": 7.56
+      },
+      {
+        "w": "happens",
+        "s": 7.56,
+        "e": 7.94
+      },
+      {
+        "w": "after",
+        "s": 7.94,
+        "e": 8.28
+      },
+      {
+        "w": "someone",
+        "s": 8.28,
+        "e": 8.64
+      },
+      {
+        "w": "replies?",
+        "s": 8.64,
+        "e": 9.0
+      },
+      {
+        "w": "You",
+        "s": 9.68,
+        "e": 9.9
+      },
+      {
+        "w": "can",
+        "s": 9.9,
+        "e": 10.0
+      },
+      {
+        "w": "have",
+        "s": 10.0,
+        "e": 10.12
+      },
+      {
+        "w": "perfect",
+        "s": 10.12,
+        "e": 10.48
+      },
+      {
+        "w": "inboxes,",
+        "s": 10.48,
+        "e": 11.14
+      },
+      {
+        "w": "verified",
+        "s": 11.42,
+        "e": 11.7
+      },
+      {
+        "w": "data,",
+        "s": 11.7,
+        "e": 12.1
+      },
+      {
+        "w": "and",
+        "s": 12.46,
+        "e": 12.56
+      },
+      {
+        "w": "beautiful",
+        "s": 12.56,
+        "e": 12.9
+      },
+      {
+        "w": "signals.",
+        "s": 12.9,
+        "e": 13.32
+      },
+      {
+        "w": "But",
+        "s": 13.74,
+        "e": 13.94
+      },
+      {
+        "w": "if",
+        "s": 13.94,
+        "e": 14.04
+      },
+      {
+        "w": "your",
+        "s": 14.04,
+        "e": 14.14
+      },
+      {
+        "w": "offer",
+        "s": 14.14,
+        "e": 14.38
+      },
+      {
+        "w": "is,",
+        "s": 14.38,
+        "e": 14.64
+      },
+      {
+        "w": "want",
+        "s": 14.96,
+        "e": 15.14
+      },
+      {
+        "w": "to",
+        "s": 15.14,
+        "e": 15.34
+      },
+      {
+        "w": "hop",
+        "s": 15.34,
+        "e": 15.52
+      },
+      {
+        "w": "on",
+        "s": 15.52,
+        "e": 15.68
+      },
+      {
+        "w": "a",
+        "s": 15.68,
+        "e": 15.8
+      },
+      {
+        "w": "quick",
+        "s": 15.8,
+        "e": 15.92
+      },
+      {
+        "w": "call",
+        "s": 15.92,
+        "e": 16.2
+      },
+      {
+        "w": "to",
+        "s": 16.2,
+        "e": 16.34
+      },
+      {
+        "w": "learn",
+        "s": 16.34,
+        "e": 16.52
+      },
+      {
+        "w": "about",
+        "s": 16.52,
+        "e": 16.7
+      },
+      {
+        "w": "our",
+        "s": 16.7,
+        "e": 16.88
+      },
+      {
+        "w": "services?",
+        "s": 16.88,
+        "e": 17.26
+      },
+      {
+        "w": "Nobody",
+        "s": 17.8,
+        "e": 18.22
+      },
+      {
+        "w": "cares.",
+        "s": 18.22,
+        "e": 18.56
+      },
+      {
+        "w": "A",
+        "s": 19.24,
+        "e": 19.36
+      },
+      {
+        "w": "good",
+        "s": 19.36,
+        "e": 19.54
+      },
+      {
+        "w": "offer",
+        "s": 19.54,
+        "e": 19.8
+      },
+      {
+        "w": "makes",
+        "s": 19.8,
+        "e": 20.06
+      },
+      {
+        "w": "yes",
+        "s": 20.06,
+        "e": 20.32
+      },
+      {
+        "w": "easy",
+        "s": 20.32,
+        "e": 20.72
+      },
+      {
+        "w": "and",
+        "s": 20.72,
+        "e": 21.04
+      },
+      {
+        "w": "low",
+        "s": 21.04,
+        "e": 21.22
+      },
+      {
+        "w": "risk.",
+        "s": 21.22,
+        "e": 21.52
+      },
+      {
+        "w": "A",
+        "s": 22.3,
+        "e": 22.46
+      },
+      {
+        "w": "free",
+        "s": 22.46,
+        "e": 22.64
+      },
+      {
+        "w": "audit",
+        "s": 22.64,
+        "e": 22.92
+      },
+      {
+        "w": "with",
+        "s": 22.92,
+        "e": 23.14
+      },
+      {
+        "w": "a",
+        "s": 23.14,
+        "e": 23.28
+      },
+      {
+        "w": "specific",
+        "s": 23.28,
+        "e": 23.6
+      },
+      {
+        "w": "result.",
+        "s": 23.6,
+        "e": 24.02
+      },
+      {
+        "w": "A",
+        "s": 24.92,
+        "e": 25.06
+      },
+      {
+        "w": "teardown",
+        "s": 25.06,
+        "e": 25.54
+      },
+      {
+        "w": "of",
+        "s": 25.54,
+        "e": 25.76
+      },
+      {
+        "w": "their",
+        "s": 25.76,
+        "e": 25.88
+      },
+      {
+        "w": "actual",
+        "s": 25.88,
+        "e": 26.26
+      },
+      {
+        "w": "funnel.",
+        "s": 26.26,
+        "e": 26.58
+      },
+      {
+        "w": "Something",
+        "s": 27.34,
+        "e": 27.6
+      },
+      {
+        "w": "they'd",
+        "s": 27.6,
+        "e": 27.96
+      },
+      {
+        "w": "want",
+        "s": 27.96,
+        "e": 28.14
+      },
+      {
+        "w": "even",
+        "s": 28.14,
+        "e": 28.44
+      },
+      {
+        "w": "if",
+        "s": 28.44,
+        "e": 28.68
+      },
+      {
+        "w": "they",
+        "s": 28.68,
+        "e": 28.8
+      },
+      {
+        "w": "never",
+        "s": 28.8,
+        "e": 29.08
+      },
+      {
+        "w": "bought",
+        "s": 29.08,
+        "e": 29.4
+      },
+      {
+        "w": "from",
+        "s": 29.4,
+        "e": 29.62
+      },
+      {
+        "w": "you.",
+        "s": 29.62,
+        "e": 29.78
+      },
+      {
+        "w": "Part",
+        "s": 30.24,
+        "e": 30.48
+      },
+      {
+        "w": "two",
+        "s": 30.48,
+        "e": 30.78
+      },
+      {
+        "w": "is",
+        "s": 30.78,
+        "e": 31.04
+      },
+      {
+        "w": "speed.",
+        "s": 31.04,
+        "e": 31.4
+      },
+      {
+        "w": "When",
+        "s": 31.88,
+        "e": 31.96
+      },
+      {
+        "w": "someone",
+        "s": 31.96,
+        "e": 32.2
+      },
+      {
+        "w": "replies",
+        "s": 32.2,
+        "e": 32.44
+      },
+      {
+        "w": "interested,",
+        "s": 32.44,
+        "e": 33.06
+      },
+      {
+        "w": "most",
+        "s": 33.46,
+        "e": 33.68
+      },
+      {
+        "w": "stacks",
+        "s": 33.68,
+        "e": 34.08
+      },
+      {
+        "w": "just",
+        "s": 34.08,
+        "e": 34.42
+      },
+      {
+        "w": "sit",
+        "s": 34.42,
+        "e": 35.36
+      },
+      {
+        "w": "there.",
+        "s": 35.36,
+        "e": 35.6
+      },
+      {
+        "w": "A",
+        "s": 36.2,
+        "e": 36.26
+      },
+      {
+        "w": "reply",
+        "s": 36.26,
+        "e": 36.5
+      },
+      {
+        "w": "answered",
+        "s": 36.5,
+        "e": 36.98
+      },
+      {
+        "w": "in",
+        "s": 36.98,
+        "e": 37.12
+      },
+      {
+        "w": "five",
+        "s": 37.12,
+        "e": 37.34
+      },
+      {
+        "w": "minutes",
+        "s": 37.34,
+        "e": 37.6
+      },
+      {
+        "w": "and",
+        "s": 37.6,
+        "e": 38.0
+      },
+      {
+        "w": "one",
+        "s": 38.0,
+        "e": 38.2
+      },
+      {
+        "w": "answered",
+        "s": 38.2,
+        "e": 38.6
+      },
+      {
+        "w": "the",
+        "s": 38.6,
+        "e": 38.76
+      },
+      {
+        "w": "next",
+        "s": 38.76,
+        "e": 38.92
+      },
+      {
+        "w": "day",
+        "s": 38.92,
+        "e": 39.18
+      },
+      {
+        "w": "are",
+        "s": 39.18,
+        "e": 39.58
+      },
+      {
+        "w": "two",
+        "s": 39.58,
+        "e": 39.84
+      },
+      {
+        "w": "different",
+        "s": 39.84,
+        "e": 40.14
+      },
+      {
+        "w": "conversations.",
+        "s": 40.14,
+        "e": 40.62
+      },
+      {
+        "w": "Some",
+        "s": 41.46,
+        "e": 41.68
+      },
+      {
+        "w": "of",
+        "s": 41.68,
+        "e": 41.78
+      },
+      {
+        "w": "the",
+        "s": 41.78,
+        "e": 41.88
+      },
+      {
+        "w": "best",
+        "s": 41.88,
+        "e": 42.1
+      },
+      {
+        "w": "operators",
+        "s": 42.1,
+        "e": 42.58
+      },
+      {
+        "w": "even",
+        "s": 42.58,
+        "e": 42.96
+      },
+      {
+        "w": "follow",
+        "s": 42.96,
+        "e": 43.3
+      },
+      {
+        "w": "a",
+        "s": 43.3,
+        "e": 43.46
+      },
+      {
+        "w": "positive",
+        "s": 43.46,
+        "e": 43.78
+      },
+      {
+        "w": "reply",
+        "s": 43.78,
+        "e": 44.18
+      },
+      {
+        "w": "with",
+        "s": 44.18,
+        "e": 44.38
+      },
+      {
+        "w": "a",
+        "s": 44.38,
+        "e": 44.48
+      },
+      {
+        "w": "quick",
+        "s": 44.48,
+        "e": 44.62
+      },
+      {
+        "w": "phone",
+        "s": 44.62,
+        "e": 44.88
+      },
+      {
+        "w": "call.",
+        "s": 44.88,
+        "e": 45.08
+      },
+      {
+        "w": "Email",
+        "s": 45.74,
+        "e": 46.0
+      },
+      {
+        "w": "opens",
+        "s": 46.0,
+        "e": 46.42
+      },
+      {
+        "w": "the",
+        "s": 46.42,
+        "e": 46.62
+      },
+      {
+        "w": "door.",
+        "s": 46.62,
+        "e": 46.8
+      },
+      {
+        "w": "A",
+        "s": 47.42,
+        "e": 47.5
+      },
+      {
+        "w": "human",
+        "s": 47.5,
+        "e": 47.74
+      },
+      {
+        "w": "walks",
+        "s": 47.74,
+        "e": 48.04
+      },
+      {
+        "w": "through",
+        "s": 48.04,
+        "e": 48.32
+      },
+      {
+        "w": "it.",
+        "s": 48.32,
+        "e": 48.48
+      },
+      {
+        "w": "This",
+        "s": 49.18,
+        "e": 49.38
+      },
+      {
+        "w": "layer",
+        "s": 49.38,
+        "e": 49.56
+      },
+      {
+        "w": "costs",
+        "s": 49.56,
+        "e": 49.92
+      },
+      {
+        "w": "$0",
+        "s": 49.92,
+        "e": 50.28
+      },
+      {
+        "w": "and",
+        "s": 50.28,
+        "e": 51.06
+      },
+      {
+        "w": "it",
+        "s": 51.06,
+        "e": 51.16
+      },
+      {
+        "w": "usually",
+        "s": 51.16,
+        "e": 51.42
+      },
+      {
+        "w": "does",
+        "s": 51.42,
+        "e": 51.64
+      },
+      {
+        "w": "more",
+        "s": 51.64,
+        "e": 51.82
+      },
+      {
+        "w": "than",
+        "s": 51.82,
+        "e": 51.96
+      },
+      {
+        "w": "any",
+        "s": 51.96,
+        "e": 52.28
+      },
+      {
+        "w": "tool",
+        "s": 52.28,
+        "e": 52.5
+      },
+      {
+        "w": "upgrade.",
+        "s": 52.5,
+        "e": 52.84
+      }
+    ],
+    "wav": "voice/missing.wav"
+  },
+  {
+    "id": "recap",
+    "title": "Recap",
+    "text": "Quick recap. Just starting out? Starter Stack. Keep it lean, and protect your domains. Want more replies? Signal Stack. Fewer, smarter emails. Running clients? Agency Machine. Do the inbox math first. Tempted by Autopilot? Let AI assist, and keep the judgment human. And whichever one you pick... fix the offer before you blame the tool. Prices in this space change constantly, so the current numbers are in the description. Drop a comment with the stack you're running right now, or the one you're building. And if you want the next step, the five-email sequence I'd load into the Starter Stack is in the video on screen right now.",
+    "source": "recording",
+    "dur": 38.626,
+    "words": [
+      {
+        "w": "Quick",
+        "s": 0.0,
+        "e": 0.6
+      },
+      {
+        "w": "Recap.",
+        "s": 0.6,
+        "e": 1.0
+      },
+      {
+        "w": "Just",
+        "s": 1.54,
+        "e": 1.86
+      },
+      {
+        "w": "starting",
+        "s": 1.86,
+        "e": 2.14
+      },
+      {
+        "w": "out?",
+        "s": 2.14,
+        "e": 2.36
+      },
+      {
+        "w": "Starter",
+        "s": 2.82,
+        "e": 3.18
+      },
+      {
+        "w": "Stack.",
+        "s": 3.18,
+        "e": 3.4
+      },
+      {
+        "w": "Keep",
+        "s": 4.02,
+        "e": 4.28
+      },
+      {
+        "w": "it",
+        "s": 4.28,
+        "e": 4.4
+      },
+      {
+        "w": "lean",
+        "s": 4.4,
+        "e": 4.62
+      },
+      {
+        "w": "and",
+        "s": 4.62,
+        "e": 5.06
+      },
+      {
+        "w": "protect",
+        "s": 5.06,
+        "e": 5.36
+      },
+      {
+        "w": "your",
+        "s": 5.36,
+        "e": 5.56
+      },
+      {
+        "w": "domains.",
+        "s": 5.56,
+        "e": 5.92
+      },
+      {
+        "w": "Want",
+        "s": 6.42,
+        "e": 6.72
+      },
+      {
+        "w": "more",
+        "s": 6.72,
+        "e": 6.88
+      },
+      {
+        "w": "replies?",
+        "s": 6.88,
+        "e": 7.22
+      },
+      {
+        "w": "Signal",
+        "s": 7.7,
+        "e": 8.04
+      },
+      {
+        "w": "Stack.",
+        "s": 8.04,
+        "e": 8.4
+      },
+      {
+        "w": "Fewer,",
+        "s": 9.12,
+        "e": 9.56
+      },
+      {
+        "w": "smarter",
+        "s": 9.62,
+        "e": 9.88
+      },
+      {
+        "w": "emails.",
+        "s": 9.88,
+        "e": 10.34
+      },
+      {
+        "w": "Running",
+        "s": 11.12,
+        "e": 11.26
+      },
+      {
+        "w": "clients?",
+        "s": 11.26,
+        "e": 11.58
+      },
+      {
+        "w": "Agency",
+        "s": 12.22,
+        "e": 12.48
+      },
+      {
+        "w": "Machine.",
+        "s": 12.48,
+        "e": 12.84
+      },
+      {
+        "w": "Do",
+        "s": 13.56,
+        "e": 13.64
+      },
+      {
+        "w": "the",
+        "s": 13.64,
+        "e": 13.76
+      },
+      {
+        "w": "inbox",
+        "s": 13.76,
+        "e": 14.02
+      },
+      {
+        "w": "math",
+        "s": 14.02,
+        "e": 14.26
+      },
+      {
+        "w": "first.",
+        "s": 14.26,
+        "e": 14.48
+      },
+      {
+        "w": "Tempted",
+        "s": 15.14,
+        "e": 15.48
+      },
+      {
+        "w": "by",
+        "s": 15.48,
+        "e": 15.64
+      },
+      {
+        "w": "Autopilot?",
+        "s": 15.64,
+        "e": 16.26
+      },
+      {
+        "w": "Let",
+        "s": 16.82,
+        "e": 17.04
+      },
+      {
+        "w": "AI",
+        "s": 17.04,
+        "e": 17.34
+      },
+      {
+        "w": "assist",
+        "s": 17.34,
+        "e": 17.8
+      },
+      {
+        "w": "and",
+        "s": 17.8,
+        "e": 18.16
+      },
+      {
+        "w": "keep",
+        "s": 18.16,
+        "e": 18.36
+      },
+      {
+        "w": "the",
+        "s": 18.36,
+        "e": 18.54
+      },
+      {
+        "w": "judgment",
+        "s": 18.54,
+        "e": 18.82
+      },
+      {
+        "w": "human,",
+        "s": 18.82,
+        "e": 19.26
+      },
+      {
+        "w": "and",
+        "s": 19.76,
+        "e": 20.04
+      },
+      {
+        "w": "whichever",
+        "s": 20.04,
+        "e": 20.26
+      },
+      {
+        "w": "one",
+        "s": 20.26,
+        "e": 20.6
+      },
+      {
+        "w": "you",
+        "s": 20.6,
+        "e": 20.72
+      },
+      {
+        "w": "pick.",
+        "s": 20.72,
+        "e": 20.94
+      },
+      {
+        "w": "Fix",
+        "s": 21.54,
+        "e": 21.84
+      },
+      {
+        "w": "the",
+        "s": 21.84,
+        "e": 22.04
+      },
+      {
+        "w": "offer",
+        "s": 22.04,
+        "e": 22.28
+      },
+      {
+        "w": "before",
+        "s": 22.28,
+        "e": 22.58
+      },
+      {
+        "w": "you",
+        "s": 22.58,
+        "e": 22.82
+      },
+      {
+        "w": "blame",
+        "s": 22.82,
+        "e": 23.1
+      },
+      {
+        "w": "the",
+        "s": 23.1,
+        "e": 23.26
+      },
+      {
+        "w": "tool.",
+        "s": 23.26,
+        "e": 23.54
+      },
+      {
+        "w": "Prices",
+        "s": 24.2,
+        "e": 24.46
+      },
+      {
+        "w": "in",
+        "s": 24.46,
+        "e": 24.72
+      },
+      {
+        "w": "this",
+        "s": 24.72,
+        "e": 24.86
+      },
+      {
+        "w": "space",
+        "s": 24.86,
+        "e": 25.06
+      },
+      {
+        "w": "change",
+        "s": 25.06,
+        "e": 25.44
+      },
+      {
+        "w": "constantly,",
+        "s": 25.44,
+        "e": 25.94
+      },
+      {
+        "w": "so",
+        "s": 26.2,
+        "e": 26.38
+      },
+      {
+        "w": "the",
+        "s": 26.38,
+        "e": 26.48
+      },
+      {
+        "w": "current",
+        "s": 26.48,
+        "e": 26.7
+      },
+      {
+        "w": "numbers",
+        "s": 26.7,
+        "e": 27.02
+      },
+      {
+        "w": "are",
+        "s": 27.02,
+        "e": 27.24
+      },
+      {
+        "w": "in",
+        "s": 27.24,
+        "e": 27.34
+      },
+      {
+        "w": "the",
+        "s": 27.34,
+        "e": 27.42
+      },
+      {
+        "w": "description.",
+        "s": 27.42,
+        "e": 27.78
+      },
+      {
+        "w": "Drop",
+        "s": 27.78,
+        "e": 28.58
+      },
+      {
+        "w": "a",
+        "s": 28.58,
+        "e": 28.74
+      },
+      {
+        "w": "comment",
+        "s": 28.74,
+        "e": 29.02
+      },
+      {
+        "w": "with",
+        "s": 29.02,
+        "e": 29.22
+      },
+      {
+        "w": "the",
+        "s": 29.22,
+        "e": 29.32
+      },
+      {
+        "w": "stack",
+        "s": 29.32,
+        "e": 29.54
+      },
+      {
+        "w": "you're",
+        "s": 29.54,
+        "e": 29.76
+      },
+      {
+        "w": "running",
+        "s": 29.76,
+        "e": 29.94
+      },
+      {
+        "w": "right",
+        "s": 29.94,
+        "e": 30.14
+      },
+      {
+        "w": "now,",
+        "s": 30.14,
+        "e": 30.42
+      },
+      {
+        "w": "or",
+        "s": 30.58,
+        "e": 30.7
+      },
+      {
+        "w": "the",
+        "s": 30.7,
+        "e": 30.82
+      },
+      {
+        "w": "one",
+        "s": 30.82,
+        "e": 31.0
+      },
+      {
+        "w": "you're",
+        "s": 31.0,
+        "e": 31.12
+      },
+      {
+        "w": "building.",
+        "s": 31.12,
+        "e": 31.38
+      },
+      {
+        "w": "And",
+        "s": 31.9,
+        "e": 32.06
+      },
+      {
+        "w": "if",
+        "s": 32.06,
+        "e": 32.16
+      },
+      {
+        "w": "you",
+        "s": 32.16,
+        "e": 32.26
+      },
+      {
+        "w": "want",
+        "s": 32.26,
+        "e": 32.42
+      },
+      {
+        "w": "the",
+        "s": 32.42,
+        "e": 32.54
+      },
+      {
+        "w": "next",
+        "s": 32.54,
+        "e": 32.74
+      },
+      {
+        "w": "step,",
+        "s": 32.74,
+        "e": 33.04
+      },
+      {
+        "w": "the",
+        "s": 33.5,
+        "e": 33.62
+      },
+      {
+        "w": "5",
+        "s": 33.62,
+        "e": 33.88
+      },
+      {
+        "w": "-mail",
+        "s": 33.88,
+        "e": 34.1
+      },
+      {
+        "w": "sequence",
+        "s": 34.1,
+        "e": 34.52
+      },
+      {
+        "w": "I'd",
+        "s": 34.52,
+        "e": 34.86
+      },
+      {
+        "w": "load",
+        "s": 34.86,
+        "e": 35.02
+      },
+      {
+        "w": "into",
+        "s": 35.02,
+        "e": 35.2
+      },
+      {
+        "w": "the",
+        "s": 35.2,
+        "e": 35.34
+      },
+      {
+        "w": "Starter",
+        "s": 35.34,
+        "e": 35.66
+      },
+      {
+        "w": "Stack",
+        "s": 35.66,
+        "e": 35.9
+      },
+      {
+        "w": "is",
+        "s": 35.9,
+        "e": 36.16
+      },
+      {
+        "w": "in",
+        "s": 36.16,
+        "e": 36.28
+      },
+      {
+        "w": "the",
+        "s": 36.28,
+        "e": 36.38
+      },
+      {
+        "w": "video",
+        "s": 36.38,
+        "e": 36.64
+      },
+      {
+        "w": "on",
+        "s": 36.64,
+        "e": 36.9
+      },
+      {
+        "w": "screen",
+        "s": 36.9,
+        "e": 37.16
+      },
+      {
+        "w": "right",
+        "s": 37.16,
+        "e": 37.4
+      },
+      {
+        "w": "now.",
+        "s": 37.4,
+        "e": 37.66
+      }
+    ],
+    "wav": "voice/recap.wav"
+  }
+]

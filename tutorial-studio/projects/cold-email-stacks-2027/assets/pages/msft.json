@@ -1,0 +1,33 @@
+{
+ "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730",
+ "width": 1440,
+ "height": 9000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "we have made a decision to reject messages that don't pass the required authentication requirements detailed above": [
+   [
+    331,
+    2590,
+    823,
+    21
+   ]
+  ],
+  "550; 5.7.515 Access denied": [
+   [
+    411,
+    2618,
+    188,
+    21
+   ]
+  ],
+  "For domains sending over 5,000 emails per day, Outlook will soon require compliance with SPF, DKIM, DMARC.": [
+   [
+    180,
+    1692,
+    778,
+    21
+   ]
+  ]
+ }
+}

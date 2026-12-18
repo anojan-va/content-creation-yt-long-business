@@ -1,0 +1,31 @@
+{
+ "url": "https://senders.yahooinc.com/best-practices/",
+ "width": 1440,
+ "height": 6907,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "Keep your spam rate below 0.3%": [
+   [
+    462,
+    1505,
+    236,
+    20
+   ]
+  ],
+  "Implement a functioning list-unsubscribe header, which supports one-click unsubscribe for marketing and subscribed messages": [
+   [
+    462,
+    2035,
+    506,
+    20
+   ],
+   [
+    462,
+    2059,
+    415,
+    20
+   ]
+  ]
+ }
+}

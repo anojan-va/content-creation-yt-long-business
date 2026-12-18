@@ -1,7 +1,7 @@
 // Capture a web page for motion.py's "browser" layout: a full-page PNG plus the line boxes of quoted text.
 //
 //   node tools/page_capture.mjs --url <url> --out projects/<slug>/assets/pages/<name>.png \
-//        [--find "exact sentence"]... [--width 1440] [--scale 2] [--max-height 9000] [--around 1400] [--expand 1] [--css "..."]
+//        [--find "exact sentence"]... [--width 1440] [--scale 2] [--max-height 9000] [--around 1400] [--expand 1] [--css "..."] [--no-popups 1] [--ua "..."]
 //
 // Writes <name>.png (device pixels = CSS px * scale) and <name>.json:
 //   {"url", "width", "height", "scale", "finds": {"<text>": [[x, y, w, h], ...one box per rendered line]}}
@@ -30,10 +30,12 @@ if (!opt.url || !opt.out) { console.error('need --url and --out'); process.exit(
 const width = +(opt.width || 1440), scale = +(opt.scale || 2), maxH = +(opt['max-height'] || 9000);
 
 const browser = await pw.chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
-const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: scale });
+const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: scale,
+  // headless Chrome's default UA ("HeadlessChrome") gets blocked by some sites (e.g. Microsoft Tech Community)
+  userAgent: opt.ua || 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' });
 await page.goto(opt.url, { waitUntil: 'networkidle', timeout: 60000 }).catch(() => {});
 await page.waitForTimeout(1500);
-try { await dismissPopups(page); } catch {}
+if (!("no-popups" in opt)) { try { await dismissPopups(page); } catch {} }   // --no-popups 1: some sites send the dismiss click to another page
 if (opt.css) await page.addStyleTag({ content: opt.css });   // --css "selector{display:none!important}": hide embeds/ads
 if (opt.expand) {   // --expand 1: open accordions / <details> so collapsed text can be found and captured
   await page.evaluate(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); });
@@ -58,7 +60,7 @@ for (const f of opt.find) {
   const boxes = await page.evaluate((needle) => {
     const norm = (s) => s.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
     const want = norm(needle);
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const walker = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
     const nodes = []; let full = '';
     while (walker.nextNode()) {
       const n = walker.currentNode;

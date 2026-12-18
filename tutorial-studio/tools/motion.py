@@ -438,6 +438,63 @@ class Scene:
             self.js.append(f"tl.fromTo('#{i}',{{boxShadow:'0 0 0px {self.acc}00'}},{{boxShadow:'0 0 40px {self.acc}aa',duration:.25,yoyo:true,repeat:1}},{n3(t0 + 0.3)});")
             self.sfx.append((t0, "pop" if icn != "x" else "buzz", -12 if icn != "x" else -16))
 
+    def L_tower(self):
+        """Stack of blocks built bottom-up ("blocks"[0] = bottom), each dropping in on its cue.
+        blocks: [{"text", "sub", "t", "tone", "logos": ["assets/logos/chips/x.png", ...], "n": "1"}]
+        "fall": {"t": cue}         wobble, then the blocks tumble off screen (a tower built the wrong way)
+        "crown": {"text", "sub", "t"}   an extra glowing block lands on top
+        "hl": [{"i": k, "t": cue}]  pulse block k later (when it is named again)"""
+        v = self.v
+        self.background()
+        blocks = list(v["blocks"])
+        crown = v.get("crown")
+        n = len(blocks) + (1 if crown else 0)
+        top = 210 if v.get("title") else 90
+        if v.get("title"):
+            body, toks = self.rich(v["title"])
+            self.html.append(f'<div class="ltitle wt">{body}</div>')
+            self.reveal(toks, 0.1, 0.04)
+        self.pill_label(v.get("label"), 0.05, 150, 90 if not v.get("title") else 60, center=False)
+        gap = 14
+        bh = min(132, (H - top - 70 - gap * (n - 1)) / n)
+        bw = v.get("width", 1240)
+        x = (W - bw) / 2
+        bottom = H - 70
+        self.html.append('<div id="tw" class="tw">')
+        for k, b in enumerate(blocks + ([dict(crown, crown=True)] if crown else [])):
+            y = bottom - (k + 1) * bh - k * gap
+            i = self.id("tb")
+            t0 = self.t(b.get("t"), 0.3 + k * 0.35) if b.get("t") is not None else 0.3 + k * 0.35
+            tone = TONES.get(b.get("tone", "white"), b.get("tone", "#fff"))
+            num = "" if b.get("crown") else f'<div class="tnum" style="background:{tone}">{esc(str(b.get("n", k + 1)))}</div>'
+            logos = "".join(f'<img class="tlogo" src="{self.asset(l)}">' for l in b.get("logos", []))
+            sub = f'<div class="tsub">{esc(b["sub"])}</div>' if b.get("sub") else ""
+            body, _ = self.rich(b["text"], "ttok")
+            cls = "tblk tcrown" if b.get("crown") else "tblk"
+            self.html.append(f'<div id="{i}" class="{cls}" style="left:{x:.0f}px;top:{y:.0f}px;width:{bw}px;height:{bh:.0f}px;border-color:{tone}">'
+                             f'{num}<div class="ttx" style="font-size:{int(min(bh * 0.42, 58))}px">{body}{sub}</div><div class="tlogos" style="height:{bh * 0.62:.0f}px">{logos}</div></div>')
+            drop = -(y + bh + 80)
+            self.js.append(f"tl.fromTo('#{i}',{{y:{drop:.0f},opacity:0}},{{y:0,opacity:1,duration:.55,ease:'bounce.out'}},{n3(max(0, t0 - 0.35))});")
+            for j, _l in enumerate(b.get("logos", [])):
+                self.js.append(f"tl.fromTo('#{i} .tlogo:nth-child({j + 1})',{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:.35,ease:'back.out(2)'}},{n3(t0 + 0.25 + j * 0.18)});")
+            if b.get("crown"):
+                self.js.append(f"tl.fromTo('#{i}',{{boxShadow:'0 0 0px #FFD400'}},{{boxShadow:'0 0 90px #FFD400',duration:.6,yoyo:true,repeat:3}},{n3(t0 + 0.2)});")
+                self.sfx.append((t0, "impact", -10))
+            else:
+                self.sfx.append((t0, "hit", -17))
+        for h in v.get("hl", []):
+            th = self.t(h.get("t"), 1.0)
+            self.js.append(f"tl.fromTo('#tw .tblk:nth-child({h['i'] + 1})',{{scale:1}},{{scale:1.06,duration:.25,yoyo:true,repeat:1,ease:'power2.out'}},{n3(th)});")
+        self.html.append('</div>')
+        f = v.get("fall")
+        if f:
+            tf = self.t(f.get("t"), self.D * 0.6)
+            self.js.append(f"tl.to('#tw',{{rotation:3,transformOrigin:'50% 100%',duration:.18,yoyo:true,repeat:5,ease:'sine.inOut'}},{n3(tf - 1.1)});")
+            for k in range(len(blocks)):
+                kk = len(blocks) - 1 - k
+                self.js.append(f"tl.to('#tw .tblk:nth-child({kk + 1})',{{y:{H + 300},x:{(-1) ** k * (120 + 60 * k)},rotation:{(-1) ** k * (25 + 9 * k)},duration:.75,ease:'power2.in'}},{n3(tf + k * 0.07)});")
+            self.sfx.append((tf + 0.35, "glass_break", -12))
+
     def L_compare(self):
         v = self.v
         self.background()
@@ -1310,6 +1367,15 @@ html,body{margin:0;background:#000}
 .num{font:190px/1 Anton;color:#fff;text-shadow:0 10px 50px rgba(0,0,0,.6)}.num .suf,.num .pre{color:$ACC}
 .unit{font:46px/1 PopX;letter-spacing:10px;margin-top:6px;color:#fff}
 .statsub{position:absolute;left:0;right:0;bottom:60px;text-align:center;margin:0}
+.tw{position:absolute;inset:0}
+.tblk{position:absolute;display:flex;align-items:center;gap:26px;padding:0 30px;border-radius:22px;border:3px solid #fff;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05));box-shadow:0 18px 40px rgba(0,0,0,.45);color:#fff;backdrop-filter:none}
+.tnum{flex:none;width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 46px/1 Anton;color:#0b0d12}
+.ttx{flex:1;font-family:Anton;text-transform:uppercase;letter-spacing:.5px;line-height:1.02}
+.tsub{font:600 26px/1.2 PopS,PopX,sans-serif;text-transform:none;opacity:.8;margin-top:6px;letter-spacing:0}
+.tlogos{display:flex;gap:14px;align-items:center}
+.tlogo{height:100%;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.tcrown{background:linear-gradient(180deg,#FFD400,#F59E0B);color:#111;border-color:#FFE680;justify-content:center;text-align:center}
+.tcrown .ttx{color:#111}
 .ltitle{position:absolute;left:150px;right:150px;top:70px;font:84px/1.1 Anton;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.5)}
 .ltitle.wt{text-align:center;top:46px;font-size:78px}
 .item{position:absolute;display:flex;align-items:center;gap:34px;padding:0 40px;box-sizing:border-box;border-radius:28px;

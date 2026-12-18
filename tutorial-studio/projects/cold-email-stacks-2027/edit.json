@@ -2219,29 +2219,29 @@
      "panels": [
       {
        "big": "STARTER",
-       "big_size": 84,
-       "label": "Lean · protect your domains",
+       "big_size": 96,
+       "sub": "Lean · protect your domains",
        "t": "w:starter",
        "tone": "blue"
       },
       {
        "big": "SIGNAL",
-       "big_size": 84,
-       "label": "Fewer, smarter emails",
+       "big_size": 96,
+       "sub": "Fewer, smarter emails",
        "t": "w:signal",
        "tone": "green"
       },
       {
        "big": "AGENCY",
-       "big_size": 84,
-       "label": "Do the inbox math first",
+       "big_size": 96,
+       "sub": "Do the inbox math first",
        "t": "w:agency",
        "tone": "amber"
       },
       {
        "big": "AUTOPILOT",
-       "big_size": 84,
-       "label": "AI assists · humans judge",
+       "big_size": 96,
+       "sub": "AI assists · humans judge",
        "t": "w:autopilot",
        "tone": "red"
       }

@@ -252,10 +252,10 @@ S = {
  ],
  "recap": [
   (0, M(layout="split", style="cols", palette="dark", sfx=False, enter="ontime", header={"text": "Which stack are *you?*", "t": 0.05}, panels=[
-      {"big": "STARTER", "big_size": 84, "label": "Lean · protect your domains", "t": "w:starter", "tone": "blue"},
-      {"big": "SIGNAL", "big_size": 84, "label": "Fewer, smarter emails", "t": "w:signal", "tone": "green"},
-      {"big": "AGENCY", "big_size": 84, "label": "Do the inbox math first", "t": "w:agency", "tone": "amber"},
-      {"big": "AUTOPILOT", "big_size": 84, "label": "AI assists · humans judge", "t": "w:autopilot", "tone": "red"}])),
+      {"big": "STARTER", "big_size": 96, "sub": "Lean · protect your domains", "t": "w:starter", "tone": "blue"},
+      {"big": "SIGNAL", "big_size": 96, "sub": "Fewer, smarter emails", "t": "w:signal", "tone": "green"},
+      {"big": "AGENCY", "big_size": 96, "sub": "Do the inbox math first", "t": "w:agency", "tone": "amber"},
+      {"big": "AUTOPILOT", "big_size": 96, "sub": "AI assists · humans judge", "t": "w:autopilot", "tone": "red"}])),
   ("whichever", M(layout="kinetic", text="Fix the *offer*\nbefore you blame the tool.", palette="red", sync=True, style="up", sfx=False, **CUT)),
   ("prices", M(layout="fan", title="Current prices · *in the description*", palette="blue", aspect="16:10", stagger=0.2, sfx=False, captions=False, **CUT,
         items=[{"src": PG + "instantly.png", "label": "Instantly"}, {"src": PG + "smartlead.png", "label": "Smartlead"},

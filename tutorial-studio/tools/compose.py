@@ -25,7 +25,8 @@ Visual types (all coordinates are in a 1920x1080 frame):
   grid     {"title": "These channels get *millions*", "card_aspect": "9:16|16:9|1:1",
             "items": [{"src": "assets/a.mp4", "label": "Zelva", "views": "903K"}, ...], "callouts": [...]}
   motion   {"layout": "kinetic|stat|list|compare|media|wall|fan|doc|question|cta", ...}  HyperFrames/GSAP motion graphics
-           (see tools/motion.py). Any visual may set "tr": "smoothleft|zoomin|fadewhite|cut|..." = transition INTO it,
+           (see tools/motion.py). Any visual may set "sfx_cues": [[t, "pop", -12], ...] (sounds for events baked into a clip),
+           "tr": "smoothleft|zoomin|fadewhite|cut|..." = transition INTO it,
            and "captions": false to hide word captions while it is on screen.
 Callout/zoom "t" is seconds from the visual's start, or "w:<word>" / "w:<word>#2" = when that word is spoken.
 """
@@ -607,6 +608,8 @@ def main():
                 render_clip(v, d + tail, brand, out, bdir, local_sfx, t_abs, pe["words"], vst, P)
         if typ in ("card",):
             local_sfx = [x for x in local_sfx if not (x[1] == "whoosh" and abs(x[0] - t_abs) < 0.01)]
+        # "sfx_cues": [[t_seconds_from_visual_start, name, db], ...] = extra sounds for events baked into a clip
+        local_sfx += [(t_abs + float(c[0]), c[1], float(c[2])) for c in v.get("sfx_cues", []) if float(c[0]) < d]
         if f["tr"] and TR_SFX.get(f["tr"], ("whoosh", -12)):
             nm, db = TR_SFX.get(f["tr"], ("whoosh", -12))
             local_sfx.append((max(0, t_abs - 0.12), nm, db))

@@ -25,6 +25,8 @@ Read `docs/faceless-channel-plan.md` (niche, formats, topics) and `tutorial-stud
 3. **Script:** write `projects/<slug>/script.md` as `## id | Chapter title` sections following the anatomy
    (hook → proof → what you need → steps → result → monetise → CTA). Aim for about 140 words per minute of video.
    Each step section must be 10 s or longer, so YouTube chapters work. Show the user the script before voicing it.
+   Write it with `tutorial-studio/references/storytelling-playbook.md`: last line first, but/therefore beats, one sentence
+   per line, zoomed-in true micro-stories that end with "the reason I'm telling you this". Run its pre-voice checklist on every draft.
 4. **Showcase example:** on this channel the showcase is the real asset the video teaches: the working script and the CSV it
    produced, the n8n/Claude Code automation running, the campaign dashboard (owner-supplied, blurred). Build or record it for real.
    For videos *about* content tools, the existing studios still apply:

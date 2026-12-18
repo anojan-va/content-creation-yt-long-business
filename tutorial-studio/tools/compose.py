@@ -640,7 +640,8 @@ def main():
     vin, vfc = [], []
     for k, f in enumerate(flat):
         vin += ["-i", segs[k]]
-        vfc.append(f"[{k}:v]settb=AVTB,fps={FPS},format=yuv420p,setsar=1[s{k}]")
+        # pad by cloning the last frame: a segment a frame short would push the next xfade offset past its end and end the timeline
+        vfc.append(f"[{k}:v]settb=AVTB,fps={FPS},format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration=1[s{k}]")
     cur = "s0"
     for k in range(1, len(flat)):
         tr = flat[k]["tr"]

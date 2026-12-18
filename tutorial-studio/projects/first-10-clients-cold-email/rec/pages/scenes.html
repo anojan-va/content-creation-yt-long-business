@@ -35,6 +35,7 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#EDE6D8
 .env .lab{font-weight:700;font-size:26px;color:#1B1A17;margin-top:10px}
 .env .day{position:absolute;top:24px;right:26px;font-weight:700;font-size:20px;color:#1F6FEB;background:#E6F0FF;padding:6px 12px;border-radius:99px}
 .env .ln{height:12px;border-radius:6px;background:#E7E1D4;margin-top:14px}
+.tag.chip{background:#FFFDF8;padding:12px 20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.18);letter-spacing:.06em}
 .tag{font-family:Inter;font-weight:700;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:#6B6455}
 .img{background:#FFFDF8;padding:14px;box-shadow:0 28px 50px rgba(40,30,10,.22),0 2px 6px rgba(0,0,0,.1);border-radius:10px}
 .img img{display:block;width:100%;border-radius:4px}
@@ -81,7 +82,7 @@ function build(spec){
       d.appendChild(inner);it.ws=words(e,inner);it.spans=[...inner.querySelectorAll('.w')];
       if(e.align==='center'){d.style.left=((e.x||0)-(e.w||0)/2)+'px'}
     }else if(e.k==='stamp'){d.classList.add('stamp');if(e.tone)d.classList.add(e.tone);d.style.fontSize=(e.size||56)+'px';d.textContent=e.text}
-    else if(e.k==='tag'){d.classList.add('tag');if(e.color)d.style.color=e.color;d.textContent=e.text;if(e.size)d.style.fontSize=e.size+'px'}
+    else if(e.k==='tag'){d.classList.add('tag');if(e.chip)d.classList.add('chip');if(e.color)d.style.color=e.color;d.textContent=e.text;if(e.size)d.style.fontSize=e.size+'px'}
     else if(e.k==='env'){d.classList.add('env');d.style.width=(e.w||300)+'px';d.style.height=(e.h||380)+'px';
       d.innerHTML=`<div class="day">${e.day||''}</div><div class="n">${e.n||''}</div><div class="lab">${e.text||''}</div>`+
         [88,100,72,94,60].slice(0,e.lines||5).map(p=>`<div class="ln" style="width:${p}%"></div>`).join('')}

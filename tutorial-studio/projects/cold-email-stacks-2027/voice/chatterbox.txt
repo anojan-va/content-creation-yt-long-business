@@ -1,0 +1,83 @@
+hook_01|[narration] Here's something most people running cold email still haven't noticed.
+hook_02|For years, a bad cold email just went to spam. Annoying, but you'd survive it. You'd tweak a subject line... and try again.
+hook_03|That era's over. Deliverability teams are now reporting that Gmail and Yahoo reject a lot of non-compliant bulk mail right at the server. Not spam. [dramatic] Rejected.
+hook_04|Your email doesn't even get the chance to be ignored.
+hook_05|So when someone asks, "what's the best cold email tool for twenty twenty-seven?"... honestly? Wrong question.
+hook_06|The real question is: what's the best stack. One tool won't save you. The wrong combination will quietly kill you.
+hook_07|In the next ten minutes, I'm giving you four complete stacks. One costs about as much as a gym membership. Another is the machine agencies use to send ten thousand emails a day.
+hook_08|And stay for the end... because almost every stack is missing one layer. It costs nothing, and it's usually why people with great tools still book zero calls.
+layers_01|Before the stacks, give me ten seconds on how to think about this. It'll make every tool choice obvious.
+layers_02|Every cold email stack has five layers.
+layers_03|One: Inboxes. The domains and mailboxes you send from.
+layers_04|Two: Data. Who you're emailing.
+layers_05|Three: Verification. Making sure those addresses actually exist.
+layers_06|Four: the Sender. The software that sends, rotates, and follows up.
+layers_07|Five: the Brain. Signals, enrichment, personalization. The stuff that answers... why this person, why now?
+layers_08|Most people buy layer four first. Shiny dashboard, nice onboarding. Then they wonder why nothing lands.
+layers_09|That's backwards. Build from the bottom up. Inboxes first. Always.
+rules_01|Quick ground rules, because every stack below assumes them. Seriously, screenshot this part.
+rules_02|Never send cold email from your main company domain. Buy separate look-alike domains. If one gets burned, your invoices and your team's email don't go down with it.
+rules_03|Authenticate everything: S P F, D KIM, and D MARC. That's not optional at any volume, and Outlook adopted nearly the same rules as Gmail and Yahoo back in twenty twenty-five.
+rules_04|Add a one-click unsubscribe in the email header. A "reply stop" line at the bottom isn't enough anymore.
+rules_05|Keep each inbox around twenty to thirty emails a day. Google will let you send far more. That's the trap... the ceiling isn't the safe number.
+rules_06|Keep spam complaints under zero point three percent, and ideally way under.
+rules_07|And verify every list, every time. People change jobs constantly, so last quarter's clean list isn't clean anymore.
+rules_08|Okay. Stacks.
+starter_01|Stack number one. I call it the Starter Stack. It's for the solo founder, the freelancer, the small team that just needs meetings. Not volume. Meetings.
+starter_02|Inboxes: three secondary domains, with two or three Google Workspace or Microsoft inboxes on each. Buy them through a cold email inbox reseller, and you'll often pay a few dollars per inbox instead of full retail.
+starter_03|Once warmed up, that's roughly a hundred and fifty to two hundred emails a day. That's more than enough.
+starter_04|Data: Apollo's paid plan. Its filters are still some of the best for narrowing by job title, industry, and company size.
+starter_05|Verification: Million Verifier, or something similar. It's pay-as-you-go, cheap, and not optional.
+starter_06|Sender: Instantly or Smartlead. Both have warmup, inbox rotation, and plans that don't charge per inbox, which matters later.
+starter_07|The total usually lands somewhere around a hundred and fifty to two hundred and fifty dollars a month, depending on the plans you pick.
+starter_08|Now, my frank take on Instantly versus Smartlead, because everyone asks.
+starter_09|Instantly is the easier one: clean, fast to set up, with solid deliverability testing built in. Smartlead gives you more control, and it tends to win with people who like tinkering, or who manage lots of clients.
+starter_10|Neither is wrong. Pick the one you'll actually log into.
+starter_11|What I'd skip at this level: lifetime deals and nine-dollar senders. When your sender cuts corners on infrastructure, you're the one who pays for it.
+interrupt_01|Quick gut check. If your reply rate is under one percent, a better tool almost never fixes it. Better targeting does.
+interrupt_02|Which is exactly what stack two is built for.
+signal_01|Stack two: the Signal Stack. It's for teams that have the basics down, and now want replies... not just sends.
+signal_02|The idea is simple. Stop emailing people because they match a filter. Email them because something just happened.
+signal_03|They raised money. They're hiring salespeople. A new sales leader just started. They switched tools.
+signal_04|A trigger gives you a real reason to reach out, and the email almost writes itself.
+signal_05|Inboxes and verification: the same as the Starter Stack, maybe twice the size. Upgrade to a verifier that handles catch-all addresses.
+signal_06|Those are emails a server won't confirm either way, and most people just throw them out... which wastes a real chunk of a good list.
+signal_07|Data and Brain: this is where Clay comes in. Pull leads, enrich them from several sources at once, detect those signals, and use AI to write one relevant line per prospect.
+signal_08|Clay now has its own sequencer too, though plenty of teams still push leads into Instantly or Smartlead.
+signal_09|Sender: Smartlead or Instantly. CRM: Pipedrive or HubSpot, so replies don't go to die in an inbox nobody checks.
+signal_10|Cost: roughly three hundred to seven hundred dollars a month, mostly depending on how many credits you burn. Clay credits add up fast, so watch them.
+signal_11|The number that matters here isn't emails sent. It's the share of your emails that had a real reason to exist.
+agency_01|Stack three: the Agency Machine. This is volume. Tens or hundreds of thousands of emails a month, spread across multiple clients.
+agency_02|At this scale, the math changes everything. Watch.
+agency_03|Say you want ten thousand emails a day. At twenty-five per inbox, that's four hundred inboxes.
+agency_04|At around three-fifty each through a reseller, that's about fourteen hundred dollars a month... just for inboxes. Before software. Before data.
+agency_05|So here, picking a sender comes down to sub-accounts and cost per email. Tools like Email Bison and Plus Vibe were built for this, with unlimited client workspaces and big monthly caps.
+agency_06|They run roughly five to six hundred dollars a month. That's expensive for a solo sender, but cheap per email for an agency.
+agency_07|Data: Apollo alone won't keep up. Agencies mix databases, Clay or API-based lead sources, and sometimes lists they build themselves, like local businesses pulled from maps listings.
+agency_08|Those leads get far fewer cold emails than the usual LinkedIn crowd.
+agency_09|Verification: bulk, on every single list. At this volume, a three percent bounce rate isn't a stat. It's a fire.
+agency_10|The real risk at this level: one sloppy client campaign can burn shared infrastructure. Give every client separate domains. Always.
+autopilot_01|Stack four is the one everyone wants in twenty twenty-seven: the Autopilot Stack. AI SDRs. Agents that find leads, write emails, handle replies, and book calls. Plug it in, go to the beach.
+autopilot_02|I'll be straight with you. Use AI everywhere in your stack... except the parts that need judgment.
+autopilot_03|AI is incredible at the boring stuff. It cleans names, so no more "Hi JOHN", or "Hi Acme Holdings LLC". It sorts replies, drafts first lines, and scores leads.
+autopilot_04|But choosing who to target, deciding what to offer, and reading a reply that says "maybe next quarter"... are still human jobs.
+autopilot_05|When AI makes those calls, you get thousands of emails that sound like everyone else's, and buyers can smell it now.
+autopilot_06|"I came across your profile and noticed..." Yeah. They've seen that forty times this week.
+autopilot_07|So the Autopilot Stack is really any of the stacks above, plus AI as the assistant. Not the boss.
+missing_01|Okay. The layer I promised you. The one missing from almost every stack.
+missing_02|[dramatic] It's not software. It's your offer... and what happens after someone replies.
+missing_03|You can have perfect inboxes, verified data, and beautiful signals. But if your offer is "want to hop on a quick call to learn about our services?"... nobody cares.
+missing_04|A good offer makes yes easy, and low risk. A free audit with a specific result. A teardown of their actual funnel. Something they'd want even if they never bought from you.
+missing_05|Part two is speed. When someone replies "interested", most stacks just... sit there.
+missing_06|A reply answered in five minutes, and one answered the next day, are two different conversations.
+missing_07|Some of the best operators even follow a positive reply with a quick phone call. Email opens the door. A human walks through it.
+missing_08|This layer costs zero dollars, and it usually does more than any tool upgrade.
+recap_01|Quick recap.
+recap_02|Just starting out? Starter Stack. Keep it lean, and protect your domains.
+recap_03|Want more replies? Signal Stack. Fewer, smarter emails.
+recap_04|Running clients? Agency Machine. Do the inbox math first.
+recap_05|Tempted by Autopilot? Let AI assist, and keep the judgment human.
+recap_06|And whichever one you pick... fix the offer before you blame the tool.
+recap_07|Prices in this space change constantly, so the current numbers are in the description.
+recap_08|Drop a comment with the stack you're running right now, or the one you're building.
+recap_09|And if you want the next step, the five-email sequence I'd load into the Starter Stack is in the video on screen right now.

@@ -1,0 +1,76 @@
+{
+  "title": "The 4 Cold Email Stacks That Still Work in 2027",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "mood": "hopeful",
+    "intensity": 0.35,
+    "volume_db": -26
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": "YOUR CHANNEL"
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "title",
+          "text": "THE 4 COLD EMAIL STACKS THAT STILL WORK IN 2027",
+          "sub": "FREE METHOD"
+        }
+      ]
+    },
+    {
+      "section": "proof",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "Why this niche works"
+        }
+      ]
+    },
+    {
+      "section": "step1",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "Step 1"
+        }
+      ]
+    },
+    {
+      "section": "result",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "The result"
+        }
+      ]
+    },
+    {
+      "section": "cta",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "cta",
+          "text": "FREE SKILL IN THE DESCRIPTION",
+          "sub": "Subscribe for part 2"
+        }
+      ]
+    }
+  ]
+}

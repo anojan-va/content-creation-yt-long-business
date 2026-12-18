@@ -10,10 +10,25 @@ NUM = {"16th":"sixteenth","18000":"eighteen thousand","2027":"twenty twenty seve
        "47":"four point seven","500":"five hundred","21":"twenty one","65":"sixty five","neil":"neal",
        "1":"one","2":"two","3":"three","4":"four","5":"five","10":"ten","15th":"fifteenth","2025":"twenty twenty five","30":"thirty",
        "8000":"eight thousand","20":"twenty","31st":"thirty first","1st":"first","halperin":"halprin","halpern":"halprin"}
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+def spell(n):
+    """Spoken form of a whole number (years 2000-2099 as 'twenty twenty seven')."""
+    if 2010 <= n <= 2099: return "twenty " + spell(n - 2000)
+    if n < 20: return ONES[n]
+    if n < 100: return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    if n < 1000: return ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " and " + spell(n % 100))
+    if n < 1000000: return spell(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + spell(n % 1000))
+    return str(n)
+ACR = {"spf": "s p f", "dkim": "d kim", "dmarc": "d marc", "sdrs": "s d rs", "sdr": "s d r", "crm": "c r m", "api": "a p i", "llc": "l l c"}
 def norm(t):
     t = re.sub(r"\[[^\]]*\]", " ", t).lower().replace("$", "").replace("%", " percent").replace("4.7", "47").replace(",", "").replace("-", " ")
     w = re.sub(r"[^a-z0-9' ]", " ", t).split()
-    return " ".join(NUM.get(x, x) for x in w).split()
+    def say(x):  # any number not in NUM: spell it out, so "150" from Whisper matches "a hundred and fifty" in the script
+        if x in NUM: return NUM[x]
+        if x.isdigit(): return spell(int(x))
+        return ACR.get(x, x)
+    return " ".join(say(x) for x in w).replace("a hundred", "one hundred").split()
 def clean(path):
     """Silence breath/sigh noise in pauses between words (house rule: no sighs); cap long pauses at 0.6 s."""
     import soundfile as sf, numpy as np

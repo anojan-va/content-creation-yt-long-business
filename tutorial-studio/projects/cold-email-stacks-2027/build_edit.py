@@ -311,9 +311,10 @@ for sid, vis in S.items():
             assert v["dur"] >= 1.2, (sid, k, v["dur"])
         out.append(v)
     tl.append({"section": sid, "pad": 0.35, "visuals": out})
-# end screen: 10 s for YouTube's end-screen elements
-tl.append({"dur": 10, "chapter": False, "visuals": [M(layout="kinetic", text="Watch *next*", sub="the 5-email sequence for the Starter Stack",
-                                                       palette="dark", style="up", sfx=False, captions=False)]})
+# No end screen: there is no follow-up video yet, so the published cut ends at 559.85 s
+# (after "...or the one you're building."), with a 0.7 s fade. After compose.py, run:
+#   ffmpeg -i out/cold-email-stacks-2027.mp4 -t 559.85 -vf fade=t=out:st=559.15:d=0.7 -af afade=t=out:st=559.15:d=0.7 \
+#     -c:v libx264 -crf 18 -c:a aac -b:a 192k -movflags +faststart out/cold-email-stacks-2027_final.mp4
 
 cfg = json.load(open("edit.json"))
 cfg.update({

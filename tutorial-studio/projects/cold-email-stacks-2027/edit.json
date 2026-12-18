@@ -2326,22 +2326,6 @@
      "tr": "cut"
     }
    ]
-  },
-  {
-   "dur": 10,
-   "chapter": false,
-   "visuals": [
-    {
-     "type": "motion",
-     "layout": "kinetic",
-     "text": "Watch *next*",
-     "sub": "the 5-email sequence for the Starter Stack",
-     "palette": "dark",
-     "style": "up",
-     "sfx": false,
-     "captions": false
-    }
-   ]
   }
  ],
  "grade": {

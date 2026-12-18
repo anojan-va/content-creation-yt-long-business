@@ -20,15 +20,16 @@ def spell(n):
     if n < 1000: return ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " and " + spell(n % 100))
     if n < 1000000: return spell(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + spell(n % 1000))
     return str(n)
-ACR = {"spf": "s p f", "dkim": "d kim", "dmarc": "d marc", "sdrs": "s d rs", "sdr": "s d r", "crm": "c r m", "api": "a p i", "llc": "l l c"}
+ACR = {"spf": "s p f", "dkim": "d kim", "dmarc": "d marc", "sdrs": "s d rs", "sdr": "s d r", "crm": "c r m", "api": "a p i", "llc": "l l c", "b2b": "b to b"}
 def norm(t):
-    t = re.sub(r"\[[^\]]*\]", " ", t).lower().replace("$", "").replace("%", " percent").replace("4.7", "47").replace(",", "").replace("-", " ")
+    t = re.sub(r"\$(\d[\d,]*)", r"\1 dollars", re.sub(r"\[[^\]]*\]", " ", t)).lower().replace("$", "").replace("%", " percent").replace("4.7", "47").replace(",", "").replace("-", " ")
     w = re.sub(r"[^a-z0-9' ]", " ", t).split()
     def say(x):  # any number not in NUM: spell it out, so "150" from Whisper matches "a hundred and fifty" in the script
         if x in NUM: return NUM[x]
         if x.isdigit(): return spell(int(x))
         return ACR.get(x, x)
-    return " ".join(say(x) for x in w).replace("a hundred", "one hundred").split()
+    s = " " + " ".join(say(x) for x in w).replace("a hundred", "one hundred") + " "
+    return s.replace(" i t ", " it ").split()  # "I T" in the TTS text is said as "IT"
 def clean(path):
     """Silence breath/sigh noise in pauses between words (house rule: no sighs); cap long pauses at 0.6 s."""
     import soundfile as sf, numpy as np

@@ -141,6 +141,6 @@ recap_05|Email three shows the proof. Email four finds the right person.|0.4
 recap_06|And email five... closes the loop.|0.7
 recap_07|All five templates are in the description. So copy them, and make them yours.|0.7
 recap_08|Because most cold emails don't fail on email one.|0.4
-recap_09|They fail because there was never an email two.|0.9
+recap_09|They fail... because there was never... an email two.|0.9
 recap_10|Nobody remembers the stranger who emailed once.|0.6
 recap_11|They remember the one who kept showing up... with something useful.|0.3

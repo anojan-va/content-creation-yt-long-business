@@ -1,3 +1,42 @@
-projects/
+# screencast-studio projects (root only; tutorial-studio/projects/<slug> specs ARE committed)
+/projects/
 __pycache__/
 *.pyc
+node_modules/
+**/build/
+*.fc.txt
+.rec-*/
+# lead CSVs and other scraped personal data never go in git
+*.csv
+# rendered / recorded / captured media stays out of git (deliver via SendUserFile / Dropbox)
+tutorial-studio/projects/*/out/**/*.mp4
+tutorial-studio/projects/*/out/**/*.png
+tutorial-studio/projects/*/rec/**/*.mp4
+tutorial-studio/projects/*/rec/**/*.webm
+tutorial-studio/projects/*/assets/**/*.mp4
+tutorial-studio/projects/*/assets/**/*.webm
+tutorial-studio/projects/*/assets/**/*.mov
+tutorial-studio/projects/*/assets/**/*.png
+tutorial-studio/projects/*/assets/**/*.jpg
+tutorial-studio/projects/*/thumb/*.png
+tutorial-studio/projects/*/thumb/*.jpg
+tutorial-studio/projects/*/voice/**/*.wav
+tutorial-studio/projects/*/voice/**/*.mp3
+tutorial-studio/projects/*/voice/chatterbox/*.json
+tutorial-studio/projects/*/shorts/*.mp4
+aitrends-2d-studio/projects/*/out/
+whatif-3d-studio/projects/*/out/
+tutorial-studio/assets/anim/*.mov
+tutorial-studio/assets/anim/*.webm
+tutorial-studio/assets/anim/*_preview.mp4
+# shotlab: demos/libs/textures are synced from .claude/skills/video-shotcraft by tools/shot_render.mjs
+tutorial-studio/shotlab/src/demos/
+tutorial-studio/shotlab/src/lib/
+tutorial-studio/shotlab/src/entry.tsx
+tutorial-studio/shotlab/src/.synced
+tutorial-studio/shotlab/public/
+# showcase engines: third-party clones + rendered clips
+tutorial-studio/showcase/ext/
+tutorial-studio/showcase/**/*.mp4
+tutorial-studio/showcase/physics/bundle.js
+tutorial-studio/showcase/manim/media/

@@ -1,0 +1,40 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "dismissPopups": true,
+  "steps": [
+    {
+      "goto": "https://support.google.com/youtube/answer/1311392?hl=en",
+      "ms": 1200
+    },
+    {
+      "wait": 800
+    },
+    {
+      "highlight": "h1",
+      "ms": 1400
+    },
+    {
+      "scroll": 520,
+      "after": 800
+    },
+    {
+      "scroll": 650,
+      "after": 1000
+    },
+    {
+      "scroll": 650,
+      "after": 1000
+    },
+    {
+      "move": [
+        960,
+        520
+      ],
+      "ms": 600
+    }
+  ]
+}

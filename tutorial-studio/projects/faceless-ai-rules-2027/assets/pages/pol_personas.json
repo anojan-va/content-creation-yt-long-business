@@ -1,0 +1,31 @@
+{
+ "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+ "width": 1440,
+ "height": 1112,
+ "scale": 2,
+ "y0": 5881,
+ "finds": {
+  "An AI \"doctor\" providing medical diagnoses, health advice, or wellness remedies": [
+   [
+    227,
+    520,
+    587,
+    20
+   ]
+  ],
+  "AI-generated podcast hosts offering financial guidance, investment tips, or wealth management advice": [
+   [
+    227,
+    548,
+    601,
+    20
+   ],
+   [
+    227,
+    572,
+    148,
+    20
+   ]
+  ]
+ }
+}

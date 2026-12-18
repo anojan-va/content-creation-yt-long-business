@@ -1,0 +1,41 @@
+{
+ "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+ "width": 1440,
+ "height": 1144,
+ "scale": 2,
+ "y0": 1364,
+ "finds": {
+  "Main theme": [
+   [
+    209,
+    520,
+    86,
+    20
+   ]
+  ],
+  "Most viewed videos": [
+   [
+    209,
+    548,
+    144,
+    20
+   ]
+  ],
+  "Newest videos": [
+   [
+    209,
+    576,
+    106,
+    20
+   ]
+  ],
+  "Biggest proportion of watch time": [
+   [
+    209,
+    604,
+    241,
+    20
+   ]
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "title": "What If The Moon Disappeared",
+ "duration": 28.9,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.5,
+   "line": "What if the Moon suddenly disappeared?",
+   "scene": "Space: Earth and Moon, camera pushes in, the Moon glows red-hot and shatters into debris with a shockwave",
+   "tag": "HOOK",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -10,
+     "dur": 1.6
+    },
+    {
+     "at": 1.55,
+     "name": "impact",
+     "gain": -2
+    },
+    {
+     "at": 1.55,
+     "name": "glass_break",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.5,
+   "end": 5.3,
+   "line": "At first, the night just gets darker.",
+   "scene": "Night beach: the Moon fades from the sky, moonlight on the sea dies, stars remain",
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   },
+   "capY": 0.8
+  },
+  {
+   "id": "s03",
+   "start": 5.3,
+   "end": 8.3,
+   "line": "But the tides would shrink by about two thirds.",
+   "scene": "Day beach on a slope: the sea level drops and exposes sand; counter -66% TIDE HEIGHT",
+   "in": {
+    "type": "whip",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.1,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "capY": 0.6
+  },
+  {
+   "id": "s04",
+   "start": 8.3,
+   "end": 12.0,
+   "line": "Coastal life that depends on them would start to collapse.",
+   "scene": "Dusk low tide: coral on the exposed seabed loses its colour; warning banner",
+   "in": {
+    "type": "zoom"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "capY": 0.78
+  },
+  {
+   "id": "s05",
+   "start": 12.0,
+   "end": 16.25,
+   "line": "Without the Moon holding it steady, Earth's tilt begins to wobble.",
+   "scene": "Space: Earth with a glowing axis; the tilt angle wobbles further and further, live degree readout",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 3.3,
+     "name": "glitch",
+     "gain": -14
+    }
+   ],
+   "capY": 0.68
+  },
+  {
+   "id": "s06",
+   "start": 16.25,
+   "end": 19.65,
+   "line": "Over millions of years, seasons could swing from scorching",
+   "scene": "Scorched desert world under a burning sky, embers and smoke",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 2.85,
+     "name": "boom_real",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "capY": 0.75
+  },
+  {
+   "id": "s07",
+   "start": 19.65,
+   "end": 20.75,
+   "line": "to frozen.",
+   "scene": "Frozen snow world with falling snow",
+   "in": {
+    "type": "whip",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -10
+    }
+   ],
+   "capY": 0.75
+  },
+  {
+   "id": "s08",
+   "start": 20.75,
+   "end": 25.0,
+   "line": "So the Moon isn't just pretty. It keeps our planet stable.",
+   "scene": "Space: the debris flies back together and the Moon is restored, orbiting Earth",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "slowmo",
+     "gain": -14
+    },
+    {
+     "at": 1.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "capY": 0.72
+  },
+  {
+   "id": "s09",
+   "start": 25.0,
+   "end": 28.9,
+   "line": "Follow for more What Ifs.",
+   "scene": "Wide pull-back: Earth and Moon small in the stars (end card from the compositor)",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -14
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 12.0,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "start": 12.0,
+   "end": 20.75,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "start": 20.75,
+   "end": 28.9,
+   "mood": "wonder",
+   "intensity": 0.5
+  }
+ ]
+}

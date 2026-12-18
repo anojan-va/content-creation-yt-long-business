@@ -1,0 +1,10 @@
+hook_01|[narration] On November sixteenth... a Shorts channel opened YouTube Studio, and saw one word. [dramatic] Demonetized.
+hook_02|The creator later posted that more than eighteen thousand dollars of October earnings... just disappeared.
+hook_02b|And they weren't alone. For a whole week, faceless channels went down... one after another.
+hook_03|But here's the part nobody's talking about. That same week, other faceless channels... also using AI, also never showing a face... applied for monetization... and got approved.
+hook_04|So it's not AI that's getting people killed... It's something else. And by the end of this video, you'll know exactly what it is, which faceless styles are getting hit, and the four styles that are still getting paid going into twenty twenty-seven.
+proof_01|Let me show you why this is real... and why it's getting worse. In January, YouTube's CEO Neal Mohan wrote his yearly letter, and he called fighting AI slop a top priority for twenty twenty-six.
+proof_02|Same month, sixteen faceless channels were removed or wiped. Together, they had thirty-five million subscribers... and four point seven billion views.
+proof_03|Then Kapwing ran a test with a brand-new account. Of the first five hundred Shorts YouTube recommended, about twenty-one percent were AI slop. So YouTube had a problem. And in July, it rewrote how the rules are explained.
+proof_04|And then... November happened. One analysis counted about sixty-five replies from Team YouTube to creators who got hit. Guess how many of them said AI? [dramatic] None. The two most common reasons were generic or repetitive... and unsatisfying.
+proof_05|Hold on to that... because it changes everything.

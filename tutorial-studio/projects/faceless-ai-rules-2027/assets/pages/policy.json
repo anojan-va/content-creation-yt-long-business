@@ -1,0 +1,49 @@
+{
+ "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+ "width": 1440,
+ "height": 3840,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "July 15, 2025": [
+   [
+    249,
+    683,
+    89,
+    18
+   ]
+  ],
+  "Main theme": [
+   [
+    209,
+    1884,
+    86,
+    20
+   ]
+  ],
+  "Most viewed videos": [
+   [
+    209,
+    1912,
+    144,
+    20
+   ]
+  ],
+  "Newest videos": [
+   [
+    209,
+    1940,
+    106,
+    20
+   ]
+  ],
+  "Biggest proportion of watch time": [
+   [
+    209,
+    1968,
+    241,
+    20
+   ]
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "url": "https://support.google.com/youtube/answer/12843009?hl=en",
+ "width": 1440,
+ "height": 3060,
+ "scale": 3,
+ "y0": 0,
+ "finds": {
+  "Starting February 1, 2027, we are introducing updates to the YouTube Partner Program (YPP)": [
+   [
+    193,
+    576,
+    673,
+    20
+   ]
+  ],
+  "8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days": [
+   [
+    748,
+    1616,
+    113,
+    20
+   ],
+   [
+    193,
+    1640,
+    598,
+    20
+   ]
+  ]
+ }
+}

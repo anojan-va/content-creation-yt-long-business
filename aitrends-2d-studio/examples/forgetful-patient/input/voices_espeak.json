@@ -1,0 +1,7 @@
+{
+ "PATIENT": "en-us+m3",
+ "DOCTOR": {
+  "voice": "en-gb+m4",
+  "pitch": -8
+ }
+}

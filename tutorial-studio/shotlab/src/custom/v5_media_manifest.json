@@ -1,0 +1,487 @@
+{
+  "photos": {
+    "real_neal_mohan": {
+      "file": "v5/real_neal_mohan.jpg",
+      "source": "File:Neal Mohan, in New York City on September 19, 2023 - 53199232941 (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Neal_Mohan%2C_in_New_York_City_on_September_19%2C_2023_-_53199232941_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1400,
+      "height": 1866
+    },
+    "real_neal_mohan_stage": {
+      "file": "v5/real_neal_mohan_stage.jpg",
+      "source": "File:Neal Mohan at Brandcast in May 2026 (cropped).png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Neal_Mohan_at_Brandcast_in_May_2026_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1400,
+      "height": 2096
+    },
+    "real_yt_hq": {
+      "file": "v5/real_yt_hq.jpg",
+      "source": "File:901 Cherry Avenue.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/901_Cherry_Avenue.jpg/1920px-901_Cherry_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1074
+    },
+    "real_gold_award": {
+      "file": "v5/real_gold_award.jpg",
+      "source": "File:ONLY in JAPAN YouTuber Gold Award .jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ONLY_in_JAPAN_YouTuber_Gold_Award_.jpg/1920px-ONLY_in_JAPAN_YouTuber_Gold_Award_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1143
+    },
+    "real_creator_award_2": {
+      "file": "v5/real_creator_award_2.jpg",
+      "source": "File:Creator award.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Creator_award.jpg/1920px-Creator_award.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1280
+    },
+    "real_editing_desk": {
+      "file": "v5/real_editing_desk.jpg",
+      "source": "File:Editing Department of Faculty of Dramatic Arts in Belgrade, students work (1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade%2C_students_work_%281%29.jpg/1920px-Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade%2C_students_work_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1920,
+      "height": 1280
+    },
+    "real_davinci_timeline": {
+      "file": "v5/real_davinci_timeline.png",
+      "source": "File:DaVinci resolve 17 screenshot.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/DaVinci_resolve_17_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 1017
+    },
+    "real_blender_workspace": {
+      "file": "v5/real_blender_workspace.png",
+      "source": "File:Blender 28 Editing Workspace.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Blender_28_Editing_Workspace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "logos": {
+    "logo_youtube_white": {
+      "file": "v5/logo_youtube_white.svg",
+      "source": "File:YouTube 2024 (white text).svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/YouTube_2024_%28white_text%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1469,
+      "height": 317
+    },
+    "logo_youtube_icon": {
+      "file": "v5/logo_youtube_icon.svg",
+      "source": "File:YouTube full-color icon (2017).svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 512,
+      "height": 358
+    },
+    "logo_yt_shorts": {
+      "file": "v5/logo_yt_shorts.svg",
+      "source": "File:Youtube shorts icon.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Youtube_shorts_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 512,
+      "height": 636
+    }
+  },
+  "press": {
+    "src_ypp_2027": "v5/src_ypp_2027.png",
+    "src_policy_rename": "v5/src_policy_rename.png",
+    "src_policy_whole_channel": "v5/src_policy_whole_channel.png",
+    "src_kapwing_report": "v5/src_kapwing_report.png",
+    "src_cnet_trailers": "v5/src_cnet_trailers.png",
+    "src_neal_mohan": "v5/src_neal_mohan.png",
+    "src_neal_mohan_quote": "v5/src_neal_mohan_quote.png",
+    "src_outlierkit_purge": "v5/src_outlierkit_purge.png",
+    "real_yt_faceless_search": "v5/real_yt_faceless_search.png",
+    "real_mashable_trailers": "v5/real_mashable_trailers.png"
+  },
+  "youtube": {
+    "panic": [
+      {
+        "id": "m_KLkOb2bSQ",
+        "title": "How To Beat YouTube’s NEW AI Rules in 2027 (For Faceless Channels)",
+        "channel": "Romayroh\n  \n  \n  \n    Romayroh",
+        "views": "61K",
+        "age": "4d ago",
+        "isShort": false,
+        "file": "v5/yt_panic_1.jpg"
+      },
+      {
+        "id": "aZWjjdFuH-U",
+        "title": "New YouTube's Algorithm ENDS Faceless AI YouTube Channels 🥲️",
+        "channel": "Tim Danilov Biz\n  \n  \n  \n    Tim",
+        "views": "38K",
+        "age": "11d ago",
+        "isShort": false,
+        "file": "v5/yt_panic_2.jpg"
+      },
+      {
+        "id": "gyJUtd96afc",
+        "title": "YouTube Demonetized My AI Faceless Channel After 2 Years – Here's Why",
+        "channel": "Rambo Technology\n  \n  \n  \n    Ra",
+        "views": "285",
+        "age": "3w ago",
+        "isShort": false,
+        "file": "v5/yt_panic_3.jpg"
+      },
+      {
+        "id": "RSnGnIWUvIQ",
+        "title": "YouTube ENDS Faceless AI YouTube Channels?",
+        "channel": "Make Money Matt\n  \n  \n  \n    Mak",
+        "views": "131K",
+        "age": "8mo ago",
+        "isShort": false,
+        "file": "v5/yt_panic_4.jpg"
+      },
+      {
+        "id": "zmW6h64tg54",
+        "title": "YouTube's New AI Purge: Why Everyone Is Getting Demonetized",
+        "channel": "Doing It With Briggs\n  \n  \n  \n  ",
+        "views": "73K",
+        "age": "9d ago",
+        "isShort": false,
+        "file": "v5/yt_panic_5.jpg"
+      },
+      {
+        "id": "oQVLxVuCa6Y",
+        "title": "YouTube Is Killing Faceless Channels",
+        "channel": "vidIQ\n  \n  \n  \n    vidIQ",
+        "views": "185K",
+        "age": "4mo ago",
+        "isShort": false,
+        "file": "v5/yt_panic_6.jpg"
+      },
+      {
+        "id": "RwhD7JrDjeI",
+        "title": "Why YouTube Is Demonetizing Faceless Channels (Do This Instead)",
+        "channel": "radeo\n  \n  \n  \n    radeo",
+        "views": "372",
+        "age": "1h ago",
+        "isShort": false,
+        "file": "v5/yt_panic_7.jpg"
+      },
+      {
+        "id": "QZEh7dOJwJQ",
+        "title": "YouTube Just Made It Easier to Get Demonetized",
+        "channel": "TubeBuddy\n  \n  \n  \n    TubeBuddy",
+        "views": "30K",
+        "age": "4mo ago",
+        "isShort": false,
+        "file": "v5/yt_panic_8.jpg"
+      }
+    ],
+    "slop_shorts": [
+      {
+        "id": "WfQwZGqzzpg",
+        "title": "Homeless Pregnant Cat Sad Love Story Ai animated cat story #shorts #funn",
+        "views": "29K views · 1y ago",
+        "imgSrc": "https://i.ytimg.com/vi/WfQwZGqzzpg/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCugBdIilE2jfi2Fua5i1x7JD1OlQ",
+        "isShort": true,
+        "query": "AI cat story shorts",
+        "file": "v5/yt_slop_short_1.jpg"
+      },
+      {
+        "id": "DHRilp1pnWI",
+        "title": "Sad Cat Story - AI Video #catstory #aivideo #aivideogenerator #cat",
+        "views": "861K views · 1y ago",
+        "imgSrc": "https://i.ytimg.com/vi/DHRilp1pnWI/oardefault.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBN9BH8NBEP9L81xa7ie1ZG3gtgVA",
+        "isShort": true,
+        "query": "AI cat story shorts",
+        "file": "v5/yt_slop_short_2.jpg"
+      },
+      {
+        "id": "5Tky6l_OqCE",
+        "title": "Brainrot fruits #brainrot #fruit #ai #viral #shorts",
+        "views": "41K views · 8mo ago",
+        "imgSrc": "https://i.ytimg.com/vi/5Tky6l_OqCE/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCCxGknMwm2ttLS3VK_n__lVGO_Vw",
+        "isShort": true,
+        "query": "AI brainrot shorts",
+        "file": "v5/yt_slop_short_3.jpg"
+      },
+      {
+        "id": "alJg5vdugB8",
+        "title": "🍊The Story Of Urindindindun Marindindindun🍊 #brainrot #meme #history #",
+        "views": "4.9M views · 1y ago",
+        "imgSrc": "https://i.ytimg.com/vi/alJg5vdugB8/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBeZNQv_5fSfxwWXcRbgvCNU_VAcQ",
+        "isShort": true,
+        "query": "AI brainrot shorts",
+        "file": "v5/yt_slop_short_4.jpg"
+      },
+      {
+        "id": "VYsgqoXK4uU",
+        "title": "What do you call it? #baby #podcast #babypodcast #aibaby #babyboy #babyg",
+        "views": "167K views · 1y ago",
+        "imgSrc": "https://i.ytimg.com/vi/VYsgqoXK4uU/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBloBHR_fsiTlzfT1efXJfbW6RutA",
+        "isShort": true,
+        "query": "AI baby podcast shorts",
+        "file": "v5/yt_slop_short_5.jpg"
+      },
+      {
+        "id": "2C-MQLi9JOE",
+        "title": "Wolfie is done with Mary 😂. #baby #podcast #babypodcast #ai #aibaby #sh",
+        "views": "27K views · 1y ago",
+        "imgSrc": "https://i.ytimg.com/vi/2C-MQLi9JOE/oardefault.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLB5bkDoERBy9731zUt8oCTcJWjm7A",
+        "isShort": true,
+        "query": "AI baby podcast shorts",
+        "file": "v5/yt_slop_short_6.jpg"
+      },
+      {
+        "id": "3C8hDT4PIE4",
+        "title": "The most ai slop ever",
+        "views": "8 views · 14h ago",
+        "imgSrc": "https://i.ytimg.com/vi/3C8hDT4PIE4/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAIhCyAEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBuU7V8AQf8zTGgT3gEBsR_cXGccw",
+        "isShort": true,
+        "query": "AI slop shorts viral",
+        "file": "v5/yt_slop_short_7.jpg"
+      },
+      {
+        "id": "xXnwnQjyzm4",
+        "title": "Ranking the Most Viral AI Slop 😭",
+        "views": "34K views · 2mo ago",
+        "imgSrc": "https://i.ytimg.com/vi/xXnwnQjyzm4/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAIhC0AEB2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCqOGVHz5H-ouxm5Shl7ZDP6SBKIg",
+        "isShort": true,
+        "query": "AI slop shorts viral",
+        "file": "v5/yt_slop_short_8.jpg"
+      }
+    ],
+    "fake_trailers": [
+      {
+        "id": "m-N8U5MjSyI",
+        "title": "INVINCIBLE (2026) - Live Action Teaser Trailer | Henry Cavil | AI Reimagined",
+        "channel": "J10effect \n  \n  \n  \n    J10effec",
+        "views": "269K",
+        "age": "1y ago",
+        "isShort": false,
+        "file": "v5/yt_trailer_1.jpg"
+      },
+      {
+        "id": "1yLAbK5F3E8",
+        "title": "The Most Insane AI Film You'll See Today (Seedance 2.5)",
+        "channel": "Theoretically Media\n  \n  \n  \n   ",
+        "views": "635K",
+        "age": "1mo ago",
+        "isShort": false,
+        "file": "v5/yt_trailer_2.jpg"
+      },
+      {
+        "id": "xTBkbm1Nxt0",
+        "title": "NUREMBERG: The Mind-Blowing AI Alternate-History Trailer Breaking the Intern",
+        "channel": "UFOmania - The truth is out ther",
+        "views": "124K",
+        "age": "1mo ago",
+        "isShort": false,
+        "file": "v5/yt_trailer_3.jpg"
+      },
+      {
+        "id": "36M3qJvckqs",
+        "title": "SPIDER-MAN 4 – First Trailer (2026) Tobey Maguire, Sam Raimi | AI Concept",
+        "channel": "Project Film AI\n  \n  \n  \n    Pro",
+        "views": "210K",
+        "age": "10mo ago",
+        "isShort": false,
+        "file": "v5/yt_trailer_4.jpg"
+      }
+    ],
+    "hit_styles": [
+      {
+        "id": "d_FoLr4yl9c",
+        "title": "scary reddit stories // Minecraft parkour compilation",
+        "channel": "Terror Time\n  \n  \n  \n    Terror ",
+        "views": "17K",
+        "age": "1y ago",
+        "isShort": false,
+        "tag": "AI REDDIT STORIES",
+        "file": "v5/yt_hit_1.jpg"
+      },
+      {
+        "id": "VCzK1x39iQM",
+        "title": "BE UNSHAKEABLE - The Ultimate Stoic Quote Collection (Powerful Narration) | ",
+        "channel": "RF motivational vibes \n  \n  \n  \n",
+        "views": "896K",
+        "age": "4y ago",
+        "isShort": false,
+        "tag": "QUOTE SLIDESHOWS",
+        "file": "v5/yt_hit_2.jpg"
+      },
+      {
+        "id": "nVQSbNJI0Gg",
+        "title": "Why Old AI Generated Videos Are So Terrifying",
+        "channel": "Farrell McGuire\n  \n  \n  \n    Far",
+        "views": "1M",
+        "age": "2y ago",
+        "isShort": false,
+        "tag": "SCARY FACTS BOT",
+        "file": "v5/yt_hit_3.jpg"
+      },
+      {
+        "id": "ELwBuZq2dbo",
+        "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+        "channel": "Theoretically Media\n  \n  \n  \n   ",
+        "views": "350K",
+        "age": "8d ago",
+        "isShort": false,
+        "tag": "FAKE MOVIE TRAILERS",
+        "file": "v5/yt_hit_4.jpg"
+      },
+      {
+        "id": "sJZDfIdpyxo",
+        "title": "The Secret To Viral Cat Story Videos Using AI (Step-By-Step!)",
+        "channel": "AI Upskill\n  \n  \n  \n    AI Upski",
+        "views": "78K",
+        "age": "1y ago",
+        "isShort": false,
+        "tag": "MASS AI SLOP",
+        "file": "v5/yt_hit_5.jpg"
+      }
+    ],
+    "safe_formats": [
+      {
+        "id": "1lkKph7ryFE",
+        "title": "The Most Advanced 3D Documentary Workflow on YouTube Using Claude AI",
+        "channel": "Grow With Kaz\n  \n  \n  \n    Grow ",
+        "views": "58K",
+        "age": "8d ago",
+        "isShort": false,
+        "tag": "2D / 3D EXPLAINERS",
+        "file": "v5/yt_safe_1.jpg"
+      },
+      {
+        "id": "JSA2oezQWOU",
+        "title": "Make.com Automation Tutorial for Beginners",
+        "channel": "Kevin Stratvert\n  \n  \n  \n    Kev",
+        "views": "1M",
+        "age": "2y ago",
+        "isShort": false,
+        "tag": "AI TOOL WALKTHROUGHS",
+        "file": "v5/yt_safe_2.jpg"
+      },
+      {
+        "id": "Ilzngc0J8rs",
+        "title": "The Grand Budapest Hotel: A Cinematic Gem Dissected [Cinematography, Color, ",
+        "channel": "Movie Notepad\n  \n  \n  \n    Movie",
+        "views": "227K",
+        "age": "3y ago",
+        "isShort": false,
+        "tag": "ORIGINAL VIDEO ESSAYS",
+        "file": "v5/yt_safe_3.jpg"
+      },
+      {
+        "id": "6q8joS_592k",
+        "title": "Claude Code Tutorial for Beginners: Build App with AI (2026)",
+        "channel": "Mikey No Code\n  \n  \n  \n    Mikey",
+        "views": "520K",
+        "age": "10mo ago",
+        "isShort": false,
+        "tag": "CODING & TECH DEMOS",
+        "file": "v5/yt_safe_4.jpg"
+      }
+    ],
+    "viral_grid": [
+      {
+        "id": "LSoNlG9JpRg",
+        "title": "The One Storytelling Shift That Will Make Your Documentary Unforgettable",
+        "channel": "Early Light Media and Darren Dur",
+        "views": "15K",
+        "age": "1y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_1.jpg"
+      },
+      {
+        "id": "7Y3DvzFSc4o",
+        "title": "Documentary Storytelling: Master 3 Act Structure",
+        "channel": "Documentary Film Academy\n  \n  \n ",
+        "views": "76K",
+        "age": "2y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_2.jpg"
+      },
+      {
+        "id": "t5Z-Q1bg1tU",
+        "title": "How To Become A Master Storyteller",
+        "channel": "Kallaway\n  \n  \n  \n    Kallaway",
+        "views": "3.1M",
+        "age": "2y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_3.jpg"
+      },
+      {
+        "id": "MGj23Vfliso",
+        "title": "How to Master the Art of YouTube Storytelling",
+        "channel": "Amplify Views\n  \n  \n  \n    Ampli",
+        "views": "364K",
+        "age": "2y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_4.jpg"
+      },
+      {
+        "id": "6nLRZ5codHU",
+        "title": "How to Write a Documentary Script in 3 Steps",
+        "channel": "Luc Forsyth\n  \n  \n  \n    Luc For",
+        "views": "441K",
+        "age": "4y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_5.jpg"
+      },
+      {
+        "id": "jOsI3ghC6zQ",
+        "title": "How to Start a Documentary Channel With AI in 2025 (For Beginners)",
+        "channel": "Digital Sculler\n  \n  \n  \n    Dig",
+        "views": "126K",
+        "age": "2y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_6.jpg"
+      },
+      {
+        "id": "NeTJRCycYXQ",
+        "title": "The ONLY 5 Lines You Need To Tell Any Story",
+        "channel": "Tim Runia\n  \n  \n  \n    Tim Runia",
+        "views": "1.4M",
+        "age": "1y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_7.jpg"
+      },
+      {
+        "id": "35i_DKPW6sc",
+        "title": "I Studied 100 YouTube Documentary Channels – Here's What I Learned",
+        "channel": "Federico Bolanos\n  \n  \n  \n    Fe",
+        "views": "48K",
+        "age": "1y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_8.jpg"
+      },
+      {
+        "id": "M25cnonewOE",
+        "title": "How I Make Faceless History Documentary Videos Using AI TOOLS ONLY! ($700/Da",
+        "channel": "MonsGuide\n  \n  \n  \n    MonsGuide",
+        "views": "167K",
+        "age": "2y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_9.jpg"
+      },
+      {
+        "id": "HgOma-23SXQ",
+        "title": "Create VIRAL History Videos (Faceless & AI only) | Step-by-Step Guide",
+        "channel": "Ai with Gary\n  \n  \n  \n    Ai wit",
+        "views": "103K",
+        "age": "1y ago",
+        "isShort": false,
+        "file": "v5/yt_grid_10.jpg"
+      },
+      {
+        "id": "K7aYHL0yLOE",
+        "title": "AI HISTORY Channels Are Getting Demonetized!",
+        "channel": "Natalie Fong\n  \n  \n  \n    Natali",
+        "views": "21K",
+        "age": "5mo ago",
+        "isShort": false,
+        "file": "v5/yt_grid_11.jpg"
+      },
+      {
+        "id": "F2osLU69olM",
+        "title": "I Cloned a VIRAL Faceless History Channel With AI (FULL COURSE)",
+        "channel": "Money Degree\n  \n  \n  \n    Money ",
+        "views": "26K",
+        "age": "2mo ago",
+        "isShort": false,
+        "file": "v5/yt_grid_12.jpg"
+      }
+    ]
+  }
+}

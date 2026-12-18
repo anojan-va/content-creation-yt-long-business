@@ -1,0 +1,23 @@
+{
+ "url": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/",
+ "width": 1440,
+ "height": 1452,
+ "scale": 2,
+ "y0": 9191,
+ "finds": {
+  "104 (21%) of the first 500 videos were AI-generated": [
+   [
+    708,
+    700,
+    340,
+    23
+   ],
+   [
+    360,
+    729,
+    85,
+    23
+   ]
+  ]
+ }
+}

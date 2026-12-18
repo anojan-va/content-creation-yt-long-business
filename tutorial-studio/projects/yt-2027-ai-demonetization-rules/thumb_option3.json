@@ -1,0 +1,12 @@
+{
+  "layout": "face",
+  "brand_text": "YouTube 2027",
+  "headline": "AI *BANNED?*",
+  "badge": "8,000 HRS",
+  "bg": ["#0F172A", "#1E1B4B"],
+  "subject": "assets/creator_face.jpg",
+  "cards": [
+    {"src": "assets/screenshots/shot_02_ypp_2027_changes.png", "label": "Feb 1, 2027", "views": "NEW RULE"}
+  ],
+  "dark": true
+}

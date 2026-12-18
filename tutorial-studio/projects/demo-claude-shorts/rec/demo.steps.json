@@ -1,0 +1,8 @@
+{"viewport": [1920, 1080], "steps": [
+  {"goto": "https://huggingface.co/hexgrad/Kokoro-82M", "ms": 2500},
+  {"highlight": "h1", "ms": 1500},
+  {"scroll": 500},
+  {"hover": "text=Files and versions"},
+  {"click": "text=Files and versions", "after": 2000},
+  {"scroll": 300}
+]}

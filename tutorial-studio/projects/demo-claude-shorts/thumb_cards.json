@@ -1,0 +1,27 @@
+{
+ "layout": "cards",
+ "brand_text": "Claude",
+ "badge": "Free",
+ "headline": "MADE *THIS*",
+ "arrow": true,
+ "cards": [
+  {
+   "src": "assets/c1.png",
+   "label": "What If",
+   "views": "2.4M"
+  },
+  {
+   "src": "assets/c2.png",
+   "views": "985K"
+  },
+  {
+   "src": "assets/c3.png",
+   "label": "Stickman",
+   "views": "10M"
+  },
+  {
+   "src": "assets/c4.png",
+   "views": "833K"
+  }
+ ]
+}

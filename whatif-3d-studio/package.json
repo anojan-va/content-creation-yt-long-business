@@ -1,0 +1,17 @@
+{
+  "name": "whatif-3d-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "What If 3D Studio: code-rendered 3D 'What if...?' Reels (Three.js worlds + canvas motion graphics), finished with HyperFrames or Remotion",
+  "dependencies": {
+    "@fontsource/anton": "5.1.0",
+    "@fontsource/fredoka": "5.1.0",
+    "@fontsource/nunito": "5.1.0",
+    "@fontsource/playfair-display": "5.1.0",
+    "gsap": "3.12.5",
+    "hyperframes": "0.8.181",
+    "playwright": "1.56.0",
+    "three": "0.169.0"
+  }
+}

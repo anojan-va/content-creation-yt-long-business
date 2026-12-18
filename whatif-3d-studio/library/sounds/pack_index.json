@@ -1,0 +1,204 @@
+[
+ {
+  "id": "notification_real",
+  "file": "pack/notification_real.wav",
+  "category": "phone",
+  "tags": [
+   "notification",
+   "message",
+   "phone",
+   "ping",
+   "text",
+   "real"
+  ],
+  "desc": "real phone message notification tone",
+  "dur": 2.16,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "cat_meow",
+  "file": "pack/cat_meow.wav",
+  "category": "animal",
+  "tags": [
+   "cat",
+   "meow",
+   "pet",
+   "animal"
+  ],
+  "desc": "cat meowing",
+  "dur": 0.82,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "gasp_man",
+  "file": "pack/gasp_man.wav",
+  "category": "people",
+  "tags": [
+   "gasp",
+   "shock",
+   "man",
+   "male",
+   "surprise",
+   "real"
+  ],
+  "desc": "man's shocked gasp (male voice)",
+  "dur": 0.6,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "snore_real",
+  "file": "pack/snore_real.wav",
+  "category": "people",
+  "tags": [
+   "snore",
+   "sleep",
+   "zzz",
+   "real"
+  ],
+  "desc": "real snore",
+  "dur": 0.62,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "gasp_woman",
+  "file": "pack/gasp_woman.wav",
+  "category": "people",
+  "tags": [
+   "gasp",
+   "shock",
+   "woman",
+   "girl",
+   "female",
+   "ahh",
+   "real"
+  ],
+  "desc": "girl's shocked 'ahh!' (female voice)",
+  "dur": 0.53,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "shock_faaah",
+  "file": "pack/shock_faaah.wav",
+  "category": "comedy",
+  "tags": [
+   "shock",
+   "faaah",
+   "fah",
+   "dramatic",
+   "reaction",
+   "meme",
+   "twist"
+  ],
+  "desc": "dramatic shocked 'faaaah' reaction",
+  "dur": 1.8,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "punch_real",
+  "file": "pack/punch_real.wav",
+  "category": "hit",
+  "tags": [
+   "punch",
+   "hit",
+   "slap",
+   "fight",
+   "real"
+  ],
+  "desc": "real punch hit",
+  "dur": 0.52,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "shock_effect",
+  "file": "pack/shock_effect.wav",
+  "category": "comedy",
+  "tags": [
+   "shock",
+   "shocked",
+   "surprise",
+   "reaction",
+   "twist"
+  ],
+  "desc": "shocked reaction sound effect",
+  "dur": 1.12,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "laugh_single_3",
+  "file": "pack/laugh_single_3.wav",
+  "category": "people",
+  "tags": [
+   "laugh",
+   "laughing",
+   "funny",
+   "haha",
+   "real"
+  ],
+  "desc": "single person laughing (version 3)",
+  "dur": 2.74,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "laugh_single_2",
+  "file": "pack/laugh_single_2.wav",
+  "category": "people",
+  "tags": [
+   "laugh",
+   "laughing",
+   "funny",
+   "haha",
+   "real"
+  ],
+  "desc": "single person laughing (version 2)",
+  "dur": 2.5,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "laugh_single",
+  "file": "pack/laugh_single.wav",
+  "category": "people",
+  "tags": [
+   "laugh",
+   "laughing",
+   "funny",
+   "haha",
+   "real"
+  ],
+  "desc": "single person laughing (version 1)",
+  "dur": 2.38,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "boom_real",
+  "file": "pack/boom_real.wav",
+  "category": "hit",
+  "tags": [
+   "boom",
+   "impact",
+   "explosion",
+   "bass",
+   "drop",
+   "reveal",
+   "real"
+  ],
+  "desc": "boom / bass impact",
+  "dur": 1.53,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ },
+ {
+  "id": "woow_crowd",
+  "file": "pack/woow_crowd.wav",
+  "category": "comedy",
+  "tags": [
+   "wow",
+   "woow",
+   "ooh",
+   "amazed",
+   "impressed",
+   "reaction"
+  ],
+  "desc": "'woooow' amazed reaction",
+  "dur": 1.84,
+  "source": "provided by the channel owner (original source not stated; owner is responsible for the licence)"
+ }
+]

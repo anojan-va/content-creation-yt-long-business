@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<style>
+.c { transform-origin: 200px 200px; animation: pop .35s cubic-bezier(.3,1.6,.5,1) both; }
+.l { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw .25s ease-out forwards; }
+.l2 { animation-delay: .38s; } .l1 { animation-delay: .22s; }
+@keyframes pop { from { transform: scale(0) } to { transform: scale(1) } }
+@keyframes draw { to { stroke-dashoffset: 0 } }
+</style>
+<circle class="c" cx="200" cy="200" r="150" fill="#E11D48" stroke="#fff" stroke-width="12"/>
+<path class="l l1" d="M135 135 L265 265" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+<path class="l l2" d="M265 135 L135 265" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+</svg>

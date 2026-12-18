@@ -1,0 +1,2497 @@
+[
+ {
+  "id": "hook",
+  "title": "Animation channels are losing their ad money",
+  "text": "Animation channels with millions of views are losing their ad money overnight. Stick figure stories, AI cartoons, even channels that animate by hand. One video explaining why pulled over sixty thousand views in a single week. So what actually gets flagged, and how do you keep your channel safe? Let's break it down.",
+  "words": [
+   {
+    "w": "Animation",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": "channels",
+    "s": 0.44,
+    "e": 0.98
+   },
+   {
+    "w": "with",
+    "s": 0.98,
+    "e": 1.3
+   },
+   {
+    "w": "millions",
+    "s": 1.3,
+    "e": 1.68
+   },
+   {
+    "w": "of",
+    "s": 1.68,
+    "e": 1.94
+   },
+   {
+    "w": "views",
+    "s": 1.94,
+    "e": 2.26
+   },
+   {
+    "w": "are",
+    "s": 2.26,
+    "e": 2.52
+   },
+   {
+    "w": "losing",
+    "s": 2.52,
+    "e": 2.88
+   },
+   {
+    "w": "their",
+    "s": 2.88,
+    "e": 3.16
+   },
+   {
+    "w": "ad",
+    "s": 3.16,
+    "e": 3.52
+   },
+   {
+    "w": "money",
+    "s": 3.52,
+    "e": 3.86
+   },
+   {
+    "w": "overnight.",
+    "s": 3.86,
+    "e": 4.44
+   },
+   {
+    "w": "Stick",
+    "s": 5.06,
+    "e": 5.34
+   },
+   {
+    "w": "figure",
+    "s": 5.34,
+    "e": 5.68
+   },
+   {
+    "w": "stories,",
+    "s": 5.68,
+    "e": 6.18
+   },
+   {
+    "w": "AI",
+    "s": 6.68,
+    "e": 7.02
+   },
+   {
+    "w": "cartoons,",
+    "s": 7.02,
+    "e": 7.62
+   },
+   {
+    "w": "even",
+    "s": 8.14,
+    "e": 8.32
+   },
+   {
+    "w": "channels",
+    "s": 8.32,
+    "e": 8.86
+   },
+   {
+    "w": "that",
+    "s": 8.86,
+    "e": 9.1
+   },
+   {
+    "w": "animate",
+    "s": 9.1,
+    "e": 9.6
+   },
+   {
+    "w": "by",
+    "s": 9.6,
+    "e": 9.92
+   },
+   {
+    "w": "hand.",
+    "s": 9.92,
+    "e": 10.4
+   },
+   {
+    "w": "One",
+    "s": 10.96,
+    "e": 11.24
+   },
+   {
+    "w": "video",
+    "s": 11.24,
+    "e": 11.58
+   },
+   {
+    "w": "explaining",
+    "s": 11.58,
+    "e": 12.14
+   },
+   {
+    "w": "why",
+    "s": 12.14,
+    "e": 12.58
+   },
+   {
+    "w": "pulled",
+    "s": 12.58,
+    "e": 12.92
+   },
+   {
+    "w": "over",
+    "s": 12.92,
+    "e": 13.18
+   },
+   {
+    "w": "60,000",
+    "s": 13.18,
+    "e": 14.16
+   },
+   {
+    "w": "views",
+    "s": 14.16,
+    "e": 14.56
+   },
+   {
+    "w": "in",
+    "s": 14.56,
+    "e": 14.8
+   },
+   {
+    "w": "a",
+    "s": 14.8,
+    "e": 14.9
+   },
+   {
+    "w": "single",
+    "s": 14.9,
+    "e": 15.2
+   },
+   {
+    "w": "week.",
+    "s": 15.2,
+    "e": 15.64
+   },
+   {
+    "w": "So",
+    "s": 16.16,
+    "e": 16.3
+   },
+   {
+    "w": "what",
+    "s": 16.3,
+    "e": 16.52
+   },
+   {
+    "w": "actually",
+    "s": 16.52,
+    "e": 16.9
+   },
+   {
+    "w": "gets",
+    "s": 16.9,
+    "e": 17.24
+   },
+   {
+    "w": "flagged",
+    "s": 17.24,
+    "e": 17.86
+   },
+   {
+    "w": "and",
+    "s": 17.86,
+    "e": 18.18
+   },
+   {
+    "w": "how",
+    "s": 18.18,
+    "e": 18.44
+   },
+   {
+    "w": "do",
+    "s": 18.44,
+    "e": 18.58
+   },
+   {
+    "w": "you",
+    "s": 18.58,
+    "e": 18.68
+   },
+   {
+    "w": "keep",
+    "s": 18.68,
+    "e": 18.9
+   },
+   {
+    "w": "your",
+    "s": 18.9,
+    "e": 19.04
+   },
+   {
+    "w": "channel",
+    "s": 19.04,
+    "e": 19.4
+   },
+   {
+    "w": "safe?",
+    "s": 19.4,
+    "e": 19.76
+   },
+   {
+    "w": "Let's",
+    "s": 20.38,
+    "e": 20.68
+   },
+   {
+    "w": "break",
+    "s": 20.68,
+    "e": 20.84
+   },
+   {
+    "w": "it",
+    "s": 20.84,
+    "e": 21.0
+   },
+   {
+    "w": "down.",
+    "s": 21.0,
+    "e": 21.3
+   }
+  ],
+  "dur": 21.658,
+  "source": "kokoro",
+  "wav": "voice/hook.wav"
+ },
+ {
+  "id": "rule",
+  "title": "What the rule actually says",
+  "text": "In July twenty twenty five, YouTube renamed its old repetitious content rule to inauthentic content. In plain words, it targets videos that are mass produced, videos that look like they came from a template with little or no variation, and videos that anyone could copy at scale. Now notice what's missing. It doesn't say AI. It doesn't say animation. The rule is about sameness.",
+  "words": [
+   {
+    "w": "In",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "July",
+    "s": 0.08,
+    "e": 0.32
+   },
+   {
+    "w": "2025,",
+    "s": 0.32,
+    "e": 1.12
+   },
+   {
+    "w": "YouTube",
+    "s": 1.76,
+    "e": 2.08
+   },
+   {
+    "w": "renamed",
+    "s": 2.08,
+    "e": 2.6
+   },
+   {
+    "w": "its",
+    "s": 2.6,
+    "e": 2.9
+   },
+   {
+    "w": "old",
+    "s": 2.9,
+    "e": 3.22
+   },
+   {
+    "w": "repetitious",
+    "s": 3.22,
+    "e": 3.84
+   },
+   {
+    "w": "content",
+    "s": 3.84,
+    "e": 4.26
+   },
+   {
+    "w": "rule",
+    "s": 4.26,
+    "e": 4.68
+   },
+   {
+    "w": "to",
+    "s": 4.68,
+    "e": 4.94
+   },
+   {
+    "w": "inauthentic",
+    "s": 4.94,
+    "e": 5.68
+   },
+   {
+    "w": "content.",
+    "s": 5.68,
+    "e": 6.12
+   },
+   {
+    "w": "In",
+    "s": 6.8,
+    "e": 6.98
+   },
+   {
+    "w": "plain",
+    "s": 6.98,
+    "e": 7.3
+   },
+   {
+    "w": "words,",
+    "s": 7.3,
+    "e": 7.8
+   },
+   {
+    "w": "it",
+    "s": 7.96,
+    "e": 8.02
+   },
+   {
+    "w": "targets",
+    "s": 8.02,
+    "e": 8.32
+   },
+   {
+    "w": "videos",
+    "s": 8.32,
+    "e": 8.78
+   },
+   {
+    "w": "that",
+    "s": 8.78,
+    "e": 9.1
+   },
+   {
+    "w": "are",
+    "s": 9.1,
+    "e": 9.22
+   },
+   {
+    "w": "mass-produced,",
+    "s": 9.22,
+    "e": 10.26
+   },
+   {
+    "w": "videos",
+    "s": 10.58,
+    "e": 10.92
+   },
+   {
+    "w": "that",
+    "s": 10.92,
+    "e": 11.28
+   },
+   {
+    "w": "look",
+    "s": 11.28,
+    "e": 11.48
+   },
+   {
+    "w": "like",
+    "s": 11.48,
+    "e": 11.68
+   },
+   {
+    "w": "they",
+    "s": 11.68,
+    "e": 11.84
+   },
+   {
+    "w": "came",
+    "s": 11.84,
+    "e": 12.1
+   },
+   {
+    "w": "from",
+    "s": 12.1,
+    "e": 12.3
+   },
+   {
+    "w": "a",
+    "s": 12.3,
+    "e": 12.44
+   },
+   {
+    "w": "template",
+    "s": 12.44,
+    "e": 12.76
+   },
+   {
+    "w": "with",
+    "s": 12.76,
+    "e": 13.04
+   },
+   {
+    "w": "little",
+    "s": 13.04,
+    "e": 13.32
+   },
+   {
+    "w": "or",
+    "s": 13.32,
+    "e": 13.5
+   },
+   {
+    "w": "no",
+    "s": 13.5,
+    "e": 13.72
+   },
+   {
+    "w": "variation,",
+    "s": 13.72,
+    "e": 14.34
+   },
+   {
+    "w": "and",
+    "s": 14.8,
+    "e": 14.94
+   },
+   {
+    "w": "videos",
+    "s": 14.94,
+    "e": 15.24
+   },
+   {
+    "w": "that",
+    "s": 15.24,
+    "e": 15.6
+   },
+   {
+    "w": "anyone",
+    "s": 15.6,
+    "e": 15.94
+   },
+   {
+    "w": "could",
+    "s": 15.94,
+    "e": 16.26
+   },
+   {
+    "w": "copy",
+    "s": 16.26,
+    "e": 16.7
+   },
+   {
+    "w": "at",
+    "s": 16.7,
+    "e": 16.86
+   },
+   {
+    "w": "scale.",
+    "s": 16.86,
+    "e": 17.26
+   },
+   {
+    "w": "Now",
+    "s": 18.04,
+    "e": 18.28
+   },
+   {
+    "w": "notice",
+    "s": 18.28,
+    "e": 18.64
+   },
+   {
+    "w": "what's",
+    "s": 18.64,
+    "e": 19.0
+   },
+   {
+    "w": "missing.",
+    "s": 19.0,
+    "e": 19.32
+   },
+   {
+    "w": "It",
+    "s": 19.9,
+    "e": 20.0
+   },
+   {
+    "w": "doesn't",
+    "s": 20.0,
+    "e": 20.38
+   },
+   {
+    "w": "say",
+    "s": 20.38,
+    "e": 20.56
+   },
+   {
+    "w": "AI.",
+    "s": 20.56,
+    "e": 20.96
+   },
+   {
+    "w": "It",
+    "s": 21.78,
+    "e": 21.92
+   },
+   {
+    "w": "doesn't",
+    "s": 21.92,
+    "e": 22.34
+   },
+   {
+    "w": "say",
+    "s": 22.34,
+    "e": 22.5
+   },
+   {
+    "w": "animation.",
+    "s": 22.5,
+    "e": 22.96
+   },
+   {
+    "w": "The",
+    "s": 22.96,
+    "e": 23.88
+   },
+   {
+    "w": "rule",
+    "s": 23.88,
+    "e": 24.2
+   },
+   {
+    "w": "is",
+    "s": 24.2,
+    "e": 24.46
+   },
+   {
+    "w": "about",
+    "s": 24.46,
+    "e": 24.68
+   },
+   {
+    "w": "sameness.",
+    "s": 24.68,
+    "e": 25.38
+   }
+  ],
+  "dur": 25.771,
+  "source": "kokoro",
+  "wav": "voice/rule.wav"
+ },
+ {
+  "id": "why",
+  "title": "Why animation channels get hit",
+  "text": "So why are animation channels getting hit so hard? Four reasons. One, a fixed style can look like a template. Same characters, same backgrounds, same pacing, upload after upload. Two, automated systems often flag channels first, and they see patterns, not effort. Three, when one channel goes viral, a flood of clones copies it, and every copy looks the same. And four, if one team runs several similar channels, they can be reviewed together.",
+  "words": [
+   {
+    "w": "So",
+    "s": 0.0,
+    "e": 0.12
+   },
+   {
+    "w": "why",
+    "s": 0.12,
+    "e": 0.38
+   },
+   {
+    "w": "are",
+    "s": 0.38,
+    "e": 0.52
+   },
+   {
+    "w": "animation",
+    "s": 0.52,
+    "e": 1.04
+   },
+   {
+    "w": "channels",
+    "s": 1.04,
+    "e": 1.6
+   },
+   {
+    "w": "getting",
+    "s": 1.6,
+    "e": 1.88
+   },
+   {
+    "w": "hit",
+    "s": 1.88,
+    "e": 2.14
+   },
+   {
+    "w": "so",
+    "s": 2.14,
+    "e": 2.38
+   },
+   {
+    "w": "hard?",
+    "s": 2.38,
+    "e": 2.78
+   },
+   {
+    "w": "Four",
+    "s": 3.32,
+    "e": 3.48
+   },
+   {
+    "w": "reasons.",
+    "s": 3.48,
+    "e": 3.92
+   },
+   {
+    "w": "One,",
+    "s": 4.6,
+    "e": 4.72
+   },
+   {
+    "w": "a",
+    "s": 4.84,
+    "e": 4.92
+   },
+   {
+    "w": "fixed",
+    "s": 4.92,
+    "e": 5.16
+   },
+   {
+    "w": "style",
+    "s": 5.16,
+    "e": 5.54
+   },
+   {
+    "w": "can",
+    "s": 5.54,
+    "e": 5.76
+   },
+   {
+    "w": "look",
+    "s": 5.76,
+    "e": 5.94
+   },
+   {
+    "w": "like",
+    "s": 5.94,
+    "e": 6.14
+   },
+   {
+    "w": "a",
+    "s": 6.14,
+    "e": 6.26
+   },
+   {
+    "w": "template.",
+    "s": 6.26,
+    "e": 6.58
+   },
+   {
+    "w": "Same",
+    "s": 7.2,
+    "e": 7.52
+   },
+   {
+    "w": "characters,",
+    "s": 7.52,
+    "e": 8.0
+   },
+   {
+    "w": "same",
+    "s": 8.28,
+    "e": 8.4
+   },
+   {
+    "w": "background,",
+    "s": 8.4,
+    "e": 8.9
+   },
+   {
+    "w": "same",
+    "s": 9.14,
+    "e": 9.3
+   },
+   {
+    "w": "pacing,",
+    "s": 9.3,
+    "e": 9.74
+   },
+   {
+    "w": "upload",
+    "s": 10.02,
+    "e": 10.22
+   },
+   {
+    "w": "after",
+    "s": 10.22,
+    "e": 10.62
+   },
+   {
+    "w": "upload.",
+    "s": 10.62,
+    "e": 11.06
+   },
+   {
+    "w": "Two,",
+    "s": 11.66,
+    "e": 11.94
+   },
+   {
+    "w": "automated",
+    "s": 12.34,
+    "e": 12.58
+   },
+   {
+    "w": "systems",
+    "s": 12.58,
+    "e": 13.08
+   },
+   {
+    "w": "often",
+    "s": 13.08,
+    "e": 13.54
+   },
+   {
+    "w": "flag",
+    "s": 13.54,
+    "e": 13.88
+   },
+   {
+    "w": "channels",
+    "s": 13.88,
+    "e": 14.34
+   },
+   {
+    "w": "first",
+    "s": 14.34,
+    "e": 14.72
+   },
+   {
+    "w": "and",
+    "s": 14.72,
+    "e": 15.04
+   },
+   {
+    "w": "they",
+    "s": 15.04,
+    "e": 15.16
+   },
+   {
+    "w": "see",
+    "s": 15.16,
+    "e": 15.34
+   },
+   {
+    "w": "patterns,",
+    "s": 15.34,
+    "e": 15.8
+   },
+   {
+    "w": "not",
+    "s": 16.0,
+    "e": 16.08
+   },
+   {
+    "w": "effort.",
+    "s": 16.08,
+    "e": 16.42
+   },
+   {
+    "w": "Three,",
+    "s": 17.08,
+    "e": 17.38
+   },
+   {
+    "w": "when",
+    "s": 17.76,
+    "e": 17.86
+   },
+   {
+    "w": "one",
+    "s": 17.86,
+    "e": 18.08
+   },
+   {
+    "w": "channel",
+    "s": 18.08,
+    "e": 18.44
+   },
+   {
+    "w": "goes",
+    "s": 18.44,
+    "e": 18.74
+   },
+   {
+    "w": "viral,",
+    "s": 18.74,
+    "e": 19.22
+   },
+   {
+    "w": "a",
+    "s": 19.52,
+    "e": 19.62
+   },
+   {
+    "w": "flood",
+    "s": 19.62,
+    "e": 19.84
+   },
+   {
+    "w": "of",
+    "s": 19.84,
+    "e": 19.96
+   },
+   {
+    "w": "clones",
+    "s": 19.96,
+    "e": 20.36
+   },
+   {
+    "w": "copies",
+    "s": 20.36,
+    "e": 20.86
+   },
+   {
+    "w": "it",
+    "s": 20.86,
+    "e": 21.14
+   },
+   {
+    "w": "and",
+    "s": 21.14,
+    "e": 21.32
+   },
+   {
+    "w": "every",
+    "s": 21.32,
+    "e": 21.6
+   },
+   {
+    "w": "copy",
+    "s": 21.6,
+    "e": 21.96
+   },
+   {
+    "w": "looks",
+    "s": 21.96,
+    "e": 22.2
+   },
+   {
+    "w": "the",
+    "s": 22.2,
+    "e": 22.44
+   },
+   {
+    "w": "same.",
+    "s": 22.44,
+    "e": 22.78
+   },
+   {
+    "w": "And",
+    "s": 23.28,
+    "e": 23.5
+   },
+   {
+    "w": "four,",
+    "s": 23.5,
+    "e": 23.86
+   },
+   {
+    "w": "if",
+    "s": 24.04,
+    "e": 24.12
+   },
+   {
+    "w": "one",
+    "s": 24.12,
+    "e": 24.34
+   },
+   {
+    "w": "team",
+    "s": 24.34,
+    "e": 24.6
+   },
+   {
+    "w": "runs",
+    "s": 24.6,
+    "e": 25.0
+   },
+   {
+    "w": "several",
+    "s": 25.0,
+    "e": 25.44
+   },
+   {
+    "w": "similar",
+    "s": 25.44,
+    "e": 25.82
+   },
+   {
+    "w": "channels,",
+    "s": 25.82,
+    "e": 26.4
+   },
+   {
+    "w": "they",
+    "s": 26.62,
+    "e": 26.7
+   },
+   {
+    "w": "can",
+    "s": 26.7,
+    "e": 26.86
+   },
+   {
+    "w": "be",
+    "s": 26.86,
+    "e": 27.0
+   },
+   {
+    "w": "reviewed",
+    "s": 27.0,
+    "e": 27.34
+   },
+   {
+    "w": "together.",
+    "s": 27.34,
+    "e": 27.7
+   }
+  ],
+  "dur": 28.079,
+  "source": "kokoro",
+  "wav": "voice/why.wav"
+ },
+ {
+  "id": "flood",
+  "title": "What happens when a niche floods",
+  "text": "Here's what happens when a niche floods. A new style goes viral, and within weeks hundreds of channels copy it, with the same tools and the same prompts. The videos start to blur together, viewers get bored, and the whole niche starts to look like one big template. The channels that still stand out are the ones with a human voice behind them.",
+  "source": "kokoro",
+  "dur": 21.436,
+  "words": [
+   {
+    "w": "Here's",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "what",
+    "s": 0.24,
+    "e": 0.38
+   },
+   {
+    "w": "happens",
+    "s": 0.38,
+    "e": 0.82
+   },
+   {
+    "w": "when",
+    "s": 0.82,
+    "e": 1.02
+   },
+   {
+    "w": "a",
+    "s": 1.02,
+    "e": 1.12
+   },
+   {
+    "w": "niche",
+    "s": 1.12,
+    "e": 1.28
+   },
+   {
+    "w": "floods.",
+    "s": 1.28,
+    "e": 1.72
+   },
+   {
+    "w": "A",
+    "s": 2.48,
+    "e": 2.56
+   },
+   {
+    "w": "new",
+    "s": 2.56,
+    "e": 2.72
+   },
+   {
+    "w": "style",
+    "s": 2.72,
+    "e": 3.12
+   },
+   {
+    "w": "goes",
+    "s": 3.12,
+    "e": 3.46
+   },
+   {
+    "w": "viral",
+    "s": 3.46,
+    "e": 4.0
+   },
+   {
+    "w": "and",
+    "s": 4.0,
+    "e": 4.54
+   },
+   {
+    "w": "within",
+    "s": 4.54,
+    "e": 4.74
+   },
+   {
+    "w": "weeks",
+    "s": 4.74,
+    "e": 5.06
+   },
+   {
+    "w": "hundreds",
+    "s": 5.06,
+    "e": 5.46
+   },
+   {
+    "w": "of",
+    "s": 5.46,
+    "e": 5.68
+   },
+   {
+    "w": "channels",
+    "s": 5.68,
+    "e": 6.1
+   },
+   {
+    "w": "copy",
+    "s": 6.1,
+    "e": 6.6
+   },
+   {
+    "w": "it",
+    "s": 6.6,
+    "e": 6.82
+   },
+   {
+    "w": "with",
+    "s": 6.82,
+    "e": 7.3
+   },
+   {
+    "w": "the",
+    "s": 7.3,
+    "e": 7.44
+   },
+   {
+    "w": "same",
+    "s": 7.44,
+    "e": 7.72
+   },
+   {
+    "w": "tools",
+    "s": 7.72,
+    "e": 8.16
+   },
+   {
+    "w": "and",
+    "s": 8.16,
+    "e": 8.46
+   },
+   {
+    "w": "the",
+    "s": 8.46,
+    "e": 8.6
+   },
+   {
+    "w": "same",
+    "s": 8.6,
+    "e": 8.84
+   },
+   {
+    "w": "prompts.",
+    "s": 8.84,
+    "e": 9.24
+   },
+   {
+    "w": "The",
+    "s": 10.06,
+    "e": 10.14
+   },
+   {
+    "w": "videos",
+    "s": 10.14,
+    "e": 10.46
+   },
+   {
+    "w": "start",
+    "s": 10.46,
+    "e": 10.78
+   },
+   {
+    "w": "to",
+    "s": 10.78,
+    "e": 10.96
+   },
+   {
+    "w": "blur",
+    "s": 10.96,
+    "e": 11.14
+   },
+   {
+    "w": "together,",
+    "s": 11.14,
+    "e": 11.56
+   },
+   {
+    "w": "viewers",
+    "s": 12.06,
+    "e": 12.32
+   },
+   {
+    "w": "get",
+    "s": 12.32,
+    "e": 12.66
+   },
+   {
+    "w": "bored",
+    "s": 12.66,
+    "e": 13.1
+   },
+   {
+    "w": "and",
+    "s": 13.1,
+    "e": 13.54
+   },
+   {
+    "w": "the",
+    "s": 13.54,
+    "e": 13.66
+   },
+   {
+    "w": "whole",
+    "s": 13.66,
+    "e": 13.88
+   },
+   {
+    "w": "niche",
+    "s": 13.88,
+    "e": 14.16
+   },
+   {
+    "w": "starts",
+    "s": 14.16,
+    "e": 14.46
+   },
+   {
+    "w": "to",
+    "s": 14.46,
+    "e": 14.7
+   },
+   {
+    "w": "look",
+    "s": 14.7,
+    "e": 14.9
+   },
+   {
+    "w": "like",
+    "s": 14.9,
+    "e": 15.14
+   },
+   {
+    "w": "one",
+    "s": 15.14,
+    "e": 15.46
+   },
+   {
+    "w": "big",
+    "s": 15.46,
+    "e": 15.78
+   },
+   {
+    "w": "template.",
+    "s": 15.78,
+    "e": 16.24
+   },
+   {
+    "w": "The",
+    "s": 16.96,
+    "e": 17.08
+   },
+   {
+    "w": "channels",
+    "s": 17.08,
+    "e": 17.48
+   },
+   {
+    "w": "that",
+    "s": 17.48,
+    "e": 17.78
+   },
+   {
+    "w": "still",
+    "s": 17.78,
+    "e": 18.08
+   },
+   {
+    "w": "stand",
+    "s": 18.08,
+    "e": 18.42
+   },
+   {
+    "w": "out",
+    "s": 18.42,
+    "e": 18.72
+   },
+   {
+    "w": "are",
+    "s": 18.72,
+    "e": 18.94
+   },
+   {
+    "w": "the",
+    "s": 18.94,
+    "e": 19.04
+   },
+   {
+    "w": "ones",
+    "s": 19.04,
+    "e": 19.32
+   },
+   {
+    "w": "with",
+    "s": 19.32,
+    "e": 19.54
+   },
+   {
+    "w": "a",
+    "s": 19.54,
+    "e": 19.64
+   },
+   {
+    "w": "human",
+    "s": 19.64,
+    "e": 20.0
+   },
+   {
+    "w": "voice",
+    "s": 20.0,
+    "e": 20.48
+   },
+   {
+    "w": "behind",
+    "s": 20.48,
+    "e": 20.84
+   },
+   {
+    "w": "them.",
+    "s": 20.84,
+    "e": 21.14
+   }
+  ],
+  "wav": "voice/flood.wav"
+ },
+ {
+  "id": "levels",
+  "title": "Demonetized is not banned",
+  "text": "Here's the good news. Demonetization is not a ban. Losing monetization means no ad money, but your videos stay up, and you can fix it. Getting a channel removed is a different policy, for things like spam, scams and misleading content.",
+  "words": [
+   {
+    "w": "Here's",
+    "s": 0.0,
+    "e": 0.22
+   },
+   {
+    "w": "the",
+    "s": 0.22,
+    "e": 0.34
+   },
+   {
+    "w": "good",
+    "s": 0.34,
+    "e": 0.52
+   },
+   {
+    "w": "news.",
+    "s": 0.52,
+    "e": 0.94
+   },
+   {
+    "w": "Demonetization",
+    "s": 1.72,
+    "e": 2.34
+   },
+   {
+    "w": "is",
+    "s": 2.34,
+    "e": 2.7
+   },
+   {
+    "w": "not",
+    "s": 2.7,
+    "e": 2.92
+   },
+   {
+    "w": "a",
+    "s": 2.92,
+    "e": 3.08
+   },
+   {
+    "w": "ban.",
+    "s": 3.08,
+    "e": 3.34
+   },
+   {
+    "w": "Losing",
+    "s": 3.98,
+    "e": 4.28
+   },
+   {
+    "w": "monetization",
+    "s": 4.28,
+    "e": 5.08
+   },
+   {
+    "w": "means",
+    "s": 5.08,
+    "e": 5.42
+   },
+   {
+    "w": "no",
+    "s": 5.42,
+    "e": 5.72
+   },
+   {
+    "w": "ad",
+    "s": 5.72,
+    "e": 6.06
+   },
+   {
+    "w": "money,",
+    "s": 6.06,
+    "e": 6.4
+   },
+   {
+    "w": "but",
+    "s": 6.56,
+    "e": 6.64
+   },
+   {
+    "w": "your",
+    "s": 6.64,
+    "e": 6.82
+   },
+   {
+    "w": "videos",
+    "s": 6.82,
+    "e": 7.24
+   },
+   {
+    "w": "stay",
+    "s": 7.24,
+    "e": 7.56
+   },
+   {
+    "w": "up",
+    "s": 7.56,
+    "e": 7.84
+   },
+   {
+    "w": "and",
+    "s": 7.84,
+    "e": 8.04
+   },
+   {
+    "w": "you",
+    "s": 8.04,
+    "e": 8.18
+   },
+   {
+    "w": "can",
+    "s": 8.18,
+    "e": 8.34
+   },
+   {
+    "w": "fix",
+    "s": 8.34,
+    "e": 8.6
+   },
+   {
+    "w": "it.",
+    "s": 8.6,
+    "e": 8.82
+   },
+   {
+    "w": "Getting",
+    "s": 9.38,
+    "e": 9.62
+   },
+   {
+    "w": "a",
+    "s": 9.62,
+    "e": 9.8
+   },
+   {
+    "w": "channel",
+    "s": 9.8,
+    "e": 10.2
+   },
+   {
+    "w": "removed",
+    "s": 10.2,
+    "e": 10.66
+   },
+   {
+    "w": "is",
+    "s": 10.66,
+    "e": 11.0
+   },
+   {
+    "w": "a",
+    "s": 11.0,
+    "e": 11.12
+   },
+   {
+    "w": "different",
+    "s": 11.12,
+    "e": 11.36
+   },
+   {
+    "w": "policy",
+    "s": 11.36,
+    "e": 11.96
+   },
+   {
+    "w": "for",
+    "s": 11.96,
+    "e": 12.5
+   },
+   {
+    "w": "things",
+    "s": 12.5,
+    "e": 12.82
+   },
+   {
+    "w": "like",
+    "s": 12.82,
+    "e": 13.12
+   },
+   {
+    "w": "spam,",
+    "s": 13.12,
+    "e": 13.58
+   },
+   {
+    "w": "scams,",
+    "s": 13.98,
+    "e": 14.46
+   },
+   {
+    "w": "and",
+    "s": 14.6,
+    "e": 14.64
+   },
+   {
+    "w": "misleading",
+    "s": 14.64,
+    "e": 15.04
+   },
+   {
+    "w": "content.",
+    "s": 15.04,
+    "e": 15.62
+   }
+  ],
+  "dur": 16.025,
+  "source": "kokoro",
+  "wav": "voice/levels.wav"
+ },
+ {
+  "id": "protect",
+  "title": "Five ways to protect your channel",
+  "text": "So how do you protect your channel? First, write every script yourself, with a real point of view. Second, change your scenes, sets and characters from video to video. Third, add something only you can bring, like commentary, research or a running story. Fourth, slow down. Fewer, better uploads beat a daily flood. And fifth, when your video shows realistic AI content, use YouTube's disclosure setting.",
+  "words": [
+   {
+    "w": "So",
+    "s": 0.0,
+    "e": 0.1
+   },
+   {
+    "w": "how",
+    "s": 0.1,
+    "e": 0.28
+   },
+   {
+    "w": "do",
+    "s": 0.28,
+    "e": 0.4
+   },
+   {
+    "w": "you",
+    "s": 0.4,
+    "e": 0.5
+   },
+   {
+    "w": "protect",
+    "s": 0.5,
+    "e": 0.8
+   },
+   {
+    "w": "your",
+    "s": 0.8,
+    "e": 1.02
+   },
+   {
+    "w": "channel?",
+    "s": 1.02,
+    "e": 1.38
+   },
+   {
+    "w": "First,",
+    "s": 1.82,
+    "e": 2.04
+   },
+   {
+    "w": "write",
+    "s": 2.58,
+    "e": 2.72
+   },
+   {
+    "w": "every",
+    "s": 2.72,
+    "e": 3.04
+   },
+   {
+    "w": "script",
+    "s": 3.04,
+    "e": 3.34
+   },
+   {
+    "w": "yourself",
+    "s": 3.34,
+    "e": 3.88
+   },
+   {
+    "w": "with",
+    "s": 3.88,
+    "e": 4.12
+   },
+   {
+    "w": "a",
+    "s": 4.12,
+    "e": 4.26
+   },
+   {
+    "w": "real",
+    "s": 4.26,
+    "e": 4.56
+   },
+   {
+    "w": "point",
+    "s": 4.56,
+    "e": 4.86
+   },
+   {
+    "w": "of",
+    "s": 4.86,
+    "e": 5.0
+   },
+   {
+    "w": "view.",
+    "s": 5.0,
+    "e": 5.32
+   },
+   {
+    "w": "Second,",
+    "s": 5.82,
+    "e": 6.2
+   },
+   {
+    "w": "change",
+    "s": 6.44,
+    "e": 6.62
+   },
+   {
+    "w": "your",
+    "s": 6.62,
+    "e": 6.8
+   },
+   {
+    "w": "scenes,",
+    "s": 6.8,
+    "e": 7.26
+   },
+   {
+    "w": "sets,",
+    "s": 7.54,
+    "e": 7.62
+   },
+   {
+    "w": "and",
+    "s": 7.78,
+    "e": 7.84
+   },
+   {
+    "w": "characters",
+    "s": 7.84,
+    "e": 8.28
+   },
+   {
+    "w": "from",
+    "s": 8.28,
+    "e": 8.58
+   },
+   {
+    "w": "video",
+    "s": 8.58,
+    "e": 8.94
+   },
+   {
+    "w": "to",
+    "s": 8.94,
+    "e": 9.1
+   },
+   {
+    "w": "video.",
+    "s": 9.1,
+    "e": 9.46
+   },
+   {
+    "w": "Third,",
+    "s": 10.04,
+    "e": 10.38
+   },
+   {
+    "w": "add",
+    "s": 10.7,
+    "e": 10.86
+   },
+   {
+    "w": "something",
+    "s": 10.86,
+    "e": 11.1
+   },
+   {
+    "w": "only",
+    "s": 11.1,
+    "e": 11.52
+   },
+   {
+    "w": "you",
+    "s": 11.52,
+    "e": 11.72
+   },
+   {
+    "w": "can",
+    "s": 11.72,
+    "e": 11.88
+   },
+   {
+    "w": "bring",
+    "s": 11.88,
+    "e": 12.18
+   },
+   {
+    "w": "like",
+    "s": 12.18,
+    "e": 12.44
+   },
+   {
+    "w": "commentary,",
+    "s": 12.44,
+    "e": 12.98
+   },
+   {
+    "w": "research,",
+    "s": 13.3,
+    "e": 13.6
+   },
+   {
+    "w": "or",
+    "s": 13.8,
+    "e": 13.92
+   },
+   {
+    "w": "a",
+    "s": 13.92,
+    "e": 14.02
+   },
+   {
+    "w": "running",
+    "s": 14.02,
+    "e": 14.22
+   },
+   {
+    "w": "story.",
+    "s": 14.22,
+    "e": 14.6
+   },
+   {
+    "w": "Fourth,",
+    "s": 15.26,
+    "e": 15.64
+   },
+   {
+    "w": "slow",
+    "s": 15.98,
+    "e": 16.18
+   },
+   {
+    "w": "down.",
+    "s": 16.18,
+    "e": 16.64
+   },
+   {
+    "w": "Fewer,",
+    "s": 17.34,
+    "e": 17.74
+   },
+   {
+    "w": "better",
+    "s": 17.86,
+    "e": 18.0
+   },
+   {
+    "w": "uploads",
+    "s": 18.0,
+    "e": 18.56
+   },
+   {
+    "w": "beat",
+    "s": 18.56,
+    "e": 18.86
+   },
+   {
+    "w": "a",
+    "s": 18.86,
+    "e": 18.98
+   },
+   {
+    "w": "daily",
+    "s": 18.98,
+    "e": 19.28
+   },
+   {
+    "w": "flood.",
+    "s": 19.28,
+    "e": 19.7
+   },
+   {
+    "w": "And",
+    "s": 20.24,
+    "e": 20.44
+   },
+   {
+    "w": "fifth,",
+    "s": 20.44,
+    "e": 20.76
+   },
+   {
+    "w": "when",
+    "s": 20.96,
+    "e": 21.02
+   },
+   {
+    "w": "your",
+    "s": 21.02,
+    "e": 21.12
+   },
+   {
+    "w": "video",
+    "s": 21.12,
+    "e": 21.44
+   },
+   {
+    "w": "shows",
+    "s": 21.44,
+    "e": 21.82
+   },
+   {
+    "w": "realistic",
+    "s": 21.82,
+    "e": 22.52
+   },
+   {
+    "w": "AI",
+    "s": 22.52,
+    "e": 22.88
+   },
+   {
+    "w": "content,",
+    "s": 22.88,
+    "e": 23.56
+   },
+   {
+    "w": "use",
+    "s": 24.04,
+    "e": 24.24
+   },
+   {
+    "w": "YouTube's",
+    "s": 24.24,
+    "e": 24.98
+   },
+   {
+    "w": "disclosure",
+    "s": 24.98,
+    "e": 25.4
+   },
+   {
+    "w": "setting.",
+    "s": 25.4,
+    "e": 25.86
+   }
+  ],
+  "dur": 26.192,
+  "source": "kokoro",
+  "wav": "voice/protect.wav"
+ },
+ {
+  "id": "appeal",
+  "title": "If it already happened",
+  "text": "If it already happened, you can appeal from YouTube Studio. You'll record a short video that shows how you make your content. Show your scripts, your project files and your process. Proof of real, original work is your strongest argument. And don't wait, because appeals have a deadline.",
+  "words": [
+   {
+    "w": "If",
+    "s": 0.0,
+    "e": 0.1
+   },
+   {
+    "w": "it",
+    "s": 0.1,
+    "e": 0.18
+   },
+   {
+    "w": "already",
+    "s": 0.18,
+    "e": 0.44
+   },
+   {
+    "w": "happened,",
+    "s": 0.44,
+    "e": 0.9
+   },
+   {
+    "w": "you",
+    "s": 1.1,
+    "e": 1.18
+   },
+   {
+    "w": "can",
+    "s": 1.18,
+    "e": 1.32
+   },
+   {
+    "w": "appeal",
+    "s": 1.32,
+    "e": 1.66
+   },
+   {
+    "w": "from",
+    "s": 1.66,
+    "e": 1.92
+   },
+   {
+    "w": "YouTube",
+    "s": 1.92,
+    "e": 2.22
+   },
+   {
+    "w": "Studio.",
+    "s": 2.22,
+    "e": 2.78
+   },
+   {
+    "w": "You'll",
+    "s": 3.5,
+    "e": 3.7
+   },
+   {
+    "w": "record",
+    "s": 3.7,
+    "e": 4.06
+   },
+   {
+    "w": "a",
+    "s": 4.06,
+    "e": 4.22
+   },
+   {
+    "w": "short",
+    "s": 4.22,
+    "e": 4.5
+   },
+   {
+    "w": "video",
+    "s": 4.5,
+    "e": 4.88
+   },
+   {
+    "w": "that",
+    "s": 4.88,
+    "e": 5.14
+   },
+   {
+    "w": "shows",
+    "s": 5.14,
+    "e": 5.48
+   },
+   {
+    "w": "how",
+    "s": 5.48,
+    "e": 5.78
+   },
+   {
+    "w": "you",
+    "s": 5.78,
+    "e": 5.96
+   },
+   {
+    "w": "make",
+    "s": 5.96,
+    "e": 6.16
+   },
+   {
+    "w": "your",
+    "s": 6.16,
+    "e": 6.28
+   },
+   {
+    "w": "content,",
+    "s": 6.28,
+    "e": 6.76
+   },
+   {
+    "w": "show",
+    "s": 7.44,
+    "e": 7.7
+   },
+   {
+    "w": "your",
+    "s": 7.7,
+    "e": 7.9
+   },
+   {
+    "w": "scripts,",
+    "s": 7.9,
+    "e": 8.36
+   },
+   {
+    "w": "your",
+    "s": 8.8,
+    "e": 8.9
+   },
+   {
+    "w": "project",
+    "s": 8.9,
+    "e": 9.34
+   },
+   {
+    "w": "files,",
+    "s": 9.34,
+    "e": 9.86
+   },
+   {
+    "w": "and",
+    "s": 10.06,
+    "e": 10.14
+   },
+   {
+    "w": "your",
+    "s": 10.14,
+    "e": 10.26
+   },
+   {
+    "w": "process.",
+    "s": 10.26,
+    "e": 10.72
+   },
+   {
+    "w": "Proof",
+    "s": 11.44,
+    "e": 11.8
+   },
+   {
+    "w": "of",
+    "s": 11.8,
+    "e": 11.96
+   },
+   {
+    "w": "real,",
+    "s": 11.96,
+    "e": 12.38
+   },
+   {
+    "w": "original",
+    "s": 12.66,
+    "e": 13.02
+   },
+   {
+    "w": "work",
+    "s": 13.02,
+    "e": 13.48
+   },
+   {
+    "w": "is",
+    "s": 13.48,
+    "e": 13.68
+   },
+   {
+    "w": "your",
+    "s": 13.68,
+    "e": 13.82
+   },
+   {
+    "w": "strongest",
+    "s": 13.82,
+    "e": 14.34
+   },
+   {
+    "w": "argument.",
+    "s": 14.34,
+    "e": 14.94
+   },
+   {
+    "w": "And",
+    "s": 15.46,
+    "e": 15.62
+   },
+   {
+    "w": "don't",
+    "s": 15.62,
+    "e": 15.9
+   },
+   {
+    "w": "wait",
+    "s": 15.9,
+    "e": 16.16
+   },
+   {
+    "w": "because",
+    "s": 16.16,
+    "e": 16.54
+   },
+   {
+    "w": "appeals",
+    "s": 16.54,
+    "e": 17.0
+   },
+   {
+    "w": "have",
+    "s": 17.0,
+    "e": 17.38
+   },
+   {
+    "w": "a",
+    "s": 17.38,
+    "e": 17.48
+   },
+   {
+    "w": "deadline.",
+    "s": 17.48,
+    "e": 17.82
+   }
+  ],
+  "dur": 18.364,
+  "source": "kokoro",
+  "wav": "voice/appeal.wav"
+ },
+ {
+  "id": "test",
+  "title": "A quick self-test",
+  "text": "Here's a quick test for your own channel. Could a viewer tell your videos apart from a copycat's? Would your video still work without the trend it's riding? And if YouTube asked how you made it, could you show them? If any answer is no, start there.",
+  "source": "kokoro",
+  "dur": 15.198,
+  "words": [
+   {
+    "w": "Here's",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "a",
+    "s": 0.24,
+    "e": 0.32
+   },
+   {
+    "w": "quick",
+    "s": 0.32,
+    "e": 0.52
+   },
+   {
+    "w": "test",
+    "s": 0.52,
+    "e": 0.9
+   },
+   {
+    "w": "for",
+    "s": 0.9,
+    "e": 1.12
+   },
+   {
+    "w": "your",
+    "s": 1.12,
+    "e": 1.28
+   },
+   {
+    "w": "own",
+    "s": 1.28,
+    "e": 1.52
+   },
+   {
+    "w": "channel.",
+    "s": 1.52,
+    "e": 2.0
+   },
+   {
+    "w": "Could",
+    "s": 2.56,
+    "e": 2.66
+   },
+   {
+    "w": "a",
+    "s": 2.66,
+    "e": 2.78
+   },
+   {
+    "w": "viewer",
+    "s": 2.78,
+    "e": 3.0
+   },
+   {
+    "w": "tell",
+    "s": 3.0,
+    "e": 3.32
+   },
+   {
+    "w": "your",
+    "s": 3.32,
+    "e": 3.52
+   },
+   {
+    "w": "videos",
+    "s": 3.52,
+    "e": 3.9
+   },
+   {
+    "w": "apart",
+    "s": 3.9,
+    "e": 4.38
+   },
+   {
+    "w": "from",
+    "s": 4.38,
+    "e": 4.64
+   },
+   {
+    "w": "a",
+    "s": 4.64,
+    "e": 4.78
+   },
+   {
+    "w": "copycat's?",
+    "s": 4.78,
+    "e": 5.56
+   },
+   {
+    "w": "Would",
+    "s": 5.94,
+    "e": 6.14
+   },
+   {
+    "w": "your",
+    "s": 6.14,
+    "e": 6.28
+   },
+   {
+    "w": "video",
+    "s": 6.28,
+    "e": 6.64
+   },
+   {
+    "w": "still",
+    "s": 6.64,
+    "e": 6.96
+   },
+   {
+    "w": "work",
+    "s": 6.96,
+    "e": 7.3
+   },
+   {
+    "w": "without",
+    "s": 7.3,
+    "e": 7.6
+   },
+   {
+    "w": "the",
+    "s": 7.6,
+    "e": 7.8
+   },
+   {
+    "w": "trend",
+    "s": 7.8,
+    "e": 8.12
+   },
+   {
+    "w": "it's",
+    "s": 8.12,
+    "e": 8.36
+   },
+   {
+    "w": "riding?",
+    "s": 8.36,
+    "e": 8.7
+   },
+   {
+    "w": "And",
+    "s": 9.36,
+    "e": 9.48
+   },
+   {
+    "w": "if",
+    "s": 9.48,
+    "e": 9.62
+   },
+   {
+    "w": "YouTube",
+    "s": 9.62,
+    "e": 9.98
+   },
+   {
+    "w": "asked",
+    "s": 9.98,
+    "e": 10.48
+   },
+   {
+    "w": "how",
+    "s": 10.48,
+    "e": 10.76
+   },
+   {
+    "w": "you",
+    "s": 10.76,
+    "e": 10.94
+   },
+   {
+    "w": "made",
+    "s": 10.94,
+    "e": 11.22
+   },
+   {
+    "w": "it,",
+    "s": 11.22,
+    "e": 11.38
+   },
+   {
+    "w": "could",
+    "s": 11.52,
+    "e": 11.62
+   },
+   {
+    "w": "you",
+    "s": 11.62,
+    "e": 11.8
+   },
+   {
+    "w": "show",
+    "s": 11.8,
+    "e": 12.06
+   },
+   {
+    "w": "them?",
+    "s": 12.06,
+    "e": 12.34
+   },
+   {
+    "w": "If",
+    "s": 12.84,
+    "e": 12.98
+   },
+   {
+    "w": "any",
+    "s": 12.98,
+    "e": 13.14
+   },
+   {
+    "w": "answer",
+    "s": 13.14,
+    "e": 13.54
+   },
+   {
+    "w": "is",
+    "s": 13.54,
+    "e": 13.8
+   },
+   {
+    "w": "no,",
+    "s": 13.8,
+    "e": 14.1
+   },
+   {
+    "w": "start",
+    "s": 14.34,
+    "e": 14.5
+   },
+   {
+    "w": "there.",
+    "s": 14.5,
+    "e": 14.86
+   }
+  ],
+  "wav": "voice/test.wav"
+ },
+ {
+  "id": "cta",
+  "title": "Next video",
+  "text": "Next, I'll show you how to build an original animation style with free Claude skills, so your channel never looks like a template. Subscribe so you don't miss it.",
+  "words": [
+   {
+    "w": "Next,",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "I'll",
+    "s": 0.6,
+    "e": 0.76
+   },
+   {
+    "w": "show",
+    "s": 0.76,
+    "e": 0.98
+   },
+   {
+    "w": "you",
+    "s": 0.98,
+    "e": 1.18
+   },
+   {
+    "w": "how",
+    "s": 1.18,
+    "e": 1.36
+   },
+   {
+    "w": "to",
+    "s": 1.36,
+    "e": 1.48
+   },
+   {
+    "w": "build",
+    "s": 1.48,
+    "e": 1.78
+   },
+   {
+    "w": "an",
+    "s": 1.78,
+    "e": 1.98
+   },
+   {
+    "w": "original",
+    "s": 1.98,
+    "e": 2.36
+   },
+   {
+    "w": "animation",
+    "s": 2.36,
+    "e": 3.06
+   },
+   {
+    "w": "style",
+    "s": 3.06,
+    "e": 3.6
+   },
+   {
+    "w": "with",
+    "s": 3.6,
+    "e": 3.88
+   },
+   {
+    "w": "free",
+    "s": 3.88,
+    "e": 4.18
+   },
+   {
+    "w": "Claude",
+    "s": 4.18,
+    "e": 4.68
+   },
+   {
+    "w": "skills,",
+    "s": 4.68,
+    "e": 5.1
+   },
+   {
+    "w": "so",
+    "s": 5.6,
+    "e": 5.8
+   },
+   {
+    "w": "your",
+    "s": 5.8,
+    "e": 5.94
+   },
+   {
+    "w": "channel",
+    "s": 5.94,
+    "e": 6.4
+   },
+   {
+    "w": "never",
+    "s": 6.4,
+    "e": 6.78
+   },
+   {
+    "w": "looks",
+    "s": 6.78,
+    "e": 7.1
+   },
+   {
+    "w": "like",
+    "s": 7.1,
+    "e": 7.34
+   },
+   {
+    "w": "a",
+    "s": 7.34,
+    "e": 7.44
+   },
+   {
+    "w": "template.",
+    "s": 7.44,
+    "e": 7.8
+   },
+   {
+    "w": "Subscribe",
+    "s": 8.46,
+    "e": 8.84
+   },
+   {
+    "w": "so",
+    "s": 8.84,
+    "e": 9.44
+   },
+   {
+    "w": "you",
+    "s": 9.44,
+    "e": 9.58
+   },
+   {
+    "w": "don't",
+    "s": 9.58,
+    "e": 9.78
+   },
+   {
+    "w": "miss",
+    "s": 9.78,
+    "e": 10.0
+   },
+   {
+    "w": "it.",
+    "s": 10.0,
+    "e": 10.14
+   }
+  ],
+  "dur": 10.379,
+  "source": "kokoro",
+  "wav": "voice/cta.wav"
+ }
+]

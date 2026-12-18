@@ -1,0 +1,12 @@
+{
+  "name": "whatif-remotion-finisher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion finisher for What If 3D Studio: puts the hook title, captions, progress bar and end card over the rendered 3D video",
+  "dependencies": {
+    "@remotion/cli": "4.0.537",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.537"
+  }
+}

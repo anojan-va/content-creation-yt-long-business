@@ -1,0 +1,9 @@
+deadline_01|Now, the timing... because there's a deadline coming.
+deadline_02|From February first, twenty twenty-seven, new channels applying to the Partner Program will need double the watch time. Eight thousand hours... or twenty million Shorts views.
+deadline_03|And if you're already in, you'll need to accept the new terms by January thirty-first.
+deadline_04|So getting in is harder, and staying in means passing the review we just talked about.
+deadline_05|If you're going to fix your channel, now's the time. Before you apply... not after you get the email.
+next_01|Here's what I'm doing. Every video on this channel is built from code. A script, a shot plan, and scenes rendered for that one story.
+next_02|No two look the same, because no two scripts are the same. That's the style I'd start a faceless channel with in twenty twenty-seven.
+cta_01|In the next video, I'll show you exactly how I build a 2D explainer like this with Claude, step by step, for free. And the skill file is in the description.
+cta_02|If this saved your channel... or just saved you from starting the wrong one, subscribe. I'll see you in the next one.

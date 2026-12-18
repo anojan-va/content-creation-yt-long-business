@@ -1,0 +1,16 @@
+{
+  "name": "showcase-physics",
+  "private": true,
+  "type": "module",
+  "description": "Rapier (the engine under React Three Rapier) + three.js domino scene, rendered frame by frame",
+  "scripts": {
+    "build": "esbuild main.js --bundle --format=esm --outfile=bundle.js --log-level=warning",
+    "render": "npm run build && node render.mjs physics.mp4 420"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "1.63.0",
+    "three": "0.170.0"
+  }
+}

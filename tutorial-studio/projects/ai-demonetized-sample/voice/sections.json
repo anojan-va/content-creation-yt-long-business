@@ -1,0 +1,762 @@
+[
+  {
+    "id": "hook",
+    "title": "Intro",
+    "text": "YouTube is demonetizing faceless AI channels. One video about it pulled over two hundred thousand views this week. But the channels getting hit are all making the same mistake.",
+    "source": "kokoro",
+    "dur": 12.228,
+    "words": [
+      {
+        "w": "YouTube",
+        "s": 0.0,
+        "e": 0.32
+      },
+      {
+        "w": "is",
+        "s": 0.32,
+        "e": 0.8
+      },
+      {
+        "w": "demonetizing",
+        "s": 0.8,
+        "e": 1.7
+      },
+      {
+        "w": "faceless",
+        "s": 1.7,
+        "e": 2.42
+      },
+      {
+        "w": "AI",
+        "s": 2.42,
+        "e": 2.82
+      },
+      {
+        "w": "channels.",
+        "s": 2.82,
+        "e": 3.48
+      },
+      {
+        "w": "One",
+        "s": 4.2,
+        "e": 4.44
+      },
+      {
+        "w": "video",
+        "s": 4.44,
+        "e": 4.8
+      },
+      {
+        "w": "about",
+        "s": 4.8,
+        "e": 5.08
+      },
+      {
+        "w": "it",
+        "s": 5.08,
+        "e": 5.28
+      },
+      {
+        "w": "pulled",
+        "s": 5.28,
+        "e": 5.56
+      },
+      {
+        "w": "over",
+        "s": 5.56,
+        "e": 5.86
+      },
+      {
+        "w": "200",
+        "s": 5.86,
+        "e": 6.42
+      },
+      {
+        "w": ",000",
+        "s": 6.42,
+        "e": 7.0
+      },
+      {
+        "w": "views",
+        "s": 7.0,
+        "e": 7.36
+      },
+      {
+        "w": "this",
+        "s": 7.36,
+        "e": 7.66
+      },
+      {
+        "w": "week,",
+        "s": 7.66,
+        "e": 7.96
+      },
+      {
+        "w": "but",
+        "s": 8.38,
+        "e": 8.64
+      },
+      {
+        "w": "the",
+        "s": 8.64,
+        "e": 8.76
+      },
+      {
+        "w": "channels",
+        "s": 8.76,
+        "e": 9.2
+      },
+      {
+        "w": "getting",
+        "s": 9.2,
+        "e": 9.48
+      },
+      {
+        "w": "hit",
+        "s": 9.48,
+        "e": 9.82
+      },
+      {
+        "w": "are",
+        "s": 9.82,
+        "e": 10.14
+      },
+      {
+        "w": "all",
+        "s": 10.14,
+        "e": 10.48
+      },
+      {
+        "w": "making",
+        "s": 10.48,
+        "e": 10.82
+      },
+      {
+        "w": "the",
+        "s": 10.82,
+        "e": 11.08
+      },
+      {
+        "w": "same",
+        "s": 11.08,
+        "e": 11.36
+      },
+      {
+        "w": "mistake.",
+        "s": 11.36,
+        "e": 11.78
+      }
+    ],
+    "wav": "voice/hook.wav"
+  },
+  {
+    "id": "problem",
+    "title": "Why AI channels get demonetized",
+    "text": "YouTube's policy targets inauthentic content. That means videos that are mass-produced and repetitive. Same template, same stock clips, same robot voice, upload after upload. That's what gets flagged, not AI itself.",
+    "source": "kokoro",
+    "dur": 16.036,
+    "words": [
+      {
+        "w": "YouTube's",
+        "s": 0.0,
+        "e": 0.54
+      },
+      {
+        "w": "policy",
+        "s": 0.54,
+        "e": 1.04
+      },
+      {
+        "w": "targets",
+        "s": 1.04,
+        "e": 1.46
+      },
+      {
+        "w": "inauthentic",
+        "s": 1.46,
+        "e": 2.3
+      },
+      {
+        "w": "content.",
+        "s": 2.3,
+        "e": 2.76
+      },
+      {
+        "w": "That",
+        "s": 3.4,
+        "e": 3.6
+      },
+      {
+        "w": "means",
+        "s": 3.6,
+        "e": 3.84
+      },
+      {
+        "w": "videos",
+        "s": 3.84,
+        "e": 4.34
+      },
+      {
+        "w": "that",
+        "s": 4.34,
+        "e": 4.62
+      },
+      {
+        "w": "are",
+        "s": 4.62,
+        "e": 4.76
+      },
+      {
+        "w": "mass",
+        "s": 4.76,
+        "e": 5.1
+      },
+      {
+        "w": "produced",
+        "s": 5.1,
+        "e": 5.48
+      },
+      {
+        "w": "and",
+        "s": 5.48,
+        "e": 5.82
+      },
+      {
+        "w": "repetitive.",
+        "s": 5.82,
+        "e": 6.34
+      },
+      {
+        "w": "Same",
+        "s": 6.96,
+        "e": 7.36
+      },
+      {
+        "w": "template,",
+        "s": 7.36,
+        "e": 7.84
+      },
+      {
+        "w": "same",
+        "s": 8.18,
+        "e": 8.34
+      },
+      {
+        "w": "stock",
+        "s": 8.34,
+        "e": 8.76
+      },
+      {
+        "w": "clips,",
+        "s": 8.76,
+        "e": 9.16
+      },
+      {
+        "w": "same",
+        "s": 9.48,
+        "e": 9.68
+      },
+      {
+        "w": "robot",
+        "s": 9.68,
+        "e": 10.18
+      },
+      {
+        "w": "voice",
+        "s": 10.18,
+        "e": 10.72
+      },
+      {
+        "w": "upload",
+        "s": 10.72,
+        "e": 11.24
+      },
+      {
+        "w": "after",
+        "s": 11.24,
+        "e": 11.72
+      },
+      {
+        "w": "upload.",
+        "s": 11.72,
+        "e": 12.24
+      },
+      {
+        "w": "That's",
+        "s": 12.78,
+        "e": 13.14
+      },
+      {
+        "w": "what",
+        "s": 13.14,
+        "e": 13.28
+      },
+      {
+        "w": "gets",
+        "s": 13.28,
+        "e": 13.54
+      },
+      {
+        "w": "flagged,",
+        "s": 13.54,
+        "e": 14.26
+      },
+      {
+        "w": "not",
+        "s": 14.44,
+        "e": 14.58
+      },
+      {
+        "w": "AI",
+        "s": 14.58,
+        "e": 15.04
+      },
+      {
+        "w": "itself.",
+        "s": 15.04,
+        "e": 15.48
+      }
+    ],
+    "wav": "voice/problem.wav"
+  },
+  {
+    "id": "styles",
+    "title": "The styles that pass",
+    "text": "What passes is original work. Your own script. Characters drawn fresh for every story. A real explanation, like these stick figure and 3D what-if shorts. Every frame here was built for this exact script, nothing reused.",
+    "source": "kokoro",
+    "dur": 15.797,
+    "words": [
+      {
+        "w": "What",
+        "s": 0.0,
+        "e": 0.12
+      },
+      {
+        "w": "passes",
+        "s": 0.12,
+        "e": 0.62
+      },
+      {
+        "w": "is",
+        "s": 0.62,
+        "e": 0.9
+      },
+      {
+        "w": "original",
+        "s": 0.9,
+        "e": 1.34
+      },
+      {
+        "w": "work.",
+        "s": 1.34,
+        "e": 1.74
+      },
+      {
+        "w": "Your",
+        "s": 2.34,
+        "e": 2.46
+      },
+      {
+        "w": "own",
+        "s": 2.46,
+        "e": 2.74
+      },
+      {
+        "w": "script.",
+        "s": 2.74,
+        "e": 3.04
+      },
+      {
+        "w": "Characters",
+        "s": 3.7,
+        "e": 4.24
+      },
+      {
+        "w": "drawn",
+        "s": 4.24,
+        "e": 4.56
+      },
+      {
+        "w": "fresh",
+        "s": 4.56,
+        "e": 4.9
+      },
+      {
+        "w": "for",
+        "s": 4.9,
+        "e": 5.18
+      },
+      {
+        "w": "every",
+        "s": 5.18,
+        "e": 5.48
+      },
+      {
+        "w": "story.",
+        "s": 5.48,
+        "e": 5.88
+      },
+      {
+        "w": "A",
+        "s": 6.56,
+        "e": 6.7
+      },
+      {
+        "w": "real",
+        "s": 6.7,
+        "e": 7.02
+      },
+      {
+        "w": "explanation",
+        "s": 7.02,
+        "e": 7.6
+      },
+      {
+        "w": "like",
+        "s": 7.6,
+        "e": 8.16
+      },
+      {
+        "w": "these",
+        "s": 8.16,
+        "e": 8.4
+      },
+      {
+        "w": "stick",
+        "s": 8.4,
+        "e": 8.68
+      },
+      {
+        "w": "figure",
+        "s": 8.68,
+        "e": 9.12
+      },
+      {
+        "w": "and",
+        "s": 9.12,
+        "e": 9.32
+      },
+      {
+        "w": "3D",
+        "s": 9.32,
+        "e": 9.88
+      },
+      {
+        "w": "what",
+        "s": 9.88,
+        "e": 10.14
+      },
+      {
+        "w": "if",
+        "s": 10.14,
+        "e": 10.24
+      },
+      {
+        "w": "shorts.",
+        "s": 10.24,
+        "e": 10.62
+      },
+      {
+        "w": "Every",
+        "s": 11.32,
+        "e": 11.6
+      },
+      {
+        "w": "frame",
+        "s": 11.6,
+        "e": 12.02
+      },
+      {
+        "w": "here",
+        "s": 12.02,
+        "e": 12.32
+      },
+      {
+        "w": "was",
+        "s": 12.32,
+        "e": 12.52
+      },
+      {
+        "w": "built",
+        "s": 12.52,
+        "e": 12.78
+      },
+      {
+        "w": "for",
+        "s": 12.78,
+        "e": 13.0
+      },
+      {
+        "w": "this",
+        "s": 13.0,
+        "e": 13.2
+      },
+      {
+        "w": "exact",
+        "s": 13.2,
+        "e": 13.56
+      },
+      {
+        "w": "script,",
+        "s": 13.56,
+        "e": 14.02
+      },
+      {
+        "w": "nothing",
+        "s": 14.42,
+        "e": 14.66
+      },
+      {
+        "w": "reused.",
+        "s": 14.66,
+        "e": 15.34
+      }
+    ],
+    "wav": "voice/styles.wav"
+  },
+  {
+    "id": "skill",
+    "title": "The free Claude skill",
+    "text": "I made both of these with a free Claude skill. You give it your script, and it plans the shots, animates every scene, and adds the music.",
+    "source": "kokoro",
+    "dur": 8.767,
+    "words": [
+      {
+        "w": "I",
+        "s": 0.0,
+        "e": 0.08
+      },
+      {
+        "w": "made",
+        "s": 0.08,
+        "e": 0.26
+      },
+      {
+        "w": "both",
+        "s": 0.26,
+        "e": 0.54
+      },
+      {
+        "w": "of",
+        "s": 0.54,
+        "e": 0.7
+      },
+      {
+        "w": "these",
+        "s": 0.7,
+        "e": 0.94
+      },
+      {
+        "w": "with",
+        "s": 0.94,
+        "e": 1.16
+      },
+      {
+        "w": "a",
+        "s": 1.16,
+        "e": 1.26
+      },
+      {
+        "w": "free",
+        "s": 1.26,
+        "e": 1.52
+      },
+      {
+        "w": "clawed",
+        "s": 1.52,
+        "e": 2.02
+      },
+      {
+        "w": "skill.",
+        "s": 2.02,
+        "e": 2.34
+      },
+      {
+        "w": "You",
+        "s": 3.02,
+        "e": 3.12
+      },
+      {
+        "w": "give",
+        "s": 3.12,
+        "e": 3.28
+      },
+      {
+        "w": "it",
+        "s": 3.28,
+        "e": 3.38
+      },
+      {
+        "w": "your",
+        "s": 3.38,
+        "e": 3.5
+      },
+      {
+        "w": "script",
+        "s": 3.5,
+        "e": 3.92
+      },
+      {
+        "w": "and",
+        "s": 3.92,
+        "e": 4.42
+      },
+      {
+        "w": "it",
+        "s": 4.42,
+        "e": 4.52
+      },
+      {
+        "w": "plans",
+        "s": 4.52,
+        "e": 4.82
+      },
+      {
+        "w": "the",
+        "s": 4.82,
+        "e": 5.14
+      },
+      {
+        "w": "shots,",
+        "s": 5.14,
+        "e": 5.6
+      },
+      {
+        "w": "animates",
+        "s": 5.94,
+        "e": 6.62
+      },
+      {
+        "w": "every",
+        "s": 6.62,
+        "e": 6.94
+      },
+      {
+        "w": "scene",
+        "s": 6.94,
+        "e": 7.32
+      },
+      {
+        "w": "and",
+        "s": 7.32,
+        "e": 7.6
+      },
+      {
+        "w": "adds",
+        "s": 7.6,
+        "e": 7.94
+      },
+      {
+        "w": "the",
+        "s": 7.94,
+        "e": 8.14
+      },
+      {
+        "w": "music.",
+        "s": 8.14,
+        "e": 8.42
+      }
+    ],
+    "wav": "voice/skill.wav"
+  },
+  {
+    "id": "cta",
+    "title": "Get the free skill",
+    "text": "The full tutorial and the free skill are in the description. Subscribe so you don't miss part two.",
+    "source": "kokoro",
+    "dur": 6.029,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.08
+      },
+      {
+        "w": "full",
+        "s": 0.08,
+        "e": 0.32
+      },
+      {
+        "w": "tutorial",
+        "s": 0.32,
+        "e": 0.88
+      },
+      {
+        "w": "and",
+        "s": 0.88,
+        "e": 1.22
+      },
+      {
+        "w": "the",
+        "s": 1.22,
+        "e": 1.34
+      },
+      {
+        "w": "free",
+        "s": 1.34,
+        "e": 1.54
+      },
+      {
+        "w": "skill",
+        "s": 1.54,
+        "e": 1.9
+      },
+      {
+        "w": "are",
+        "s": 1.9,
+        "e": 2.28
+      },
+      {
+        "w": "in",
+        "s": 2.28,
+        "e": 2.44
+      },
+      {
+        "w": "the",
+        "s": 2.44,
+        "e": 2.52
+      },
+      {
+        "w": "description.",
+        "s": 2.52,
+        "e": 3.02
+      },
+      {
+        "w": "Subscribe",
+        "s": 3.52,
+        "e": 4.02
+      },
+      {
+        "w": "so",
+        "s": 4.02,
+        "e": 4.54
+      },
+      {
+        "w": "you",
+        "s": 4.54,
+        "e": 4.68
+      },
+      {
+        "w": "don't",
+        "s": 4.68,
+        "e": 4.86
+      },
+      {
+        "w": "miss",
+        "s": 4.86,
+        "e": 5.02
+      },
+      {
+        "w": "part",
+        "s": 5.02,
+        "e": 5.28
+      },
+      {
+        "w": "two.",
+        "s": 5.28,
+        "e": 5.64
+      }
+    ],
+    "wav": "voice/cta.wav"
+  }
+]

@@ -1,0 +1,1823 @@
+{
+ "title": "YouTube Is Demonetizing Faceless AI Channels in 2027 (Do THIS Style Instead)",
+ "voice": {
+  "provider": "recorded",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gemini_voice": "Algenib",
+  "style": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, steady pace",
+  "styles": {
+   "hook": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, starting low and suspenseful like telling a true story late at night, a beat of silence before 'But here's the part nobody's talking about', then leaning in, curious and a little intense",
+   "proof": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, brisk and matter-of-fact like laying out evidence, a small knowing pause and a hint of surprise on 'Guess how many of them said AI? None.'",
+   "rules": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, calm and clear like reading the fine print to a friend, slightly slower and more careful when quoting YouTube's own words, emphasis on the sentence to remember",
+   "review": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, a little conspiratorial, like sharing how things really work behind the scenes, serious on the last line",
+   "fail": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, punchy and confident, a quick beat after each number, a dry, slightly amused tone on the examples",
+   "pass": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, upbeat and relieved, genuinely excited, energy lifting, like finally giving the good news",
+   "test": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, practical and encouraging, like a coach, a short pause before each of the four questions",
+   "deadline": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, serious and direct, a little urgency, unhurried",
+   "next": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, personal and sincere, quieter, like admitting what you actually do",
+   "cta": "as yourself, a YouTube channel host talking honestly to one friend, relaxed and warm, conversational and human, natural rhythm with real pauses between thoughts, a little smile in the voice, never robotic, warm and friendly, smiling, relaxed sign-off"
+  }
+ },
+ "captions": {
+  "enabled": true,
+  "size": 60
+ },
+ "music": {
+  "mood": "mystery",
+  "intensity": 0.35,
+  "volume_db": -23,
+  "sections": {
+   "hook": {
+    "mood": "tension",
+    "intensity": 0.45
+   },
+   "proof": {
+    "mood": "mystery",
+    "intensity": 0.5
+   },
+   "rules": {
+    "mood": "dark",
+    "intensity": 0.35
+   },
+   "review": {
+    "mood": "mystery",
+    "intensity": 0.4
+   },
+   "fail": {
+    "mood": "tension",
+    "intensity": 0.5
+   },
+   "pass": {
+    "mood": "hopeful",
+    "intensity": 0.45
+   },
+   "test": {
+    "mood": "calm",
+    "intensity": 0.45
+   },
+   "deadline": {
+    "mood": "epic",
+    "intensity": 0.4
+   },
+   "next": {
+    "mood": "wonder",
+    "intensity": 0.4
+   },
+   "cta": {
+    "mood": "triumph",
+    "intensity": 0.4
+   }
+  },
+  "drops": [
+   {
+    "section": "hook",
+    "at": "w:but",
+    "lead": 0.35,
+    "dur": 1.5
+   },
+   {
+    "section": "proof",
+    "at": "w:none",
+    "lead": 0.9,
+    "dur": 1.3
+   }
+  ]
+ },
+ "sfx": true,
+ "brand": {
+  "accent": "#FFD400",
+  "accent2": "#22C55E",
+  "channel": ""
+ },
+ "timeline": [
+  {
+   "section": "hook",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "calendar",
+     "style": "wall",
+     "year": 2026,
+     "month": 11,
+     "mark": [
+      16
+     ],
+     "palette": "red",
+     "stamp": {
+      "text": "DEMONETIZED",
+      "t": "w:demonetized"
+     },
+     "sfx": [
+      "impact"
+     ],
+     "fx": {
+      "punch": [
+       "w:demonetized"
+      ]
+     },
+     "dur": 6.17
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/slop.png",
+     "palette": "dark",
+     "t_zoom": 0.5,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "November 25, 2026",
+       "zoom": 2.4
+      },
+      {
+       "find": "The channel @NexusShortFilms said on X it was demonetized on November 16 and that $18,277.04 of October earnings was removed from its AdSense account.",
+       "t": "w:18",
+       "t_hl": "w:october",
+       "zoom": 1.7
+      }
+     ],
+     "fx": {
+      "punch": [
+       "w:disappeared"
+      ]
+     },
+     "callouts": [
+      {
+       "text": "*$18,277* · gone",
+       "t": "w:disappeared",
+       "pos": "top-right",
+       "dur": 2.4,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 6.58
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "srcs": [
+      "assets/real/slop_3DGRgFBl1qs.jpg",
+      "assets/real/slop_ci1WpXXaKZk.jpg",
+      "assets/real/slop_Tnh5p1rIwBk.jpg",
+      "assets/real/slop_t6A9i9PEs_w.jpg",
+      "assets/real/slop_HT49iue0_4w.jpg",
+      "assets/real/slop_WYKzUb8sSj0.jpg",
+      "assets/real/slop_cHEnZV7p0OQ.jpg",
+      "assets/real/slop_3Rs7K6U8m40.jpg",
+      "assets/real/slop_ooOakLk0BHI.jpg",
+      "assets/real/slop_25wOWF_vyjU.jpg",
+      "assets/real/slop_3DGRgFBl1qs.jpg",
+      "assets/real/slop_ci1WpXXaKZk.jpg",
+      "assets/real/slop_Tnh5p1rIwBk.jpg",
+      "assets/real/slop_t6A9i9PEs_w.jpg",
+      "assets/real/slop_HT49iue0_4w.jpg",
+      "assets/real/slop_WYKzUb8sSj0.jpg"
+     ],
+     "tile_aspect": 0.5625,
+     "cols": 8,
+     "rows": 2,
+     "intro": "grid",
+     "copy": false,
+     "palette": "red",
+     "title": "One week · *Nov 16–23*",
+     "vanish": {
+      "t": "w:another",
+      "dur": 0.7
+     },
+     "captions": false,
+     "sfx": [
+      "glitch"
+     ],
+     "tr": "cut",
+     "dur": 4.24
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "The part *nobody's*\ntalking about",
+     "icon": "pause",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 2.12
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/real/slop_HT49iue0_4w.jpg",
+       "dim": 0.45,
+       "label": "Faceless · AI",
+       "sub": "same week",
+       "t": 0.1,
+       "tone": "white",
+       "stamp": {
+        "text": "DEMONETIZED",
+        "t": "w:same",
+        "tone": "red"
+       }
+      },
+      {
+       "src": "assets/real/f_stick2_6.jpg",
+       "dim": 0.3,
+       "label": "Faceless · AI",
+       "sub": "same week",
+       "t": 0.3,
+       "tone": "white",
+       "stamp": {
+        "text": "APPROVED",
+        "t": "w:approved",
+        "tone": "green"
+       }
+      }
+     ],
+     "fx": {
+      "punch": [
+       "w:approved"
+      ]
+     },
+     "dur": 8.22
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "It's not *AI.*",
+     "sub": "It's something else.",
+     "palette": "red",
+     "sync": true,
+     "style": "strike",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:else"
+      ]
+     },
+     "dur": 5.08
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "By the end of this video",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "items": [
+      {
+       "text": "What actually gets channels hit",
+       "t": "w:exactly",
+       "icon": "q"
+      },
+      {
+       "text": "5 faceless styles getting hit",
+       "t": "w:which",
+       "icon": "x"
+      },
+      {
+       "text": "4 styles still paid in 2027",
+       "t": "w:four",
+       "icon": "check"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Got hit? Tell me *when* in the comments",
+       "t": "w:paid",
+       "pos": "bottom",
+       "dur": 3.0,
+       "style": "pill",
+       "sfx": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "proof",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "Receipts, *not rumours*",
+     "palette": "blue",
+     "aspect": "9:10",
+     "stagger": 0.3,
+     "sfx": false,
+     "captions": false,
+     "items": [
+      {
+       "src": "assets/pages/ceo_letter_card.jpg",
+       "label": "CEO letter"
+      },
+      {
+       "src": "assets/pages/pol_varied.png",
+       "label": "YouTube policy"
+      },
+      {
+       "src": "assets/pages/slop.png",
+       "label": "Nov 2026 wave"
+      },
+      {
+       "src": "assets/pages/sej.png",
+       "label": "YPP 2027"
+      }
+     ],
+     "dur": 3.11
+    },
+    {
+     "type": "motion",
+     "layout": "photo",
+     "src": "assets/real/neal_mohan.png",
+     "name": "Neal Mohan",
+     "role": "CEO, YouTube",
+     "t_name": "w:mohan",
+     "sfx": false,
+     "tr": "cut",
+     "card": {
+      "src": "assets/real/letter_video.jpg",
+      "label": "Official: YouTube's 2026 priorities",
+      "t": "w:letter"
+     },
+     "fx": {
+      "punch": [
+       "w:slop"
+      ]
+     },
+     "callouts": [
+      {
+       "text": "Fighting *AI slop* · top priority",
+       "t": "w:slop",
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.38
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/ibtimes.png",
+     "palette": "dark",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Is YouTube Finally Cracking Down on AI? 16 Channels With 35 Million Subs Just Got Wiped Out",
+       "t_hl": "w:16",
+       "zoom": 1.6
+      }
+     ],
+     "dur": 3.48
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "rows",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/real/slop_3DGRgFBl1qs.jpg",
+       "pos": "50% 35%",
+       "dim": 0.55,
+       "value": 35,
+       "suffix": "M",
+       "label": "Subscribers",
+       "t": "w:35",
+       "tone": "white"
+      },
+      {
+       "src": "assets/real/slop_Tnh5p1rIwBk.jpg",
+       "pos": "50% 35%",
+       "dim": 0.55,
+       "value": 4.7,
+       "decimals": 1,
+       "suffix": "B",
+       "label": "Lifetime views",
+       "t": "w:billion",
+       "tone": "amber"
+      }
+     ],
+     "dur": 5.26
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/kapwing_21.png",
+     "palette": "blue",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "104 (21%) of the first 500 videos were AI-generated",
+       "t_hl": "w:21",
+       "zoom": 2.0
+      }
+     ],
+     "fx": {
+      "punch": [
+       "w:21"
+      ]
+     },
+     "dur": 8.06
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/tubefilter.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "07/13/2026",
+       "t": "w:july",
+       "zoom": 2.6
+      },
+      {
+       "find": "YouTube is renaming one of its content policies and clarifying three kinds of videos will get creators’ channels demonetized.",
+       "t": "w:rewrote",
+       "zoom": 1.5
+      }
+     ],
+     "dur": 4.86
+    },
+    {
+     "type": "motion",
+     "layout": "calendar",
+     "style": "desk",
+     "year": 2026,
+     "month": 11,
+     "t_flip": "w:november",
+     "palette": "dark",
+     "label": "The enforcement wave",
+     "sfx": [
+      "swish"
+     ],
+     "tr": "cut",
+     "dur": 2.66
+    },
+    {
+     "type": "motion",
+     "layout": "stat",
+     "value": 65,
+     "unit": "REPLIES",
+     "sub": "from Team YouTube to creators who got hit · tallied by Cliptude",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Nov 20–24, 2026",
+       "t": 0.3,
+       "pos": "top-left",
+       "dur": 3.0,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 4.96
+    },
+    {
+     "type": "motion",
+     "layout": "bars",
+     "title": "*65* Team YouTube replies · the reason given",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "max": 33,
+     "bars": [
+      {
+       "label": "Generic or repetitive",
+       "value": 33,
+       "tone": "red",
+       "t": "w:generic"
+      },
+      {
+       "label": "Unsatisfying",
+       "value": 25,
+       "tone": "amber",
+       "t": "w:unsatisfying"
+      },
+      {
+       "label": "Reused content",
+       "value": 2,
+       "tone": "blue",
+       "t": "w:unsatisfying"
+      },
+      {
+       "label": "“You used AI”",
+       "value": 0,
+       "tone": "white",
+       "t": "w:none"
+      }
+     ],
+     "fx": {
+      "punch": [
+       "w:none"
+      ],
+      "flash": [
+       "w:none"
+      ]
+     },
+     "callouts": [
+      {
+       "text": "Pause · *guess* first",
+       "t": "w:guess",
+       "pos": "top-right",
+       "dur": 2.2,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 8.08
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "It changes\n*everything.*",
+     "palette": "purple",
+     "sync": true,
+     "style": "pop",
+     "sfx": false,
+     "tr": "cut",
+     "fx": {
+      "punch": [
+       "w:everything"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "section": "rules",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pages/ys_clips.png",
+     "cam": {
+      "from": [
+       0.5,
+       0.2,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.25,
+       1.3
+      ],
+      "t": 0
+     },
+     "captions": false,
+     "sfx": false,
+     "callouts": [
+      {
+       "text": "Fear sells",
+       "t": 0.3,
+       "pos": "top-left",
+       "dur": 2.4,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Let's *read* it",
+       "t": "w:read",
+       "pos": "center",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.31
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_rename.png",
+     "palette": "blue",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "inauthentic content",
+       "t": "w:inauthentic",
+       "zoom": 1.8
+      },
+      {
+       "find": "July 15, 2025",
+       "t": "w:renamed",
+       "zoom": 2.6
+      }
+     ],
+     "dur": 8.64
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "header": {
+      "text": "Inauthentic content · *3 parts*",
+      "t": 0.1
+     },
+     "panels": [
+      {
+       "big": "01",
+       "big_size": 200,
+       "label": "Repetitive",
+       "sub": "generic / templated",
+       "t": 0.25,
+       "tone": "white"
+      },
+      {
+       "big": "02",
+       "big_size": 200,
+       "label": "Unsatisfying",
+       "sub": "off-putting",
+       "t": 0.6,
+       "tone": "amber"
+      },
+      {
+       "big": "03",
+       "big_size": 200,
+       "label": "AI personas",
+       "sub": "sensitive topics",
+       "t": 0.95,
+       "tone": "red"
+      }
+     ],
+     "dur": 3.36
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_template.png",
+     "palette": "dark",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Generic or repetitive content includes content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel.",
+       "t_hl": "w:template",
+       "zoom": 1.5
+      }
+     ],
+     "dur": 12.74
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_clips.png",
+     "palette": "purple",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "stitch together unrelated or inconsistent AI clips",
+       "t_hl": "w:stitch",
+       "zoom": 2.2
+      }
+     ],
+     "dur": 9.98
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_personas.png",
+     "palette": "red",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "An AI \"doctor\" providing medical diagnoses, health advice, or wellness remedies",
+       "t": "w:doctor",
+       "zoom": 1.9
+      },
+      {
+       "find": "AI-generated podcast hosts offering financial guidance, investment tips, or wealth management advice",
+       "t": "w:podcast",
+       "zoom": 1.9
+      }
+     ],
+     "callouts": [
+      {
+       "text": "*Full stop.*",
+       "t": "w:full",
+       "pos": "center",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": ""
+      }
+     ],
+     "dur": 14.82
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "The *one* sentence\nto remember",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 5.38
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_varied.png",
+     "palette": "gold",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "the substance of each video should be materially varied and deliver creative, educational, or other value",
+       "t_hl": "w:materially",
+       "zoom": 2.0
+      }
+     ],
+     "dur": 6.94
+    },
+    {
+     "type": "motion",
+     "layout": "compare",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "left": {
+      "title": "Wrong question",
+      "tone": "red",
+      "icon": "x",
+      "items": [
+       {
+        "text": "Did you use AI?",
+        "t": "w:not"
+       }
+      ]
+     },
+     "right": {
+      "title": "The real test",
+      "tone": "green",
+      "icon": "check",
+      "items": [
+       {
+        "text": "Did every video bring something new?",
+        "t": "w:every"
+       }
+      ]
+     },
+     "dur": 6.12
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_allowed.png",
+     "palette": "green",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "generate a unique background visual",
+       "t_hl": "w:background",
+       "zoom": 2.2
+      }
+     ],
+     "callouts": [
+      {
+       "text": "AI use · *allowed*",
+       "t": "w:allowed",
+       "pos": "top-right",
+       "dur": 1.4,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 8.2
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/techcrunch.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "July 20, 2026",
+       "t": "w:july",
+       "zoom": 2.6
+      },
+      {
+       "find": "“AI can actually allow people to make a lot of videos,” said Halprin. “Sometimes those videos are great",
+       "t": "w:ai",
+       "t_hl": "w:sometimes",
+       "zoom": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "review",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "How they *check* you",
+     "palette": "dark",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "dur": 6.47
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_reviewer.png",
+     "palette": "blue",
+     "t_zoom": 0.4,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Main theme",
+       "t": "w:theme",
+       "zoom": 2.2
+      },
+      {
+       "find": "Most viewed videos",
+       "t": "w:viewed",
+       "zoom": 2.2
+      },
+      {
+       "find": "Newest videos",
+       "t": "w:newest",
+       "zoom": 2.2
+      },
+      {
+       "find": "Biggest proportion of watch time",
+       "t": "w:watch",
+       "zoom": 2.0
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Not *one* video",
+       "t": 0.2,
+       "pos": "top-right",
+       "dur": 2.6,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 14.8
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_whole.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "applies to your channel as a whole",
+       "t_hl": "w:whole",
+       "zoom": 2.4
+      }
+     ],
+     "dur": 4.64
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "src": "assets/real/slop_cHEnZV7p0OQ.jpg",
+     "cols": 8,
+     "rows": 4,
+     "t_clone": 0.6,
+     "intro": "clone",
+     "palette": "red",
+     "title": "30 uploads · *one template*",
+     "sfx": false,
+     "captions": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "*One* great video?",
+       "t": "w:great",
+       "pos": "top-left",
+       "dur": 1.0,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "The *pattern* gets judged",
+       "t": "w:pattern",
+       "pos": "center",
+       "dur": 1.2,
+       "style": "big",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "fail",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "*5* faceless styles\ngetting hit",
+     "palette": "red",
+     "sync": true,
+     "style": "pop",
+     "sfx": false,
+     "dur": 5.87
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pages/ys_story_crop.jpg",
+     "move": "push",
+     "fit": "contain",
+     "label": "#1 · Template story channels",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Real YouTube search · *format examples*",
+       "t": 0.2,
+       "pos": "bottom-left",
+       "dur": 99,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Same plot · same voice · *new names*",
+       "t": "w:same",
+       "pos": "top",
+       "dur": 3.6,
+       "style": "pill",
+       "sfx": ""
+      }
+     ],
+     "dur": 11.12
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/pol_slideshow.png",
+     "palette": "paper",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Image slideshows, templated storylines, or scrolling text with minimal or no narrative, commentary, or educational value",
+       "t_hl": "w:storylines",
+       "zoom": 2.0
+      }
+     ],
+     "dur": 2.74
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "rows",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "header": {
+      "text": "#2 · *Slideshows & scrolling text*",
+      "t": 0.1
+     },
+     "panels": [
+      {
+       "src": "assets/pages/ys_reddit_crop.jpg",
+       "fit": "cover",
+       "pos": "50% 30%",
+       "dim": 0.15,
+       "label": "Reddit-story Shorts",
+       "sub": "real search results",
+       "t": 0.3,
+       "tone": "white"
+      },
+      {
+       "src": "assets/pages/pol_slideshow.png",
+       "fit": "cover",
+       "pos": "50% 92%",
+       "dim": 0.1,
+       "label": "“…with *minimal or no* narrative”",
+       "t": "w:literally",
+       "tone": "red"
+      }
+     ],
+     "dur": 13.82
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "angle",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/pages/ys_clips_crop.jpg",
+       "pos": "50% 35%",
+       "dim": 0.2,
+       "label": "#3 · AI clip mashups",
+       "sub": "real search results",
+       "t": 0.2,
+       "tone": "white"
+      },
+      {
+       "src": "assets/pages/pol_clips.png",
+       "pos": "50% 55%",
+       "dim": 0.15,
+       "label": "“*inconsistent* AI clips”",
+       "t": "w:unrelated",
+       "tone": "red"
+      }
+     ],
+     "dur": 13.48
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "red",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "header": {
+      "text": "#4 · *AI faces* giving advice",
+      "t": 0.1
+     },
+     "badge": {
+      "text": "NOT MONETIZED",
+      "sub": "YouTube: AI personas on sensitive topics",
+      "t": "w:out"
+     },
+     "panels": [
+      {
+       "src": "assets/pages/pol_personas.png",
+       "pos": "30% 45%",
+       "dim": 0.75,
+       "big": "AI DOCTOR",
+       "big_size": 110,
+       "t": "w:doctor",
+       "tone": "white"
+      },
+      {
+       "src": "assets/pages/pol_personas.png",
+       "pos": "50% 50%",
+       "dim": 0.75,
+       "big": "AI FINANCE GURU",
+       "big_size": 90,
+       "t": "w:finance",
+       "tone": "amber"
+      },
+      {
+       "src": "assets/pages/pol_personas.png",
+       "pos": "70% 55%",
+       "dim": 0.75,
+       "big": "AI LAWYER",
+       "big_size": 110,
+       "t": "w:lawyer",
+       "tone": "white"
+      }
+     ],
+     "dur": 11.24
+    },
+    {
+     "type": "motion",
+     "layout": "doc",
+     "title": "REUSED CONTENT · NOT ALLOWED",
+     "note": "YouTube Help · channel monetization policies",
+     "palette": "blue",
+     "sfx": false,
+     "tr": "cut",
+     "lines": [
+      {
+       "text": "#5 · Reupload & compilation channels",
+       "t": 0.3,
+       "hl": false
+      },
+      {
+       "text": "“Clips of moments from your favorite show",
+       "t": "w:clips",
+       "hl": false
+      },
+      {
+       "text": "edited together with little or no narrative”",
+       "t": "w:commentary",
+       "hl": true
+      },
+      {
+       "text": "“Promotion of other people's content",
+       "t": "w:promoting",
+       "hl": false
+      },
+      {
+       "text": "(even if you have permission)”",
+       "t": "w:permission",
+       "hl": true
+      }
+     ],
+     "dur": 14.08
+    },
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "Swap any two · *nobody notices*",
+     "palette": "dark",
+     "aspect": "16:9",
+     "stagger": 0.25,
+     "sfx": false,
+     "captions": false,
+     "items": [
+      {
+       "src": "assets/pages/ys_story_crop.jpg",
+       "label": "AI stories"
+      },
+      {
+       "src": "assets/pages/ys_reddit_crop.jpg",
+       "label": "Reddit stories"
+      },
+      {
+       "src": "assets/pages/ys_clips_crop.jpg",
+       "label": "AI clip rankings"
+      }
+     ],
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "section": "pass",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Here's the *good* part",
+     "sub": "4 AI styles that fit the policy",
+     "palette": "paper",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "dur": 9.75
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/clips/stickman.mp4",
+     "move": "push",
+     "label": "Style 1 · Code-rendered 2D explainers",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Built for *this* story",
+       "t": "w:built",
+       "pos": "top-right",
+       "dur": 2.6,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 12.56
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/pages/ys_reddit_crop.jpg",
+       "dim": 0.35,
+       "label": "Preset template",
+       "sub": "any topic, same video",
+       "t": 0.1,
+       "tone": "white",
+       "stamp": {
+        "text": "FAILS",
+        "t": "w:preset",
+        "tone": "red"
+       }
+      },
+      {
+       "src": "assets/real/f_stickman_3.jpg",
+       "dim": 0.1,
+       "label": "Visuals from the script",
+       "sub": "our 2D render",
+       "t": 0.3,
+       "tone": "white",
+       "stamp": {
+        "text": "PASSES",
+        "t": "w:script",
+        "tone": "green"
+       }
+      }
+     ],
+     "dur": 6.56
+    },
+    {
+     "type": "clip",
+     "src": "assets/clips/whatif.mp4",
+     "in": 2,
+     "fit": "blur",
+     "tr": "cut",
+     "callouts": [
+      {
+       "t": 0.2,
+       "dur": 3.5,
+       "text": "Style 2 · *3D what-if* stories",
+       "pos": "top-left",
+       "style": "dark"
+      },
+      {
+       "t": "w:moon",
+       "dur": 2.6,
+       "text": "Our 3D render: *What if the Moon disappeared?*",
+       "pos": "bottom",
+       "style": "dark"
+      }
+     ],
+     "dur": 16.9
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/clips/code.mp4",
+     "move": "pull",
+     "label": "Style 3 · Walkthroughs & tutorials",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "Your screen · your *process*",
+       "t": "w:screen",
+       "pos": "top-right",
+       "dur": 3.0,
+       "style": "tag",
+       "sfx": ""
+      }
+     ],
+     "dur": 8.92
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/clips/plan.mp4",
+     "move": "push",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "callouts": [
+      {
+       "text": "AI helps · *you* decide",
+       "t": 0.2,
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Can't be *templated*",
+       "t": "w:nobody",
+       "pos": "center",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": ""
+      }
+     ],
+     "dur": 7.1
+    },
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "Style 4 · *Research-led* commentary",
+     "palette": "gold",
+     "aspect": "9:10",
+     "stagger": 0.3,
+     "sfx": false,
+     "captions": false,
+     "tr": "cut",
+     "items": [
+      {
+       "src": "assets/pages/pol_varied.png",
+       "label": "Policy"
+      },
+      {
+       "src": "assets/pages/ibtimes.png",
+       "label": "News"
+      },
+      {
+       "src": "assets/pages/techcrunch.png",
+       "label": "Interview"
+      },
+      {
+       "src": "assets/pages/sej.png",
+       "label": "Dates"
+      }
+     ],
+     "dur": 17.7
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "badge": {
+      "text": "PAID",
+      "sub": "a human decision in every video",
+      "t": "w:human"
+     },
+     "panels": [
+      {
+       "src": "assets/real/f_stick2_3.jpg",
+       "dim": 0.25,
+       "label": "2D explainers",
+       "t": 0.05,
+       "tone": "white"
+      },
+      {
+       "src": "assets/real/f_whatif_6.jpg",
+       "dim": 0.2,
+       "label": "3D what-if",
+       "t": 0.2,
+       "tone": "white"
+      },
+      {
+       "src": "assets/real/f_code_3.jpg",
+       "dim": 0.3,
+       "label": "Walkthroughs",
+       "t": 0.35,
+       "tone": "white"
+      },
+      {
+       "src": "assets/pages/pol_varied.png",
+       "pos": "50% 50%",
+       "dim": 0.3,
+       "label": "Commentary",
+       "t": 0.5,
+       "tone": "white"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "test",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "The *5-video* test",
+     "sub": "tonight · five minutes",
+     "palette": "blue",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "dur": 6.45
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "srcs": [
+      "assets/real/f_stickman_3.jpg",
+      "assets/real/f_whatif_3.jpg",
+      "assets/real/f_code_6.jpg",
+      "assets/real/f_manim_6.jpg",
+      "assets/real/f_physics_6.jpg"
+     ],
+     "tile_aspect": 1.7777777777777777,
+     "cols": 5,
+     "rows": 1,
+     "intro": "grid",
+     "copy": false,
+     "palette": "dark",
+     "title": "Last 5 uploads · *back to back*",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut",
+     "dur": 5.5
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "Ask four questions",
+     "palette": "gold",
+     "sfx": false,
+     "tr": "cut",
+     "items": [
+      {
+       "text": "Swap the titles. Would anyone notice?",
+       "t": "w:1",
+       "icon": "num"
+      },
+      {
+       "text": "Own story: start, middle, payoff?",
+       "t": "w:2",
+       "icon": "num"
+      },
+      {
+       "text": "A choice I made in every video?",
+       "t": "w:3",
+       "icon": "num"
+      },
+      {
+       "text": "AI person giving health / money / legal advice?",
+       "t": "w:4",
+       "icon": "num"
+      }
+     ],
+     "callouts": [
+      {
+       "text": "Be the *reviewer*",
+       "t": 0.9,
+       "pos": "top-right",
+       "dur": 2.2,
+       "style": "tag",
+       "sfx": ""
+      },
+      {
+       "text": "Nobody? That's a *template*",
+       "t": "w:anyone",
+       "pos": "bottom-right",
+       "dur": 2.0,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "Script · research · *commentary*",
+       "t": "w:research",
+       "pos": "bottom-right",
+       "dur": 2.4,
+       "style": "pill",
+       "sfx": ""
+      },
+      {
+       "text": "It has to *go*",
+       "t": "w:yes",
+       "pos": "bottom-right",
+       "dur": 1.6,
+       "style": "big",
+       "sfx": ""
+      }
+     ],
+     "dur": 25.16
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "One more thing:\n*the AI label*",
+     "palette": "purple",
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 4.36
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/disclosure.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "We require creators to disclose AI-generated or altered content that seems realistic.",
+       "t_hl": "w:realistic",
+       "zoom": 2.0
+      }
+     ],
+     "dur": 8.32
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/ailabels.png",
+     "palette": "blue",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "a disclosure label alone does not change how a video is recommended or whether it’s eligible to earn money",
+       "t_hl": "w:alone",
+       "zoom": 2.0
+      }
+     ],
+     "dur": 4.2
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Hiding it is *the risk.*",
+     "palette": "red",
+     "sync": true,
+     "style": "strike",
+     "sfx": false,
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "section": "deadline",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "calendar",
+     "style": "tearoff",
+     "from": "2026-12-15",
+     "to": "2027-02-01",
+     "pages": 15,
+     "t": 0.5,
+     "t_end": "w:coming",
+     "palette": "red",
+     "dur": 3.99
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/sej.png",
+     "palette": "dark",
+     "t_zoom": 0.3,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "New creators will need at least 1,000 subscribers and either 8,000 qualified watch hours in the past year or 20 million qualified Shorts views in the last 90 days.",
+       "t_hl": "w:8",
+       "zoom": 1.6
+      }
+     ],
+     "dur": 7.6
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "rows",
+     "palette": "blue",
+     "header": {
+      "text": "New channels · *from Feb 1, 2027*",
+      "t": 0.05
+     },
+     "sfx": [
+      "impact"
+     ],
+     "tr": "cut",
+     "panels": [
+      {
+       "value": 4000,
+       "from": 4000,
+       "label": "Watch hours",
+       "sub": "last 365 days",
+       "t": 0.05,
+       "tone": "blue",
+       "to": {
+        "value": 8000,
+        "t": "w:hours",
+        "badge": "2X",
+        "old_text": "4,000"
+       }
+      },
+      {
+       "value": 10,
+       "from": 10,
+       "suffix": "M",
+       "label": "Shorts views",
+       "sub": "last 90 days",
+       "t": 0.2,
+       "tone": "blue",
+       "to": {
+        "value": 20,
+        "t": "w:20",
+        "badge": "2X",
+        "old_text": "10"
+       }
+      }
+     ],
+     "dur": 4.68
+    },
+    {
+     "type": "motion",
+     "layout": "browser",
+     "src": "assets/pages/sej.png",
+     "palette": "blue",
+     "t_zoom": 0.2,
+     "cursor": false,
+     "sfx": false,
+     "tr": "cut",
+     "steps": [
+      {
+       "find": "Current partners have until January 31, 2027 to accept three sets of terms in YouTube Studio.",
+       "t_hl": "w:january",
+       "zoom": 1.9
+      }
+     ],
+     "dur": 5.96
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Harder to *get in.*\nHarder to *stay in.*",
+     "palette": "dark",
+     "sync": true,
+     "style": "up",
+     "sfx": false,
+     "tr": "cut",
+     "dur": 5.76
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Fix it *before*\nyou apply.",
+     "palette": "paper",
+     "sync": true,
+     "style": "type",
+     "sfx": false,
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "section": "next",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/clips/plan.mp4",
+     "move": "push",
+     "label": "How I build mine",
+     "captions": false,
+     "sfx": false,
+     "dur": 5.15
+    },
+    {
+     "type": "motion",
+     "layout": "split",
+     "style": "cols",
+     "palette": "dark",
+     "sfx": false,
+     "tr": "cut",
+     "panels": [
+      {
+       "src": "assets/real/f_plan_3.jpg",
+       "dim": 0.2,
+       "label": "Script",
+       "t": "w:script",
+       "tone": "white"
+      },
+      {
+       "src": "assets/real/f_code_3.jpg",
+       "dim": 0.2,
+       "label": "Shot plan",
+       "t": "w:shot",
+       "tone": "amber"
+      },
+      {
+       "src": "assets/real/f_stickman_6.jpg",
+       "dim": 0.1,
+       "label": "Scenes rendered",
+       "t": "w:scenes",
+       "tone": "green"
+      }
+     ],
+     "dur": 4.8
+    },
+    {
+     "type": "motion",
+     "layout": "wall",
+     "srcs": [
+      "assets/real/f_stickman_3.jpg",
+      "assets/real/f_stickman_6.jpg",
+      "assets/real/f_whatif_3.jpg",
+      "assets/real/f_whatif_6.jpg",
+      "assets/real/f_manim_3.jpg",
+      "assets/real/f_manim_6.jpg",
+      "assets/real/f_physics_3.jpg",
+      "assets/real/f_physics_6.jpg",
+      "assets/real/f_pixelfx_3.jpg",
+      "assets/real/f_pixelfx_6.jpg",
+      "assets/real/f_stick2_3.jpg",
+      "assets/real/f_stick2_6.jpg"
+     ],
+     "tile_aspect": 1.7777777777777777,
+     "cols": 4,
+     "rows": 3,
+     "intro": "zoomout",
+     "zoom_index": 5,
+     "t_zoom": 1.6,
+     "copy": false,
+     "palette": "dark",
+     "title": "No two *look the same*",
+     "captions": false,
+     "sfx": false,
+     "tr": "cut"
+    }
+   ]
+  },
+  {
+   "section": "cta",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "cta",
+     "text": "Free skill file *in the description*",
+     "sub": "Next: build a 2D explainer with Claude",
+     "t_click": "w:subscribe",
+     "items": [
+      {
+       "src": "assets/real/f_stickman_3.jpg"
+      },
+      {
+       "src": "assets/real/f_whatif_6.jpg"
+      },
+      {
+       "src": "assets/real/f_manim_6.jpg"
+      }
+     ],
+     "sfx": false
+    }
+   ]
+  }
+ ],
+ "grade": {
+  "grain": 3,
+  "vignette": true
+ }
+}

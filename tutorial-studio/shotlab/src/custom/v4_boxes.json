@@ -1,0 +1,271 @@
+{
+  "src_ypp_2027": {
+    "id": "src_ypp_2027",
+    "url": "https://support.google.com/youtube/answer/12843009?hl=en",
+    "file": "v4/src_ypp_2027.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "8,000 qualified watch hours",
+      "matchedText": "Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in",
+      "elementBox": {
+        "x": 193,
+        "y": 514,
+        "w": 702,
+        "h": 72
+      },
+      "rangeBox": {
+        "x": 193,
+        "y": 516,
+        "w": 668,
+        "h": 44
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_policy_rename": {
+    "id": "src_policy_rename",
+    "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "file": "v4/src_policy_rename.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "Inauthentic content",
+      "matchedText": "July 15, 2025: We’re making a minor update to our “repetitious content” policy to better clarify this includes content that is repetitive or mass-produced. We a",
+      "elementBox": {
+        "x": 293,
+        "y": 477,
+        "w": 542,
+        "h": 147
+      },
+      "rangeBox": {
+        "x": 625,
+        "y": 520,
+        "w": 125,
+        "h": 18
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_policy_whole_channel": {
+    "id": "src_policy_whole_channel",
+    "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "file": "v4/src_policy_whole_channel.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "most viewed videos",
+      "matchedText": "Most viewed videos",
+      "elementBox": {
+        "x": 237,
+        "y": 538,
+        "w": 614,
+        "h": 24
+      },
+      "rangeBox": {
+        "x": 253,
+        "y": 540,
+        "w": 144,
+        "h": 20
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_kapwing_report": {
+    "id": "src_kapwing_report",
+    "url": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/",
+    "file": "v4/src_kapwing_report.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "21%",
+      "matchedText": "Finally, we simulated the experience of an untainted YouTube shorts algorithm by establishing a new YouTube account and noting the occurrence of AI slop or brai",
+      "elementBox": {
+        "x": 360,
+        "y": 478,
+        "w": 720,
+        "h": 144
+      },
+      "rangeBox": {
+        "x": 745,
+        "y": 566,
+        "w": 32,
+        "h": 23
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_cnet_trailers": {
+    "id": "src_cnet_trailers",
+    "url": "https://www.cnet.com/tech/services-and-software/youtube-boots-two-channels-for-posting-fake-ai-film-trailers/",
+    "file": "v4/src_cnet_trailers.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "Screen Culture",
+      "matchedText": "YouTube has taken action against two channels that used AI to produce fake movie trailers. A spokesperson for YouTube confirmed to CNET that the channels, Scree",
+      "elementBox": {
+        "x": 297,
+        "y": 486,
+        "w": 544,
+        "h": 128
+      },
+      "rangeBox": {
+        "x": 628,
+        "y": 556,
+        "w": 132,
+        "h": 20
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_neal_mohan": {
+    "id": "src_neal_mohan",
+    "url": "https://blog.youtube/inside-youtube/the-future-of-youtube-2026/",
+    "file": "v4/src_neal_mohan.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "Neal Mohan",
+      "matchedText": "NEAL MOHAN",
+      "elementBox": {
+        "x": 810,
+        "y": 539,
+        "w": 100,
+        "h": 21
+      },
+      "rangeBox": {
+        "x": 810,
+        "y": 541,
+        "w": 100,
+        "h": 17
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_outlierkit_purge": {
+    "id": "src_outlierkit_purge",
+    "url": "https://outlierkit.com/resources/youtube-ai-slop-crackdown-2026/",
+    "file": "v4/src_outlierkit_purge.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "4.7 billion",
+      "matchedText": "4.7 billion lifetime views",
+      "elementBox": {
+        "x": 272,
+        "y": 528,
+        "w": 875,
+        "h": 43
+      },
+      "rangeBox": {
+        "x": 1057,
+        "y": 528,
+        "w": 90,
+        "h": 19
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  },
+  "src_yt_panic": {
+    "id": "src_yt_panic",
+    "url": "https://www.youtube.com/results?search_query=AI+faceless+youtube+channels+dead+demonetized",
+    "file": "v4/src_yt_panic.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "YouTube Search Results",
+      "elementBox": {
+        "x": 120,
+        "y": 120,
+        "w": 1200,
+        "h": 720
+      },
+      "rangeBox": {
+        "x": 260,
+        "y": 220,
+        "w": 720,
+        "h": 220
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1000
+      }
+    }
+  },
+  "src_neal_mohan_quote": {
+    "id": "src_neal_mohan_quote",
+    "url": "https://blog.youtube/inside-youtube/the-future-of-youtube-2026/",
+    "file": "v4/src_neal_mohan_quote.png",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "dpr": 2,
+    "box": {
+      "matchedPhrase": "AI slop",
+      "matchedText": "Managing AI slop",
+      "elementBox": {
+        "x": 752,
+        "y": 532,
+        "w": 614,
+        "h": 36
+      },
+      "rangeBox": {
+        "x": 880,
+        "y": 533,
+        "w": 85,
+        "h": 34
+      },
+      "viewport": {
+        "w": 1440,
+        "h": 1100
+      }
+    }
+  }
+}

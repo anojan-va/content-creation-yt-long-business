@@ -1,0 +1,29 @@
+{
+ "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+ "width": 1440,
+ "height": 1484,
+ "scale": 2,
+ "y0": 2112,
+ "finds": {
+  "a disclosure label alone does not change how a video is recommended or whether it’s eligible to earn money": [
+   [
+    1063,
+    700,
+    300,
+    24
+   ],
+   [
+    752,
+    730,
+    611,
+    24
+   ],
+   [
+    752,
+    760,
+    60,
+    24
+   ]
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 33.08
+  },
+  {
+    "section": "bar",
+    "start": 33.08,
+    "dur": 22.69
+  },
+  {
+    "section": "risk",
+    "start": 55.77,
+    "dur": 10.37
+  },
+  {
+    "section": "goodnews",
+    "start": 66.14,
+    "dur": 7.08
+  },
+  {
+    "section": "promise",
+    "start": 73.22,
+    "dur": 17.95
+  },
+  {
+    "section": "panic",
+    "start": 91.17,
+    "dur": 17.91
+  },
+  {
+    "section": "timeline",
+    "start": 109.08,
+    "dur": 58.14
+  },
+  {
+    "section": "why",
+    "start": 167.22,
+    "dur": 23.7
+  }
+]

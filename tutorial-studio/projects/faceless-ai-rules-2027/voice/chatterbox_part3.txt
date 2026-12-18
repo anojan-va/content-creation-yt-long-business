@@ -1,0 +1,12 @@
+fail_01|So which styles are getting hit? From the policy text and the channels that went down, here are five.
+fail_02|Number one... template story channels. Same plot, same voice, same music, new character names.
+fail_03|Story channels that retell the same beat took some of the hardest hits in November. The rule they break: templated storylines.
+fail_04|Number two... slideshow and scrolling-text videos. Stock images, a robot voice reading a Reddit post, no point of view.
+fail_05|YouTube literally names image slideshows, or scrolling text with minimal or no narrative.
+fail_06|Number three... random AI clip compilations. Ten generated clips that don't connect, stitched together because they look cool.
+fail_07|That's the unrelated or inconsistent AI clips line, word for word.
+fail_08|Number four... AI faces giving advice. The AI doctor, the AI finance guru, the AI lawyer. Even if the script is good, this category is out.
+fail_09|Number five... reupload and compilation channels. Clips from shows, other creators, movie recaps with no real commentary.
+fail_10|YouTube even says promoting other people's content doesn't count... even if you have permission.
+fail_11|Notice what they have in common? None of them is banned because of AI.
+fail_12|They're banned because you could swap any two videos... and nobody would notice.

@@ -1,0 +1,12 @@
+{
+  "layout": "versus",
+  "brand_text": "YouTube 2027",
+  "headline": "8,000 *HOURS*",
+  "badge": "NEW RULES",
+  "bg": ["#12090B", "#1B1024"],
+  "cards": [
+    {"src": "assets/screenshots/shot_01_monetization_policy.png", "label": "AI SLOP — WIPED"},
+    {"src": "assets/screenshots/shot_02_ypp_2027_changes.png", "label": "DO THIS — PAID"}
+  ],
+  "dark": true
+}

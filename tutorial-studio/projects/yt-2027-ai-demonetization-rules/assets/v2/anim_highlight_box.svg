@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+  <style>
+    @keyframes drawBox {
+      0% { stroke-dashoffset: 2040; opacity: 0.2; }
+      28% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes fillPulse {
+      0%, 22% { opacity: 0; }
+      35% { opacity: 0.24; }
+      65% { opacity: 0.14; }
+      100% { opacity: 0.20; }
+    }
+    .hl-fill {
+      fill: #FFD400;
+      animation: fillPulse 3s ease-out forwards;
+    }
+    .hl-stroke {
+      fill: none;
+      stroke: #FFD400;
+      stroke-width: 10;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 2040;
+      stroke-dashoffset: 2040;
+      filter: drop-shadow(0 0 12px rgba(255, 212, 0, 0.85));
+      animation: drawBox 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+  <rect class="hl-fill" x="14" y="14" width="772" height="192" rx="18" ry="18"/>
+  <rect class="hl-stroke" x="14" y="14" width="772" height="192" rx="18" ry="18"/>
+</svg>

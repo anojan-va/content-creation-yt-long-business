@@ -1,0 +1,321 @@
+{
+  "title": "YouTube Is Demonetizing Faceless AI Channels in 2027 (Do THIS Style Instead)",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.05
+  },
+  "captions": {
+    "enabled": true
+  },
+  "music": {
+    "mood": "tension",
+    "intensity": 0.3,
+    "volume_db": -27
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": "AI Creator Lab"
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "chapter": "4.7 Billion Views Wiped Overnight",
+      "visuals": [
+        {
+          "type": "clip",
+          "src": "assets/shots/purge_stats_slam.mp4",
+          "fit": "cover",
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/channels_wiped.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/demonetized_stamp.svg", "t": 0.6, "dur": 3.5, "pos": "top-right", "w": 420, "sfx": "pop"},
+            {"t": 1.2, "dur": 4.0, "text": "*16* Channels • *35M* Subs • *4.7B* Views", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_slop_purge.png",
+          "zooms": [{"t": 0.3, "dur": 4.8, "at": [880, 340], "z": 1.55}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 4.5, "pos": [500, 210], "w": 920, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.2, "text": "Real 2026 Purge Coverage", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/slop_factory.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/red_x.svg", "t": 0.4, "dur": 3.2, "pos": "top-right", "w": 240, "sfx": "pop"},
+            {"t": 0.8, "dur": 4.5, "text": "Wiped for *HOW* They Were Made", "pos": "bottom", "style": "big"}
+          ],
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/countdown_2027.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"t": 0.5, "dur": 4.8, "text": "Second Bomb: *Feb 1, 2027*", "pos": "top", "style": "big"}
+          ],
+          "dur": 5.5
+        },
+        {
+          "type": "clip",
+          "src": "assets/shots/threshold_2027.mp4",
+          "fit": "cover",
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_8000hrs.png",
+          "zooms": [{"t": 0.3, "dur": 5.8, "at": [840, 260], "z": 1.6}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.6, "dur": 5.2, "pos": [440, 140], "w": 980, "sfx": "pop"},
+            {"t": 1.2, "dur": 4.8, "text": "*8,000* Watch Hours • *20M* Shorts", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "clip",
+          "src": "assets/recordings/rec_02_ypp_2027_scroll.mp4",
+          "in": 3.5,
+          "auto_zoom": true,
+          "callouts": [
+            {"t": 0.5, "dur": 5.5, "text": "Official Google Help: *answer/12843009*", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/human_reviewer.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/demonetized_stamp.svg", "t": 0.8, "dur": 3.5, "pos": "center", "w": 480, "sfx": "pop"},
+            {"t": 1.2, "dur": 4.5, "text": "*60-Second* Manual Rejection", "pos": "bottom", "style": "big"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/shot_01_monetization_policy.png",
+          "zooms": [{"t": 0.3, "dur": 5.5, "at": [520, 680], "z": 1.8}],
+          "highlights": [{"t": 0.5, "dur": 5.0, "rect": [190, 610, 700, 130]}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.6, "dur": 5.0, "pos": [220, 420], "w": 940, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.5, "text": "Official *Inauthentic Content* Rule", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "motion",
+          "layout": "kinetic",
+          "palette": "green",
+          "label": "THE GOOD NEWS",
+          "text": "AI is *NOT* banned.\n*Sameness* is.",
+          "sub": "Faceless channels still get paid when done right",
+          "icon": "check",
+          "dur": 6.0
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/authored_studio.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/success_check.json", "t": 0.5, "dur": 3.2, "pos": "top-right", "w": 240, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.5, "text": "AI-Assisted + *Human Directed*", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "clip",
+          "src": "assets/recordings/rec_01_inauthentic_policy_scroll.mp4",
+          "in": 3.5,
+          "auto_zoom": true,
+          "callouts": [
+            {"t": 0.5, "dur": 5.5, "text": "Reading Exact Official Policy Pages", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_panic.png",
+          "zooms": [{"t": 0.3, "dur": 5.8, "at": [780, 500], "z": 1.55}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 5.2, "pos": [440, 390], "w": 920, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.8, "text": "*5 Styles* Getting Hit Hardest", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/ceo_directive.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/success_check.json", "t": 0.6, "dur": 3.5, "pos": "top-right", "w": 240, "sfx": "pop"},
+            {"t": 1.0, "dur": 6.5, "text": "*4 Safe Styles* Still Paid in 2027", "pos": "bottom", "style": "big"}
+          ]
+        }
+      ]
+    },
+    {
+      "section": "proof",
+      "chapter": "Why Everyone Is Panicking Right Now",
+      "visuals": [
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_panic.png",
+          "zooms": [{"t": 0.3, "dur": 5.5, "at": [840, 260], "z": 1.5}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 5.0, "pos": [430, 120], "w": 960, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.5, "text": "Real Data vs *YouTube Panic*", "pos": "bottom", "style": "big"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/human_reviewer.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"t": 0.5, "dur": 5.0, "text": "Most Creators *Never Read* the Policy", "pos": "top", "style": "box"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "motion",
+          "layout": "doc",
+          "palette": "purple",
+          "title": "YOUTUBE MONETIZATION POLICY",
+          "note": "Official Help Center (July 15, 2025)",
+          "from": "Repetitious content",
+          "to": "Inauthentic content",
+          "t_to": 1.2,
+          "lines": [
+            {"text": "Renamed July 15, 2025", "t": 2.4, "hl": true},
+            {"text": "Targets mass-produced templates", "t": 4.2, "hl": true}
+          ],
+          "dur": 7.0
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/shot_01_monetization_policy.png",
+          "zooms": [{"t": 0.2, "dur": 5.5, "at": [520, 670], "z": 1.85}],
+          "highlights": [{"t": 0.4, "dur": 5.0, "rect": [190, 610, 700, 130]}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 5.0, "pos": [220, 410], "w": 960, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.5, "text": "*July 15, 2025* Official Clause", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.0
+        },
+        {
+          "type": "clip",
+          "src": "assets/shots/kapwing_timeline.mp4",
+          "fit": "cover",
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/slop_factory.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"t": 0.5, "dur": 5.5, "text": "*278* Slop Channels • *63B* Views", "pos": "bottom", "style": "big"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_fake_trailers.png",
+          "zooms": [{"t": 0.3, "dur": 5.8, "at": [960, 340], "z": 1.55}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 5.2, "pos": [520, 210], "w": 900, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.8, "text": "*Dec 2025:* Fake AI Trailer Channels Banned", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/fake_trailers.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/demonetized_stamp.svg", "t": 0.6, "dur": 3.5, "pos": "top-right", "w": 420, "sfx": "pop"},
+            {"t": 1.0, "dur": 5.0, "text": "*2M+ Subs* • *1B+ Views* Terminated", "pos": "bottom", "style": "big"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/ceo_directive.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"t": 0.5, "dur": 5.5, "text": "*Jan 2026:* CEO Neal Mohan's Letter", "pos": "top", "style": "big"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "clip",
+          "src": "assets/shots/purge_stats_slam.mp4",
+          "fit": "cover",
+          "dur": 5.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/channels_wiped.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"anim": "assets/anim/red_x.svg", "t": 0.4, "dur": 3.5, "pos": "top-right", "w": 240, "sfx": "pop"},
+            {"t": 0.8, "dur": 5.2, "text": "Not Tiny Spam Accounts", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/yt_search_slop_purge.png",
+          "zooms": [{"t": 0.3, "dur": 5.8, "at": [840, 680], "z": 1.55}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.5, "dur": 5.2, "pos": [440, 480], "w": 920, "sfx": "pop"},
+            {"t": 1.0, "dur": 4.8, "text": "*Scale* Did NOT Protect Them", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 6.5
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/shot_04_ypp_appeal_faq.png",
+          "zooms": [{"t": 0.3, "dur": 6.2, "at": [520, 680], "z": 1.7}],
+          "highlights": [{"t": 0.5, "dur": 5.8, "rect": [190, 630, 700, 120]}],
+          "callouts": [
+            {"anim": "assets/v2/anim_highlight_box.svg", "t": 0.6, "dur": 5.6, "pos": [220, 430], "w": 940, "sfx": "pop"},
+            {"t": 1.0, "dur": 5.2, "text": "Reviewers Judge Your *WHOLE CHANNEL*", "pos": "top-right", "style": "box"}
+          ],
+          "dur": 7.0
+        },
+        {
+          "type": "image",
+          "src": "assets/v2/authored_studio.jpg",
+          "kenburns": true,
+          "callouts": [
+            {"t": 0.5, "dur": 6.0, "text": "One Viral Video Won't Save a Slop Channel", "pos": "bottom", "style": "box"}
+          ],
+          "dur": 7.0
+        },
+        {
+          "type": "clip",
+          "src": "assets/recordings/rec_02_ypp_2027_scroll.mp4",
+          "in": 6.5,
+          "auto_zoom": true,
+          "callouts": [
+            {"t": 0.5, "dur": 8.0, "text": "Next: The *Feb 1, 2027* YPP Doubling", "pos": "top-right", "style": "box"}
+          ]
+        }
+      ]
+    }
+  ]
+}

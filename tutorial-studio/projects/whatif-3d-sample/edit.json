@@ -1,0 +1,226 @@
+{
+  "title": "How I Make Viral 3D 'What If' Shorts with Claude for FREE (No Blender)",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "mood": "wonder",
+    "intensity": 0.4,
+    "volume_db": -26
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": ""
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "visuals": [
+        {
+          "type": "clip",
+          "src": "assets/reel.mp4",
+          "fit": "blur",
+          "dur": 7.5,
+          "callouts": [
+            {
+              "anim": "assets/anim/free_skill_badge.svg",
+              "t": "w:free",
+              "dur": 3.4,
+              "pos": "top-right",
+              "w": 560
+            },
+            {
+              "t": "w:no",
+              "dur": 3.5,
+              "text": "NO *BLENDER*",
+              "style": "big",
+              "pos": "bottom"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "style": "stat",
+          "text": "CLAUDE + *BLENDER*",
+          "sub": "This week's fastest-rising AI video trend",
+          "dur": 3.3
+        },
+        {
+          "type": "card",
+          "style": "title",
+          "text": "The *easier* way"
+        }
+      ]
+    },
+    {
+      "section": "how",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "label": "STEP 1",
+          "text": "One *question*",
+          "dur": 1.9
+        },
+        {
+          "type": "card",
+          "style": "title",
+          "text": "What if the *Moon* disappeared?",
+          "dur": 2.1
+        },
+        {
+          "type": "clip",
+          "src": "rec/plan.mp4",
+          "callouts": [
+            {
+              "t": "w:script",
+              "dur": 9,
+              "text": "Fact-checked *script*",
+              "pos": [
+                1180,
+                170
+              ]
+            },
+            {
+              "t": "w:voice",
+              "dur": 9,
+              "text": "AI *voice*",
+              "pos": [
+                1180,
+                300
+              ]
+            },
+            {
+              "t": "w:shot",
+              "dur": 9,
+              "text": "Every *shot* planned",
+              "pos": [
+                1180,
+                430
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "build",
+      "visuals": [
+        {
+          "type": "clip",
+          "src": "rec/code.mp4",
+          "dur": 3.1,
+          "callouts": [
+            {
+              "t": "w:code",
+              "dur": 2,
+              "text": "Each 3D scene = *code*",
+              "pos": [
+                1180,
+                170
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "assets/sheet.png",
+          "fit": "blur",
+          "dur": 5.6,
+          "callouts": [
+            {
+              "t": "w:3js",
+              "dur": 2.6,
+              "text": "Built with *Three.js*",
+              "pos": "top"
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "assets/reel.mp4",
+          "in": 12,
+          "fit": "blur",
+          "callouts": [
+            {
+              "t": "w:blender",
+              "dur": 2,
+              "text": "NO *BLENDER*",
+              "style": "big",
+              "pos": "bottom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "finish",
+      "visuals": [
+        {
+          "type": "clip",
+          "src": "assets/reel.mp4",
+          "in": 19.5,
+          "fit": "blur",
+          "callouts": [
+            {
+              "t": "w:captions",
+              "dur": 9,
+              "text": "Captions",
+              "pos": [
+                110,
+                260
+              ]
+            },
+            {
+              "t": "w:music",
+              "dur": 9,
+              "text": "Music + *SFX*",
+              "pos": [
+                110,
+                390
+              ]
+            },
+            {
+              "t": "w:vertical",
+              "dur": 9,
+              "text": "9:16 for *Shorts*",
+              "pos": [
+                110,
+                520
+              ]
+            },
+            {
+              "anim": "assets/anim/success_check.json",
+              "t": "w:exports",
+              "dur": 4.5,
+              "pos": [
+                1420,
+                380
+              ],
+              "w": 340,
+              "sfx": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "cta",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "cta",
+          "text": "FREE SKILL IN THE *DESCRIPTION*",
+          "sub": "SUBSCRIBE FOR THE NEXT ONE"
+        }
+      ]
+    }
+  ]
+}

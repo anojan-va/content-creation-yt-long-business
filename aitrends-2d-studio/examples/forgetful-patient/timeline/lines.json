@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "speaker": "PATIENT",
+  "emotion": "nervous",
+  "text": "Doctor, I keep forgetting everything.",
+  "start": 0.3,
+  "end": 1.9
+ },
+ {
+  "i": 1,
+  "speaker": "DOCTOR",
+  "emotion": "thinking",
+  "text": "Hmm. Since when?",
+  "start": 2.39,
+  "end": 3.53
+ },
+ {
+  "i": 2,
+  "speaker": "PATIENT",
+  "emotion": "confused",
+  "text": "Since when what?",
+  "start": 4.0,
+  "end": 4.95
+ },
+ {
+  "i": 3,
+  "speaker": "DOCTOR",
+  "emotion": "deadpan",
+  "text": "I see. That will be two hundred dollars.",
+  "start": 5.551,
+  "end": 7.691
+ },
+ {
+  "i": 4,
+  "speaker": "PATIENT",
+  "emotion": "happy",
+  "text": "Great! I'll pay you next week.",
+  "start": 8.441,
+  "end": 9.711
+ },
+ {
+  "i": 5,
+  "speaker": "DOCTOR",
+  "emotion": "shocked",
+  "text": "Wait...",
+  "start": 10.601,
+  "end": 10.801
+ }
+]

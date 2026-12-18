@@ -1,0 +1,187 @@
+{
+ "source": "tts:google:google-tts",
+ "words": [
+  {
+   "word": "Doctor,",
+   "start": 0.3,
+   "end": 0.633,
+   "speaker": "PATIENT",
+   "line": 0
+  },
+  {
+   "word": "I",
+   "start": 0.693,
+   "end": 0.759,
+   "speaker": "PATIENT",
+   "line": 0
+  },
+  {
+   "word": "keep",
+   "start": 0.781,
+   "end": 0.912,
+   "speaker": "PATIENT",
+   "line": 0
+  },
+  {
+   "word": "forgetting",
+   "start": 0.955,
+   "end": 1.332,
+   "speaker": "PATIENT",
+   "line": 0
+  },
+  {
+   "word": "everything.",
+   "start": 1.392,
+   "end": 1.9,
+   "speaker": "PATIENT",
+   "line": 0
+  },
+  {
+   "word": "Hmm.",
+   "start": 2.39,
+   "end": 2.73,
+   "speaker": "DOCTOR",
+   "line": 1
+  },
+  {
+   "word": "Since",
+   "start": 2.79,
+   "end": 3.064,
+   "speaker": "DOCTOR",
+   "line": 1
+  },
+  {
+   "word": "when?",
+   "start": 3.124,
+   "end": 3.53,
+   "speaker": "DOCTOR",
+   "line": 1
+  },
+  {
+   "word": "Since",
+   "start": 4.0,
+   "end": 4.256,
+   "speaker": "PATIENT",
+   "line": 2
+  },
+  {
+   "word": "when",
+   "start": 4.316,
+   "end": 4.509,
+   "speaker": "PATIENT",
+   "line": 2
+  },
+  {
+   "word": "what?",
+   "start": 4.569,
+   "end": 4.95,
+   "speaker": "PATIENT",
+   "line": 2
+  },
+  {
+   "word": "I",
+   "start": 5.551,
+   "end": 5.638,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "see.",
+   "start": 5.666,
+   "end": 5.954,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "That",
+   "start": 6.014,
+   "end": 6.188,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "will",
+   "start": 6.245,
+   "end": 6.419,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "be",
+   "start": 6.477,
+   "end": 6.564,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "two",
+   "start": 6.593,
+   "end": 6.723,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "hundred",
+   "start": 6.766,
+   "end": 7.112,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "dollars.",
+   "start": 7.172,
+   "end": 7.691,
+   "speaker": "DOCTOR",
+   "line": 3
+  },
+  {
+   "word": "Great!",
+   "start": 8.441,
+   "end": 8.761,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "I'll",
+   "start": 8.821,
+   "end": 8.928,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "pay",
+   "start": 8.963,
+   "end": 9.07,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "you",
+   "start": 9.106,
+   "end": 9.213,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "next",
+   "start": 9.248,
+   "end": 9.391,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "week.",
+   "start": 9.438,
+   "end": 9.711,
+   "speaker": "PATIENT",
+   "line": 4
+  },
+  {
+   "word": "Wait...",
+   "start": 10.601,
+   "end": 10.801,
+   "speaker": "DOCTOR",
+   "line": 5
+  }
+ ]
+}

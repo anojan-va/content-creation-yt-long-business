@@ -1,0 +1,34 @@
+[
+ {
+  "i": 0,
+  "speaker": "GIRL",
+  "emotion": "crying",
+  "text": "Honey, before I die, I have to confess.",
+  "start": 0.25,
+  "end": 2.6
+ },
+ {
+  "i": 1,
+  "speaker": "GIRL",
+  "emotion": "crying",
+  "text": "I cheated with your brother, your father, and your best friend.",
+  "start": 2.7,
+  "end": 5.83
+ },
+ {
+  "i": 2,
+  "speaker": "BOY",
+  "emotion": "flat",
+  "text": "I know, honey. That's why I poisoned you.",
+  "start": 6.25,
+  "end": 8.3
+ },
+ {
+  "i": 3,
+  "speaker": "GIRL",
+  "emotion": "shocked",
+  "text": "AAAH!",
+  "start": 8.45,
+  "end": 9.9
+ }
+]

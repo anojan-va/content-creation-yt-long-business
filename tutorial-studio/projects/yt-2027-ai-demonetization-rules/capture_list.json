@@ -1,0 +1,128 @@
+{
+  "project": "yt-2027-ai-demonetization-rules",
+  "captures": [
+    {
+      "id": "shot_01_monetization_policy",
+      "part": "p1",
+      "section": "proof",
+      "type": "screenshot",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+      "viewport": [1920, 1080],
+      "scale": 2,
+      "fullPage": false,
+      "dismissPopups": true,
+      "wait": 2000,
+      "highlightTarget": "YouTube channel monetization policies header & July 15, 2025 inauthentic content update",
+      "notes": "Clean 2x retina screenshot of official Google Help Center page, zero cookie banners"
+    },
+    {
+      "id": "shot_02_ypp_2027_changes",
+      "part": "p2",
+      "section": "threshold_2027",
+      "type": "screenshot",
+      "url": "https://support.google.com/youtube/answer/12843009?hl=en",
+      "viewport": [1920, 1080],
+      "scale": 2,
+      "fullPage": false,
+      "dismissPopups": true,
+      "wait": 2000,
+      "highlightTarget": "Starting Feb. 1, 2027, YPP entry thresholds changing to 8,000 watch hours or 20M Shorts views",
+      "notes": "Ensure the Feb 1, 2027 threshold section is clearly visible and sharp"
+    },
+    {
+      "id": "rec_02_ypp_2027_scroll",
+      "part": "p2",
+      "section": "threshold_2027",
+      "type": "recording",
+      "url": "https://support.google.com/youtube/answer/12843009?hl=en",
+      "viewport": [1920, 1080],
+      "fps": 30,
+      "expectedDurationSec": 14,
+      "dismissPopups": true,
+      "steps": [
+        {"goto": "https://support.google.com/youtube/answer/12843009?hl=en", "ms": 1200},
+        {"wait": 800},
+        {"highlight": "h1", "ms": 1400},
+        {"scroll": 480, "after": 800},
+        {"scroll": 480, "after": 1000},
+        {"move": [960, 480], "ms": 600}
+      ],
+      "highlightTarget": "Feb 1, 2027 YPP entry threshold doubling paragraph"
+    },
+    {
+      "id": "rec_01_inauthentic_policy_scroll",
+      "part": "p2",
+      "section": "policy_text",
+      "type": "recording",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en",
+      "viewport": [1920, 1080],
+      "fps": 30,
+      "expectedDurationSec": 18,
+      "dismissPopups": true,
+      "steps": [
+        {"goto": "https://support.google.com/youtube/answer/1311392?hl=en", "ms": 1200},
+        {"wait": 800},
+        {"highlight": "h1", "ms": 1400},
+        {"scroll": 520, "after": 800},
+        {"scroll": 650, "after": 1000},
+        {"scroll": 650, "after": 1000},
+        {"move": [960, 520], "ms": 600}
+      ],
+      "highlightTarget": "Inauthentic content and Reused content policy sections"
+    },
+    {
+      "id": "priv_01_studio_workflow_or_mockup",
+      "part": "p4",
+      "section": "live_workflow",
+      "type": "private_upload_or_mockup",
+      "source": "uploads/yt_studio_earn_tab.png",
+      "blurTargets": ["channel email", "channel ID", "account avatar", "exact revenue figures if private"],
+      "fallback": "workflow_authored_pipeline_motion_scene",
+      "notes": "Use owner upload from uploads/ if provided before Wave 2; otherwise motion-designer builds clearly-labeled educational workflow & YPP Studio UI mockup"
+    },
+    {
+      "id": "shot_03_genai_disclosure",
+      "part": "p5",
+      "section": "disclosure_myths",
+      "type": "screenshot",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en",
+      "viewport": [1920, 1080],
+      "scale": 2,
+      "fullPage": false,
+      "dismissPopups": true,
+      "wait": 2000,
+      "highlightTarget": "Disclosing the use of GenAI content — realistic altered or synthetic content requirements",
+      "notes": "Capture top of official GenAI disclosure Help Center article cleanly"
+    },
+    {
+      "id": "shot_04_ypp_appeal_faq",
+      "part": "p6",
+      "section": "appeal_blueprint",
+      "type": "screenshot",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en",
+      "viewport": [1920, 1080],
+      "scale": 2,
+      "fullPage": false,
+      "dismissPopups": true,
+      "wait": 2000,
+      "highlightTarget": "YouTube Partner Program overview, review process, and Jan 31, 2027 terms notice",
+      "notes": "Capture clean official YPP overview & review page"
+    }
+  ],
+  "motion_scenes": [
+    {"id": "stat_4_7b_wiped", "part": "p1", "section": "hook", "layout": "stat", "notes": "Rolling counter: 16 channels, 35M subs, 4.7B lifetime views wiped (Jan 2026)"},
+    {"id": "countdown_feb_2027", "part": "p1", "section": "hook", "layout": "kinetic", "notes": "Bold date reveal: FEB 1, 2027 — Watch Hours DOUBLED (4K -> 8K)"},
+    {"id": "timeline_2025_2026", "part": "p1", "section": "proof", "layout": "list", "notes": "Timeline reveals synced to speech: Jul 2025 rename -> Nov 2025 Kapwing 21% -> Dec 2025 fake trailers -> Jan 2026 4.7B purge"},
+    {"id": "compare_4k_vs_8k", "part": "p2", "section": "threshold_2027", "layout": "compare", "notes": "2026 (4,000 hrs / 10M Shorts) VS Feb 1, 2027 (8,000 hrs / 20M Shorts)"},
+    {"id": "doc_repetitious_to_inauthentic", "part": "p2", "section": "policy_text", "layout": "doc", "notes": "Policy card with strike-through on Repetitious Content -> Inauthentic Content + yellow highlighter swipes"},
+    {"id": "wall_five_dead_styles", "part": "p3", "section": "five_dead_styles", "layout": "wall", "notes": "Cloned grid showing templated AI slop sameness with red X stamps"},
+    {"id": "list_five_dead_styles", "part": "p3", "section": "five_dead_styles", "layout": "list", "notes": "5 high-risk styles revealed on exact word cues"},
+    {"id": "compare_slop_vs_authored", "part": "p4", "section": "four_safe_styles", "layout": "compare", "notes": "AI Slop Mill (FAIL) vs Authored Studio Workflow (PASS)"},
+    {"id": "list_four_safe_styles", "part": "p4", "section": "four_safe_styles", "layout": "list", "notes": "4 monetizable faceless styles with icons revealed on word cues"},
+    {"id": "workflow_authored_pipeline", "part": "p4", "section": "live_workflow", "layout": "list", "notes": "5-step authored production workflow diagram"},
+    {"id": "compare_disclose_yes_no", "part": "p5", "section": "disclosure_myths", "layout": "compare", "notes": "Check YES (realistic AI people/events/cloned voice/AI music) vs Usually NO (stylized animation, basic editing, plain narration)"},
+    {"id": "list_five_point_test", "part": "p5", "section": "five_point_test", "layout": "list", "notes": "5-Point YPP Proof-of-Authorship Checklist with animated checkmarks"},
+    {"id": "list_appeal_steps", "part": "p6", "section": "appeal_blueprint", "layout": "list", "notes": "21-day video appeal steps + DO NOT DELETE warning + 30/90-day reapply timeline"},
+    {"id": "cta_next_video", "part": "p6", "section": "cta", "layout": "cta", "notes": "Subscribe + bell + next video card"}
+  ]
+}

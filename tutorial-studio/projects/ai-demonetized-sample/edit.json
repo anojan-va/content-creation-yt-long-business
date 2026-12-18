@@ -1,0 +1,209 @@
+{
+  "title": "YouTube Is Demonetizing AI Channels \u2014 These Faceless Styles Still Get Paid (Free Claude Skill)",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "captions": {
+    "enabled": true
+  },
+  "music": {
+    "mood": "tension",
+    "intensity": 0.3,
+    "volume_db": -27
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": ""
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "visuals": [
+        {
+          "type": "image",
+          "src": "assets/demonetized_bg.jpg",
+          "dur": 4.1,
+          "callouts": [
+            {
+              "t": "w:demonetizing",
+              "dur": 3.2,
+              "text": "*DEMONETIZED*",
+              "style": "big",
+              "pos": "bottom"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "style": "stat",
+          "text": "*221K* VIEWS",
+          "sub": "One video about it, in 6 days",
+          "dur": 4.1,
+          "bg1": "#1a0505",
+          "bg2": "#3d0b0b",
+          "glow": "#7a1010"
+        },
+        {
+          "type": "card",
+          "style": "title",
+          "text": "They all make the *same mistake*"
+        }
+      ]
+    },
+    {
+      "section": "problem",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "label": "YOUTUBE POLICY",
+          "text": "*Inauthentic* content",
+          "dur": 3.3
+        },
+        {
+          "type": "grid",
+          "title": "Mass-produced + *repetitive*",
+          "card_aspect": "16:9",
+          "dur": 9.3,
+          "items": [
+            {
+              "src": "assets/stock.jpg",
+              "label": "Upload 1"
+            },
+            {
+              "src": "assets/stock.jpg",
+              "label": "Upload 2"
+            },
+            {
+              "src": "assets/stock.jpg",
+              "label": "Upload 3"
+            }
+          ],
+          "callouts": [
+            {
+              "t": "w:template",
+              "dur": 1.0,
+              "text": "Same template",
+              "pos": "bottom"
+            },
+            {
+              "t": "w:stock",
+              "dur": 1.1,
+              "text": "Same stock clips",
+              "pos": "bottom"
+            },
+            {
+              "t": "w:robot",
+              "dur": 2.4,
+              "text": "Same robot voice",
+              "pos": "bottom"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "style": "chapter",
+          "label": "WHAT GETS FLAGGED",
+          "text": "The pattern. Not *AI* itself."
+        }
+      ]
+    },
+    {
+      "section": "styles",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "label": "WHAT PASSES",
+          "text": "*Original* work",
+          "dur": 3.6,
+          "callouts": [
+            {
+              "t": "w:your",
+              "dur": 1.3,
+              "text": "Your own *script*",
+              "pos": "bottom-right"
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "assets/stickman.mp4",
+          "dur": 5.6,
+          "callouts": [
+            {
+              "t": 0.2,
+              "dur": 2.6,
+              "text": "Characters drawn *fresh*",
+              "pos": "top"
+            },
+            {
+              "t": "w:real",
+              "dur": 2.4,
+              "text": "A *real* explanation",
+              "pos": "top"
+            }
+          ],
+          "in": 6.8
+        },
+        {
+          "type": "clip",
+          "src": "assets/whatif.mp4",
+          "fit": "blur",
+          "callouts": [
+            {
+              "t": "w:every",
+              "dur": 3.2,
+              "text": "Built for *this* script",
+              "style": "big",
+              "pos": "bottom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "skill",
+      "visuals": [
+        {
+          "type": "grid",
+          "title": "Made with a *free* Claude skill",
+          "card_aspect": "16:9",
+          "dur": 3.0,
+          "items": [
+            {
+              "src": "assets/stickman.mp4",
+              "label": "2D stick figure",
+              "in": 2
+            },
+            {
+              "src": "assets/whatif.mp4",
+              "label": "3D What If"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "style": "title",
+          "text": "Shots. Animation. *Music.*",
+          "sub": "FROM YOUR SCRIPT"
+        }
+      ]
+    },
+    {
+      "section": "cta",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "cta",
+          "text": "FREE SKILL IN THE *DESCRIPTION*",
+          "sub": "SUBSCRIBE FOR PART 2"
+        }
+      ]
+    }
+  ]
+}

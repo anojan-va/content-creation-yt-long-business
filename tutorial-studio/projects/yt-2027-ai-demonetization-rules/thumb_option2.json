@@ -1,0 +1,14 @@
+{
+  "layout": "cards",
+  "brand_text": "YouTube",
+  "headline": "4.7B *WIPED*",
+  "badge": "2027",
+  "bg": ["#F4EEE4", "#E9DFCF"],
+  "cards": [
+    {"src": "assets/screenshots/shot_01_monetization_policy.png", "label": "Inauthentic Rule", "views": "WIPED"},
+    {"src": "assets/screenshots/shot_02_ypp_2027_changes.png", "label": "Feb 1, 2027", "views": "8,000 HRS"},
+    {"src": "assets/screenshots/shot_03_genai_disclosure.png", "label": "AI Disclosure", "views": "SAFE"}
+  ],
+  "arrow": true,
+  "dark": false
+}

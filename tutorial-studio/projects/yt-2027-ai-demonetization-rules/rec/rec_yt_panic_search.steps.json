@@ -1,0 +1,13 @@
+{
+  "viewport": [1920, 1080],
+  "fps": 30,
+  "dismissPopups": true,
+  "steps": [
+    {"goto": "https://www.youtube.com/results?search_query=youtube+demonetizing+ai+faceless+channels+2027", "ms": 2200},
+    {"wait": 800},
+    {"highlight": "ytd-video-renderer:nth-of-type(1)", "ms": 1200},
+    {"scroll": 520, "after": 600},
+    {"highlight": "ytd-video-renderer:nth-of-type(3)", "ms": 1200},
+    {"scroll": 560, "after": 600}
+  ]
+}

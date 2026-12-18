@@ -1,0 +1,9 @@
+{"title": "Hospital Confession", "duration": 10.12,
+ "shots": [
+  {"id": "s001", "start": 0, "end": 2.55, "line": "Honey, before I die, I have to confess.", "scene": "Hospital wide two-shot: GIRL crying in bed (left), BOY standing deadpan at the bedside (right). Slow push-in.", "set": "hospital", "bars": "none", "in": {"type": "cut"}, "sfx": [], "amb": {"name": "roomtone", "gain": -30}},
+  {"id": "s002", "start": 2.55, "end": 6.0, "line": "I cheated with your brother, your father, and your best friend.", "scene": "Closer two-shot: GIRL talking, palm up, tears; BOY behind, half-lidded, unmoved. Push continues.", "set": "hospital", "bars": "none", "in": {"type": "cut"}, "sfx": [], "amb": {"name": "roomtone", "gain": -30}},
+  {"id": "s003", "start": 6.0, "end": 8.0, "line": "I know, honey. That's why I poisoned you.", "scene": "Medium on BOY, deadpan, eyes down at her; slow push. The twist.", "set": "hospital", "bars": "none", "in": {"type": "cut"}, "sfx": [], "amb": {"name": "roomtone", "gain": -30}},
+  {"id": "s004", "start": 8.0, "end": 10.12, "line": "AAAH!", "scene": "Giant face close-up of GIRL screaming in shock, camera punch-in + shake.", "set": "hospital", "bars": "none", "in": {"type": "cut"}, "sfx": [{"at": 0.0, "name": "impact", "gain": -10}]}
+ ],
+ "music": []
+}

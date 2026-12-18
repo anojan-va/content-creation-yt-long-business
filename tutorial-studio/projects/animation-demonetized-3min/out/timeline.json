@@ -1,0 +1,47 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 21.86
+  },
+  {
+    "section": "rule",
+    "start": 21.86,
+    "dur": 25.97
+  },
+  {
+    "section": "why",
+    "start": 47.83,
+    "dur": 28.28
+  },
+  {
+    "section": "flood",
+    "start": 76.11,
+    "dur": 21.64
+  },
+  {
+    "section": "levels",
+    "start": 97.74,
+    "dur": 16.22
+  },
+  {
+    "section": "protect",
+    "start": 113.97,
+    "dur": 26.39
+  },
+  {
+    "section": "appeal",
+    "start": 140.36,
+    "dur": 18.56
+  },
+  {
+    "section": "test",
+    "start": 158.92,
+    "dur": 15.4
+  },
+  {
+    "section": "cta",
+    "start": 174.32,
+    "dur": 10.58
+  }
+]

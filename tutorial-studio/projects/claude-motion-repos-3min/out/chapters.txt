@@ -1,0 +1,9 @@
+00:00 These were all made with code
+00:20 1. Lemo-Opuscar: 99 film styles
+00:45 2. Manim: math that animates itself
+01:07 3. pixelfx: 244 pixel art effects
+01:30 4. librosa: cut on the beat
+01:49 5. Video ShotCraft: cinematic shots
+02:10 6. Blender MCP: Claude drives Blender
+02:31 7. React Three Rapier: real physics
+02:52 Which one first?

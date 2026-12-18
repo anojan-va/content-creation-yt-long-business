@@ -1,0 +1,47 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 19.98
+  },
+  {
+    "section": "opuscar",
+    "start": 19.98,
+    "dur": 25.43
+  },
+  {
+    "section": "manim",
+    "start": 45.41,
+    "dur": 22.01
+  },
+  {
+    "section": "pixelfx",
+    "start": 67.43,
+    "dur": 22.61
+  },
+  {
+    "section": "librosa",
+    "start": 90.04,
+    "dur": 19.41
+  },
+  {
+    "section": "shotcraft",
+    "start": 109.45,
+    "dur": 20.12
+  },
+  {
+    "section": "blender",
+    "start": 129.57,
+    "dur": 21.5
+  },
+  {
+    "section": "rapier",
+    "start": 151.07,
+    "dur": 21.19
+  },
+  {
+    "section": "cta",
+    "start": 172.26,
+    "dur": 13.41
+  }
+]

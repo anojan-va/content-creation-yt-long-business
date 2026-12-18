@@ -1,0 +1,130 @@
+{
+ "title": "Forgetful Patient",
+ "duration": 12.651,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 2.24,
+   "line": "Doctor, I keep forgetting everything.",
+   "scene": "Clinic two-shot: PATIENT on a chair (left), DOCTOR behind the desk. Static, slow drift.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": []
+  },
+  {
+   "id": "s002",
+   "start": 2.24,
+   "end": 3.85,
+   "line": "Hmm. Since when?",
+   "scene": "DOCTOR medium, hand on chin.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "thinking",
+     "gain": -14,
+     "dur": 1.6,
+     "fadeOut": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "start": 3.85,
+   "end": 5.4,
+   "line": "Since when what?",
+   "scene": "PATIENT medium, confused, thought bubble with '?'.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "crickets",
+     "gain": -16,
+     "dur": 0.8,
+     "fadeOut": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "start": 5.4,
+   "end": 8.29,
+   "line": "I see. That will be two hundred dollars.",
+   "scene": "DOCTOR medium, deadpan, clipboard.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "cash",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s005",
+   "start": 8.29,
+   "end": 10.45,
+   "line": "Great! I'll pay you next week.",
+   "scene": "Two-shot: PATIENT jumps up happy, waves and walks out left; DOCTOR still deadpan.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "music_funny",
+     "gain": -14,
+     "dur": 2.2,
+     "fadeOut": 0.5
+    },
+    {
+     "at": 1.3,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 1.75,
+     "name": "footstep",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s006",
+   "start": 10.45,
+   "end": 12.651,
+   "line": "Wait...",
+   "scene": "DOCTOR giant close-up, shocked, punch-in + shake.",
+   "set": "clinic",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "dun_dun",
+     "gain": -6
+    }
+   ]
+  }
+ ],
+ "music": []
+}

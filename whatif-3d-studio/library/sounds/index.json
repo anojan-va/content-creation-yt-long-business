@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "whoosh",
+  "synth": "whoosh",
+  "category": "movement",
+  "tags": [
+   "air",
+   "whoosh",
+   "fast",
+   "swipe",
+   "wind"
+  ],
+  "desc": "air whoosh past camera / quick movement",
+  "dur": 0.7,
+  "preview": "preview/whoosh.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "swish",
+  "synth": "swish",
+  "category": "movement",
+  "tags": [
+   "swish",
+   "swing",
+   "whip",
+   "fast"
+  ],
+  "desc": "short sharp swish (arm swing, card flick, whip pan)",
+  "dur": 0.3,
+  "preview": "preview/swish.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "impact",
+  "synth": "impact",
+  "category": "hit",
+  "tags": [
+   "impact",
+   "boom",
+   "reveal",
+   "drop"
+  ],
+  "desc": "deep cinematic boom / impact with tail",
+  "dur": 2.5,
+  "preview": "preview/impact.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "hit",
+  "synth": "hit",
+  "category": "hit",
+  "tags": [
+   "hit",
+   "thud",
+   "contact"
+  ],
+  "desc": "punchy short hit (body hit, ball strike, door slam)",
+  "dur": 0.6,
+  "preview": "preview/hit.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "riser",
+  "synth": "riser",
+  "category": "music",
+  "tags": [
+   "riser",
+   "build up",
+   "tension"
+  ],
+  "desc": "rising tension sweep into a moment (use 1-3 s before a cut)",
+  "dur": 2.0,
+  "preview": "preview/riser.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "slowmo",
+  "synth": "slowmo",
+  "category": "fx",
+  "tags": [
+   "slow motion",
+   "time"
+  ],
+  "desc": "downward whoosh + low groan: time slowing down / slow motion begins",
+  "dur": 2.2,
+  "preview": "preview/slowmo.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "freeze",
+  "synth": "freeze",
+  "category": "fx",
+  "tags": [
+   "freeze",
+   "time stop"
+  ],
+  "desc": "time-freeze: reverse swell that snaps into a shimmering high tone",
+  "dur": 2.5,
+  "preview": "preview/freeze.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "tick",
+  "synth": "tick",
+  "category": "time",
+  "tags": [
+   "tick",
+   "clock"
+  ],
+  "desc": "clock tick (single)",
+  "dur": 0.12,
+  "preview": "preview/tick.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "clock",
+  "synth": "clock",
+  "category": "time",
+  "tags": [
+   "clock",
+   "ticking",
+   "waiting",
+   "time"
+  ],
+  "desc": "ticking clock loop (tick-tock every 0.5 s)",
+  "dur": 4.0,
+  "preview": "preview/clock.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "heartbeat",
+  "synth": "heartbeat",
+  "category": "body",
+  "tags": [
+   "heartbeat",
+   "fear",
+   "tension",
+   "love"
+  ],
+  "desc": "heartbeat lub-dub (loops cleanly at 1 beat/s)",
+  "dur": 1.0,
+  "preview": "preview/heartbeat.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "pop",
+  "synth": "pop",
+  "category": "cartoon",
+  "tags": [
+   "pop",
+   "appear",
+   "bubble"
+  ],
+  "desc": "UI pop: graphic / label appears",
+  "dur": 0.15,
+  "preview": "preview/pop.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "blip",
+  "synth": "blip",
+  "category": "cartoon",
+  "tags": [
+   "blip",
+   "ui",
+   "beep"
+  ],
+  "desc": "soft UI blip / data beep",
+  "dur": 0.12,
+  "preview": "preview/blip.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "counter",
+  "synth": "counter",
+  "category": "ui",
+  "tags": [
+   "counter",
+   "numbers",
+   "ticking"
+  ],
+  "desc": "number counter ticking up (rapid blips)",
+  "dur": 1.5,
+  "preview": "preview/counter.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "ding",
+  "synth": "ding",
+  "category": "ui",
+  "tags": [
+   "ding",
+   "bell",
+   "correct"
+  ],
+  "desc": "bright bell ding / realisation / correct",
+  "dur": 2.0,
+  "preview": "preview/ding.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "shimmer",
+  "synth": "shimmer",
+  "category": "ui",
+  "tags": [
+   "shimmer",
+   "magic",
+   "sparkle"
+  ],
+  "desc": "magical shimmer / sparkle / superpower reveal",
+  "dur": 2.5,
+  "preview": "preview/shimmer.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "stinger",
+  "synth": "stinger",
+  "category": "music",
+  "tags": [
+   "stinger",
+   "dramatic",
+   "title",
+   "reveal"
+  ],
+  "desc": "dramatic stinger: big low chord hit for reveals / cliffhangers",
+  "dur": 3.0,
+  "preview": "preview/stinger.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "footstep",
+  "synth": "footstep",
+  "category": "people",
+  "tags": [
+   "footstep",
+   "walk",
+   "step"
+  ],
+  "desc": "footstep (single)",
+  "dur": 0.3,
+  "preview": "preview/footstep.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "kick",
+  "synth": "kick",
+  "category": "hit",
+  "tags": [
+   "kick",
+   "thump",
+   "drum"
+  ],
+  "desc": "ball kick / thud",
+  "dur": 0.5,
+  "preview": "preview/kick.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "whistle",
+  "synth": "whistle",
+  "category": "people",
+  "tags": [
+   "whistle",
+   "referee",
+   "sport"
+  ],
+  "desc": "referee whistle (trill)",
+  "dur": 1.2,
+  "preview": "preview/whistle.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "carpass",
+  "synth": "carpass",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "pass",
+   "traffic",
+   "street"
+  ],
+  "desc": "car passing by (left to right)",
+  "dur": 3.0,
+  "preview": "preview/carpass.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "phonebuzz",
+  "synth": "phonebuzz",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "vibrate",
+   "buzz"
+  ],
+  "desc": "phone vibrating buzz",
+  "dur": 1.6,
+  "preview": "preview/phonebuzz.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "phonering",
+  "synth": "phonering",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "ring",
+   "call"
+  ],
+  "desc": "phone ringtone (two-tone)",
+  "dur": 2.0,
+  "preview": "preview/phonering.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "cheer",
+  "synth": "cheer",
+  "category": "people",
+  "tags": [
+   "cheer",
+   "crowd",
+   "celebrate",
+   "win"
+  ],
+  "desc": "stadium crowd cheer / roar",
+  "dur": 4.0,
+  "preview": "preview/cheer.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "applause",
+  "synth": "applause",
+  "category": "people",
+  "tags": [
+   "applause",
+   "clap",
+   "crowd",
+   "success"
+  ],
+  "desc": "applause / slow building clapping crowd",
+  "dur": 4.0,
+  "preview": "preview/applause.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "murmur",
+  "synth": "murmur",
+  "category": "ambience",
+  "tags": [
+   "crowd",
+   "murmur",
+   "cafe",
+   "restaurant",
+   "people talking"
+  ],
+  "desc": "crowd murmur bed (loopable)",
+  "dur": 6.0,
+  "preview": "preview/murmur.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "rain",
+  "synth": "rain",
+  "category": "ambience",
+  "tags": [
+   "rain",
+   "storm",
+   "weather"
+  ],
+  "desc": "rain ambience bed (loopable)",
+  "dur": 6.0,
+  "preview": "preview/rain.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "thunder",
+  "synth": "thunder",
+  "category": "ambience",
+  "tags": [
+   "thunder",
+   "storm",
+   "lightning"
+  ],
+  "desc": "thunder crack + long rumble",
+  "dur": 5.0,
+  "preview": "preview/thunder.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "wind",
+  "synth": "wind",
+  "category": "ambience",
+  "tags": [
+   "wind",
+   "air",
+   "outside"
+  ],
+  "desc": "wind ambience (loopable)",
+  "dur": 6.0,
+  "preview": "preview/wind.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "roomtone",
+  "synth": "roomtone",
+  "category": "ambience",
+  "tags": [
+   "room",
+   "quiet",
+   "indoor"
+  ],
+  "desc": "quiet room tone / interior air (loopable)",
+  "dur": 6.0,
+  "preview": "preview/roomtone.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "city",
+  "synth": "city",
+  "category": "ambience",
+  "tags": [
+   "city",
+   "street",
+   "traffic",
+   "outside"
+  ],
+  "desc": "night city ambience: distant traffic hum (loopable)",
+  "dur": 6.0,
+  "preview": "preview/city.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "hum",
+  "synth": "hum",
+  "category": "ambience",
+  "tags": [
+   "hum",
+   "machine",
+   "lab"
+  ],
+  "desc": "electric hum / lab machine / power-up drone",
+  "dur": 3.0,
+  "preview": "preview/hum.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "powerup",
+  "synth": "powerup",
+  "category": "fx",
+  "tags": [
+   "power up",
+   "charge",
+   "machine"
+  ],
+  "desc": "power-up: rising electric charge (gadget / machine start)",
+  "dur": 2.0,
+  "preview": "preview/powerup.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "glitch",
+  "synth": "glitch",
+  "category": "fx",
+  "tags": [
+   "glitch",
+   "error",
+   "digital"
+  ],
+  "desc": "glitch / digital stutter",
+  "dur": 0.6,
+  "preview": "preview/glitch.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "flash",
+  "synth": "flash",
+  "category": "fx",
+  "tags": [
+   "camera",
+   "flash",
+   "photo",
+   "shutter"
+  ],
+  "desc": "camera flash / shutter + light pop",
+  "dur": 0.5,
+  "preview": "preview/flash.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "buzz",
+  "synth": "buzz",
+  "category": "fx",
+  "tags": [
+   "fly",
+   "insect",
+   "buzz"
+  ],
+  "desc": "insect / fly buzzing past (pans left to right)",
+  "dur": 1.5,
+  "preview": "preview/buzz.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "kiss",
+  "synth": "kiss",
+  "category": "people",
+  "tags": [
+   "kiss",
+   "smooch",
+   "love",
+   "romance",
+   "mwah"
+  ],
+  "desc": "cartoon kiss / smooch (mwah)",
+  "dur": 0.5,
+  "preview": "preview/kiss.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "thinking",
+  "synth": "thinking",
+  "category": "comedy",
+  "tags": [
+   "thinking",
+   "pondering",
+   "hmm",
+   "wait",
+   "clock"
+  ],
+  "desc": "thinking / pondering: soft marimba tick-tock loop",
+  "dur": 3.0,
+  "preview": "preview/thinking.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "boing",
+  "synth": "boing",
+  "category": "cartoon",
+  "tags": [
+   "boing",
+   "spring",
+   "bounce",
+   "funny",
+   "surprise"
+  ],
+  "desc": "cartoon boing (spring, bounce, surprise)",
+  "dur": 0.8,
+  "preview": "preview/boing.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "slide_up",
+  "synth": "slide_up",
+  "category": "cartoon",
+  "tags": [
+   "slide whistle",
+   "up",
+   "rise",
+   "funny"
+  ],
+  "desc": "slide whistle going UP (rising, sneaking up, surprise)",
+  "dur": 0.9,
+  "preview": "preview/slide_up.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "slide_down",
+  "synth": "slide_down",
+  "category": "cartoon",
+  "tags": [
+   "slide whistle",
+   "down",
+   "fall",
+   "fail",
+   "funny"
+  ],
+  "desc": "slide whistle going DOWN (falling, failure)",
+  "dur": 0.9,
+  "preview": "preview/slide_down.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "rimshot",
+  "synth": "rimshot",
+  "category": "comedy",
+  "tags": [
+   "rimshot",
+   "ba dum tss",
+   "joke",
+   "punchline",
+   "drum"
+  ],
+  "desc": "ba-dum-tss rimshot (joke punchline)",
+  "dur": 1.6,
+  "preview": "preview/rimshot.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "sad_trombone",
+  "synth": "sad_trombone",
+  "category": "comedy",
+  "tags": [
+   "sad trombone",
+   "fail",
+   "wah wah",
+   "loser",
+   "funny"
+  ],
+  "desc": "sad trombone: wah wah wah waaah (failure)",
+  "dur": 2.8,
+  "preview": "preview/sad_trombone.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "record_scratch",
+  "synth": "record_scratch",
+  "category": "comedy",
+  "tags": [
+   "record scratch",
+   "stop",
+   "wait what",
+   "freeze"
+  ],
+  "desc": "record scratch (stop! wait, what?)",
+  "dur": 0.6,
+  "preview": "preview/record_scratch.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "crickets",
+  "synth": "crickets",
+  "category": "comedy",
+  "tags": [
+   "crickets",
+   "awkward",
+   "silence",
+   "night"
+  ],
+  "desc": "crickets (awkward silence)",
+  "dur": 3.0,
+  "preview": "preview/crickets.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "gulp",
+  "synth": "gulp",
+  "category": "cartoon",
+  "tags": [
+   "gulp",
+   "swallow",
+   "nervous",
+   "fear"
+  ],
+  "desc": "cartoon gulp / nervous swallow",
+  "dur": 0.5,
+  "preview": "preview/gulp.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "punch",
+  "synth": "punch",
+  "category": "hit",
+  "tags": [
+   "punch",
+   "slap",
+   "hit",
+   "fight"
+  ],
+  "desc": "cartoon punch / slap hit",
+  "dur": 0.4,
+  "preview": "preview/punch.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "glass_break",
+  "synth": "glass_break",
+  "category": "hit",
+  "tags": [
+   "glass",
+   "break",
+   "shatter",
+   "crash"
+  ],
+  "desc": "glass breaking / shatter",
+  "dur": 1.6,
+  "preview": "preview/glass_break.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "snore",
+  "synth": "snore",
+  "category": "people",
+  "tags": [
+   "snore",
+   "sleep",
+   "zzz",
+   "tired"
+  ],
+  "desc": "snoring (zzz, sleeping)",
+  "dur": 3.0,
+  "preview": "preview/snore.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "cash",
+  "synth": "cash",
+  "category": "money",
+  "tags": [
+   "cash",
+   "money",
+   "ka-ching",
+   "pay",
+   "price"
+  ],
+  "desc": "cash register ka-ching (money)",
+  "dur": 1.4,
+  "preview": "preview/cash.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "doorbell",
+  "synth": "doorbell",
+  "category": "home",
+  "tags": [
+   "doorbell",
+   "ding dong",
+   "visitor"
+  ],
+  "desc": "doorbell ding-dong",
+  "dur": 2.0,
+  "preview": "preview/doorbell.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "knock",
+  "synth": "knock",
+  "category": "home",
+  "tags": [
+   "knock",
+   "door",
+   "visitor"
+  ],
+  "desc": "knock knock on a door",
+  "dur": 1.0,
+  "preview": "preview/knock.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "car_horn",
+  "synth": "car_horn",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "horn",
+   "honk",
+   "traffic"
+  ],
+  "desc": "car horn honk (beep beep)",
+  "dur": 1.0,
+  "preview": "preview/car_horn.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "car_drive",
+  "synth": "car_drive",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "engine",
+   "drive",
+   "start",
+   "leave"
+  ],
+  "desc": "car engine start + drive off",
+  "dur": 3.0,
+  "preview": "preview/car_drive.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "car_brake",
+  "synth": "car_brake",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "brake",
+   "screech",
+   "tyre",
+   "crash"
+  ],
+  "desc": "tyre screech / car brakes",
+  "dur": 1.4,
+  "preview": "preview/car_brake.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "hospital",
+  "synth": "hospital",
+  "category": "ambience",
+  "tags": [
+   "hospital",
+   "heart monitor",
+   "beep",
+   "ward",
+   "doctor"
+  ],
+  "desc": "hospital ambience: heart monitor beeps + quiet room (use as amb)",
+  "dur": 6.0,
+  "preview": "preview/hospital.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "flatline",
+  "synth": "flatline",
+  "category": "hospital",
+  "tags": [
+   "flatline",
+   "death",
+   "heart monitor",
+   "dead"
+  ],
+  "desc": "heart monitor flatline (long beep)",
+  "dur": 3.0,
+  "preview": "preview/flatline.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "notification",
+  "synth": "notification",
+  "category": "phone",
+  "tags": [
+   "notification",
+   "message",
+   "ping",
+   "text"
+  ],
+  "desc": "phone notification / message ping",
+  "dur": 0.5,
+  "preview": "preview/notification.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "dun_dun",
+  "synth": "dun_dun",
+  "category": "comedy",
+  "tags": [
+   "dun dun dun",
+   "dramatic",
+   "shock",
+   "reveal",
+   "twist"
+  ],
+  "desc": "dramatic dun-dun-DUUUN (shock reveal)",
+  "dur": 2.6,
+  "preview": "preview/dun_dun.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "angelic",
+  "synth": "angelic",
+  "category": "comedy",
+  "tags": [
+   "angel",
+   "choir",
+   "heaven",
+   "realisation",
+   "aaah"
+  ],
+  "desc": "angelic 'aaah' / heavenly realisation (choir pad)",
+  "dur": 2.5,
+  "preview": "preview/angelic.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "sneak",
+  "synth": "sneak",
+  "category": "comedy",
+  "tags": [
+   "sneak",
+   "tiptoe",
+   "sneaky",
+   "plan"
+  ],
+  "desc": "cartoon tiptoe / sneaking plucks",
+  "dur": 2.4,
+  "preview": "preview/sneak.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "zip_away",
+  "synth": "zip_away",
+  "category": "movement",
+  "tags": [
+   "zip",
+   "exit",
+   "run away",
+   "fast",
+   "cartoon"
+  ],
+  "desc": "cartoon zip / quick exit (zoom away)",
+  "dur": 0.5,
+  "preview": "preview/zip_away.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "idea",
+  "synth": "idea",
+  "category": "comedy",
+  "tags": [
+   "idea",
+   "lightbulb",
+   "ding",
+   "eureka"
+  ],
+  "desc": "short ding of an idea / lightbulb moment",
+  "dur": 1.0,
+  "preview": "preview/idea.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_funny",
+  "synth": "music_funny",
+  "category": "music",
+  "tags": [
+   "music",
+   "funny",
+   "comedy",
+   "happy",
+   "silly"
+  ],
+  "desc": "MUSIC sting: funny / comedic bounce (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_funny.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_sad",
+  "synth": "music_sad",
+  "category": "music",
+  "tags": [
+   "music",
+   "sad",
+   "emotional",
+   "cry"
+  ],
+  "desc": "MUSIC sting: sad / emotional (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_sad.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_tension",
+  "synth": "music_tension",
+  "category": "music",
+  "tags": [
+   "music",
+   "tension",
+   "suspense",
+   "danger"
+  ],
+  "desc": "MUSIC sting: tension / suspense (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_tension.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_romantic",
+  "synth": "music_romantic",
+  "category": "music",
+  "tags": [
+   "music",
+   "romantic",
+   "love",
+   "tender",
+   "date"
+  ],
+  "desc": "MUSIC sting: romantic / tender (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_romantic.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_victory",
+  "synth": "music_victory",
+  "category": "music",
+  "tags": [
+   "music",
+   "victory",
+   "win",
+   "triumph",
+   "success"
+  ],
+  "desc": "MUSIC sting: victory / triumph (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_victory.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ },
+ {
+  "id": "music_mystery",
+  "synth": "music_mystery",
+  "category": "music",
+  "tags": [
+   "music",
+   "mystery",
+   "creepy",
+   "spooky"
+  ],
+  "desc": "MUSIC sting: mystery / creepy (2\u20138 s)",
+  "dur": 4.0,
+  "preview": "preview/music_mystery.mp3",
+  "source": "synthesised (audio/sfx.py), free to use"
+ }
+]

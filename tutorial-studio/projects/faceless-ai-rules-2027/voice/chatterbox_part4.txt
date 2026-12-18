@@ -1,0 +1,20 @@
+pass_01|[happy] Okay, here's the good part. These four styles use AI heavily and still fit the policy, because each video is different by design.
+pass_02|Style one... code-rendered 2D explainers. Not a template you fill in.
+pass_03|You write the script, and every scene is built for that story. Stick figures, data overlays, diagrams.
+pass_04|Change the topic and the whole video changes, because the visuals come from the script, not from a preset.
+pass_05|Style two... 3D what if and science stories. A real question, a fact-checked script, and a 3D world built for that one scenario.
+pass_06|What if the Moon disappeared, and what if Earth stopped spinning, can't look the same... because the physics isn't the same.
+pass_07|Style three... walkthroughs and tutorials. Like this one.
+pass_08|Your screen, your process, your mistakes, your fixes. AI helps you make it, but the value is that you're showing how. Nobody can template your exact workflow.
+pass_09|Style four... research-led faceless commentary. Documentary-style videos where you bring the sources and the opinion.
+pass_10|Real documents on screen, real dates, your take. That's exactly the narrative, commentary, or educational value the policy keeps asking for.
+pass_11|Different looks... same secret. Every one of these has a human decision you can see in the video.
+test_01|So how do you know if your channel is safe? Do this test tonight. It takes five minutes.
+test_02|Open your channel, and play your last five videos back to back, like a reviewer would. Then ask four questions.
+test_03|One. If I swapped the titles, would anyone notice?
+test_04|Two. Does each video have its own story, with a start, a middle, and a payoff?
+test_05|Three. Can I point to a choice I made in every video? The script, the research, the commentary?
+test_06|Four. Is there an AI person giving health, money, or legal advice? If yes... that has to go.
+test_07|And one more thing, because a lot of people are scared of it. The AI label.
+test_08|If your video shows realistic AI people or events, you have to tick altered content when you upload. YouTube says that label alone doesn't change whether a video can earn money.
+test_09|Hiding it is the risky move... not using it.

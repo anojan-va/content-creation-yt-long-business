@@ -1,0 +1,697 @@
+[
+  {
+    "id": "hook",
+    "title": "Intro",
+    "text": "This 3D what if short was made with a free Claude skill. No Blender, no 3D software, and no editing. Everyone is pairing Claude with Blender right now. Here's the easier way.",
+    "source": "kokoro",
+    "dur": 12.58,
+    "words": [
+      {
+        "w": "This",
+        "s": 0.0,
+        "e": 0.14
+      },
+      {
+        "w": "3D",
+        "s": 0.14,
+        "e": 0.68
+      },
+      {
+        "w": "what",
+        "s": 0.68,
+        "e": 0.96
+      },
+      {
+        "w": "if",
+        "s": 0.96,
+        "e": 1.08
+      },
+      {
+        "w": "short",
+        "s": 1.08,
+        "e": 1.44
+      },
+      {
+        "w": "was",
+        "s": 1.44,
+        "e": 1.68
+      },
+      {
+        "w": "made",
+        "s": 1.68,
+        "e": 1.96
+      },
+      {
+        "w": "with",
+        "s": 1.96,
+        "e": 2.16
+      },
+      {
+        "w": "a",
+        "s": 2.16,
+        "e": 2.26
+      },
+      {
+        "w": "free",
+        "s": 2.26,
+        "e": 2.52
+      },
+      {
+        "w": "Claude",
+        "s": 2.52,
+        "e": 2.98
+      },
+      {
+        "w": "skill.",
+        "s": 2.98,
+        "e": 3.3
+      },
+      {
+        "w": "No",
+        "s": 3.9,
+        "e": 4.08
+      },
+      {
+        "w": "blender,",
+        "s": 4.08,
+        "e": 4.5
+      },
+      {
+        "w": "no",
+        "s": 5.0,
+        "e": 5.1
+      },
+      {
+        "w": "3D",
+        "s": 5.1,
+        "e": 5.64
+      },
+      {
+        "w": "software",
+        "s": 5.64,
+        "e": 6.18
+      },
+      {
+        "w": "and",
+        "s": 6.18,
+        "e": 6.54
+      },
+      {
+        "w": "no",
+        "s": 6.54,
+        "e": 6.74
+      },
+      {
+        "w": "editing.",
+        "s": 6.74,
+        "e": 7.1
+      },
+      {
+        "w": "Everyone",
+        "s": 7.68,
+        "e": 8.08
+      },
+      {
+        "w": "is",
+        "s": 8.08,
+        "e": 8.38
+      },
+      {
+        "w": "pairing",
+        "s": 8.38,
+        "e": 8.74
+      },
+      {
+        "w": "Claude",
+        "s": 8.74,
+        "e": 9.34
+      },
+      {
+        "w": "with",
+        "s": 9.34,
+        "e": 9.46
+      },
+      {
+        "w": "Blender",
+        "s": 9.46,
+        "e": 9.86
+      },
+      {
+        "w": "right",
+        "s": 9.86,
+        "e": 10.12
+      },
+      {
+        "w": "now.",
+        "s": 10.12,
+        "e": 10.48
+      },
+      {
+        "w": "Here's",
+        "s": 10.94,
+        "e": 11.32
+      },
+      {
+        "w": "the",
+        "s": 11.32,
+        "e": 11.46
+      },
+      {
+        "w": "easier",
+        "s": 11.46,
+        "e": 11.84
+      },
+      {
+        "w": "way.",
+        "s": 11.84,
+        "e": 12.2
+      }
+    ],
+    "wav": "voice/hook.wav"
+  },
+  {
+    "id": "how",
+    "title": "Step 1: One question",
+    "text": "You give Claude one question, like, what if the moon disappeared? The skill writes a fact checked script, creates the voice, and plans every single shot.",
+    "source": "kokoro",
+    "dur": 9.489,
+    "words": [
+      {
+        "w": "You",
+        "s": 0.0,
+        "e": 0.08
+      },
+      {
+        "w": "give",
+        "s": 0.08,
+        "e": 0.26
+      },
+      {
+        "w": "Claude",
+        "s": 0.26,
+        "e": 0.66
+      },
+      {
+        "w": "one",
+        "s": 0.66,
+        "e": 0.84
+      },
+      {
+        "w": "question",
+        "s": 0.84,
+        "e": 1.24
+      },
+      {
+        "w": "like,",
+        "s": 1.24,
+        "e": 1.58
+      },
+      {
+        "w": "what",
+        "s": 1.96,
+        "e": 2.12
+      },
+      {
+        "w": "if",
+        "s": 2.12,
+        "e": 2.24
+      },
+      {
+        "w": "the",
+        "s": 2.24,
+        "e": 2.38
+      },
+      {
+        "w": "moon",
+        "s": 2.38,
+        "e": 2.64
+      },
+      {
+        "w": "disappeared?",
+        "s": 2.64,
+        "e": 3.14
+      },
+      {
+        "w": "The",
+        "s": 4.02,
+        "e": 4.16
+      },
+      {
+        "w": "skill",
+        "s": 4.16,
+        "e": 4.46
+      },
+      {
+        "w": "writes",
+        "s": 4.46,
+        "e": 4.78
+      },
+      {
+        "w": "a",
+        "s": 4.78,
+        "e": 4.96
+      },
+      {
+        "w": "fact",
+        "s": 4.96,
+        "e": 5.22
+      },
+      {
+        "w": "-checked",
+        "s": 5.22,
+        "e": 5.66
+      },
+      {
+        "w": "script,",
+        "s": 5.66,
+        "e": 6.02
+      },
+      {
+        "w": "creates",
+        "s": 6.36,
+        "e": 6.66
+      },
+      {
+        "w": "the",
+        "s": 6.66,
+        "e": 6.98
+      },
+      {
+        "w": "voice,",
+        "s": 6.98,
+        "e": 7.3
+      },
+      {
+        "w": "and",
+        "s": 7.5,
+        "e": 7.6
+      },
+      {
+        "w": "plans",
+        "s": 7.6,
+        "e": 7.96
+      },
+      {
+        "w": "every",
+        "s": 7.96,
+        "e": 8.4
+      },
+      {
+        "w": "single",
+        "s": 8.4,
+        "e": 8.74
+      },
+      {
+        "w": "shot.",
+        "s": 8.74,
+        "e": 9.14
+      }
+    ],
+    "wav": "voice/how.wav"
+  },
+  {
+    "id": "build",
+    "title": "Step 2: Claude builds the 3D",
+    "text": "Then Claude writes each 3D scene as code. The Earth, the oceans, the moon, and every camera move are built with Three J S, and rendered frame by frame. That's why you don't need Blender.",
+    "source": "kokoro",
+    "dur": 12.834,
+    "words": [
+      {
+        "w": "Then",
+        "s": 0.0,
+        "e": 0.12
+      },
+      {
+        "w": "Claude",
+        "s": 0.12,
+        "e": 0.5
+      },
+      {
+        "w": "writes",
+        "s": 0.5,
+        "e": 0.72
+      },
+      {
+        "w": "each",
+        "s": 0.72,
+        "e": 1.04
+      },
+      {
+        "w": "3D",
+        "s": 1.04,
+        "e": 1.56
+      },
+      {
+        "w": "scene",
+        "s": 1.56,
+        "e": 1.94
+      },
+      {
+        "w": "as",
+        "s": 1.94,
+        "e": 2.12
+      },
+      {
+        "w": "code.",
+        "s": 2.12,
+        "e": 2.48
+      },
+      {
+        "w": "The",
+        "s": 3.2,
+        "e": 3.32
+      },
+      {
+        "w": "earth,",
+        "s": 3.32,
+        "e": 3.68
+      },
+      {
+        "w": "the",
+        "s": 4.06,
+        "e": 4.1
+      },
+      {
+        "w": "oceans,",
+        "s": 4.1,
+        "e": 4.56
+      },
+      {
+        "w": "the",
+        "s": 4.88,
+        "e": 4.96
+      },
+      {
+        "w": "moon,",
+        "s": 4.96,
+        "e": 5.28
+      },
+      {
+        "w": "and",
+        "s": 5.46,
+        "e": 5.52
+      },
+      {
+        "w": "every",
+        "s": 5.52,
+        "e": 5.82
+      },
+      {
+        "w": "camera",
+        "s": 5.82,
+        "e": 6.18
+      },
+      {
+        "w": "move",
+        "s": 6.18,
+        "e": 6.5
+      },
+      {
+        "w": "are",
+        "s": 6.5,
+        "e": 6.68
+      },
+      {
+        "w": "built",
+        "s": 6.68,
+        "e": 6.94
+      },
+      {
+        "w": "with",
+        "s": 6.94,
+        "e": 7.16
+      },
+      {
+        "w": "3JS",
+        "s": 7.16,
+        "e": 8.28
+      },
+      {
+        "w": "and",
+        "s": 8.28,
+        "e": 8.76
+      },
+      {
+        "w": "rendered",
+        "s": 8.76,
+        "e": 9.06
+      },
+      {
+        "w": "frame",
+        "s": 9.06,
+        "e": 9.54
+      },
+      {
+        "w": "by",
+        "s": 9.54,
+        "e": 9.86
+      },
+      {
+        "w": "frame.",
+        "s": 9.86,
+        "e": 10.32
+      },
+      {
+        "w": "That's",
+        "s": 10.96,
+        "e": 11.26
+      },
+      {
+        "w": "why",
+        "s": 11.26,
+        "e": 11.42
+      },
+      {
+        "w": "you",
+        "s": 11.42,
+        "e": 11.62
+      },
+      {
+        "w": "don't",
+        "s": 11.62,
+        "e": 11.82
+      },
+      {
+        "w": "need",
+        "s": 11.82,
+        "e": 12.0
+      },
+      {
+        "w": "Blender.",
+        "s": 12.0,
+        "e": 12.48
+      }
+    ],
+    "wav": "voice/build.wav"
+  },
+  {
+    "id": "finish",
+    "title": "Step 3: The finished short",
+    "text": "Finally, it adds captions, music and sound effects, and exports a vertical video ready for Shorts, Reels and TikTok.",
+    "source": "kokoro",
+    "dur": 8.198,
+    "words": [
+      {
+        "w": "Finally,",
+        "s": 0.0,
+        "e": 0.34
+      },
+      {
+        "w": "it",
+        "s": 0.68,
+        "e": 0.74
+      },
+      {
+        "w": "adds",
+        "s": 0.74,
+        "e": 0.96
+      },
+      {
+        "w": "captions,",
+        "s": 0.96,
+        "e": 1.5
+      },
+      {
+        "w": "music,",
+        "s": 1.86,
+        "e": 2.16
+      },
+      {
+        "w": "and",
+        "s": 2.34,
+        "e": 2.4
+      },
+      {
+        "w": "sound",
+        "s": 2.4,
+        "e": 2.66
+      },
+      {
+        "w": "effects,",
+        "s": 2.66,
+        "e": 3.0
+      },
+      {
+        "w": "and",
+        "s": 3.5,
+        "e": 3.66
+      },
+      {
+        "w": "exports",
+        "s": 3.66,
+        "e": 4.06
+      },
+      {
+        "w": "a",
+        "s": 4.06,
+        "e": 4.3
+      },
+      {
+        "w": "vertical",
+        "s": 4.3,
+        "e": 4.6
+      },
+      {
+        "w": "video",
+        "s": 4.6,
+        "e": 5.08
+      },
+      {
+        "w": "ready",
+        "s": 5.08,
+        "e": 5.34
+      },
+      {
+        "w": "for",
+        "s": 5.34,
+        "e": 5.54
+      },
+      {
+        "w": "shorts,",
+        "s": 5.54,
+        "e": 5.98
+      },
+      {
+        "w": "reels,",
+        "s": 6.5,
+        "e": 7.08
+      },
+      {
+        "w": "and",
+        "s": 7.22,
+        "e": 7.26
+      },
+      {
+        "w": "TikTok.",
+        "s": 7.26,
+        "e": 7.54
+      }
+    ],
+    "wav": "voice/finish.wav"
+  },
+  {
+    "id": "cta",
+    "title": "Get the free skill",
+    "text": "The full step by step tutorial and the free skill are in the description. Subscribe for the next one.",
+    "source": "kokoro",
+    "dur": 6.488,
+    "words": [
+      {
+        "w": "The",
+        "s": 0.0,
+        "e": 0.08
+      },
+      {
+        "w": "full",
+        "s": 0.08,
+        "e": 0.28
+      },
+      {
+        "w": "step",
+        "s": 0.28,
+        "e": 0.6
+      },
+      {
+        "w": "-by",
+        "s": 0.6,
+        "e": 0.82
+      },
+      {
+        "w": "-step",
+        "s": 0.82,
+        "e": 1.08
+      },
+      {
+        "w": "tutorial",
+        "s": 1.08,
+        "e": 1.74
+      },
+      {
+        "w": "and",
+        "s": 1.74,
+        "e": 2.26
+      },
+      {
+        "w": "the",
+        "s": 2.26,
+        "e": 2.36
+      },
+      {
+        "w": "free",
+        "s": 2.36,
+        "e": 2.58
+      },
+      {
+        "w": "skill",
+        "s": 2.58,
+        "e": 2.9
+      },
+      {
+        "w": "are",
+        "s": 2.9,
+        "e": 3.22
+      },
+      {
+        "w": "in",
+        "s": 3.22,
+        "e": 3.34
+      },
+      {
+        "w": "the",
+        "s": 3.34,
+        "e": 3.42
+      },
+      {
+        "w": "description.",
+        "s": 3.42,
+        "e": 3.9
+      },
+      {
+        "w": "Subscribe",
+        "s": 4.44,
+        "e": 4.94
+      },
+      {
+        "w": "for",
+        "s": 4.94,
+        "e": 5.48
+      },
+      {
+        "w": "the",
+        "s": 5.48,
+        "e": 5.6
+      },
+      {
+        "w": "next",
+        "s": 5.6,
+        "e": 5.86
+      },
+      {
+        "w": "one.",
+        "s": 5.86,
+        "e": 6.14
+      }
+    ],
+    "wav": "voice/cta.wav"
+  }
+]

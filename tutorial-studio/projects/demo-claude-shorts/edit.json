@@ -1,0 +1,127 @@
+{
+  "title": "How I Make Viral AI Shorts with Claude (Free)",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "captions": {
+    "enabled": true
+  },
+  "music": {
+    "mood": "hopeful",
+    "intensity": 0.35,
+    "volume_db": -26
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": "@YourChannel"
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "title",
+          "text": "CLAUDE MADE *THESE* FOR FREE",
+          "sub": "NO EDITING SKILLS",
+          "dur": 2.6
+        },
+        {
+          "type": "grid",
+          "title": "*Millions* of views",
+          "items": [
+            {
+              "src": "assets/stickman.mp4",
+              "label": "Stick figure",
+              "views": "2.4M"
+            },
+            {
+              "src": "assets/whatif.mp4",
+              "label": "3D What If",
+              "views": "985K"
+            }
+          ],
+          "card_aspect": "16:9"
+        }
+      ]
+    },
+    {
+      "section": "proof",
+      "visuals": [
+        {
+          "type": "clip",
+          "src": "assets/stickman.mp4",
+          "callouts": [
+            {
+              "t": "w:faceless",
+              "dur": 2.2,
+              "text": "*Faceless* = no camera",
+              "pos": "top"
+            }
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "assets/whatif.mp4",
+          "fit": "blur",
+          "callouts": [
+            {
+              "t": 0.3,
+              "dur": 2,
+              "text": "FASTEST GROWING",
+              "style": "big",
+              "pos": "bottom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "step1",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "label": "STEP 1",
+          "text": "Get a *free* voice",
+          "dur": 2.2
+        },
+        {
+          "type": "clip",
+          "src": "rec/demo.mp4",
+          "auto_zoom": true,
+          "callouts": [
+            {
+              "t": "w:kokoro",
+              "dur": 2.5,
+              "text": "Kokoro = *free* voice",
+              "pos": [
+                1180,
+                640
+              ],
+              "arrow_to": [
+                800,
+                130
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "cta",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "cta",
+          "text": "FREE SKILL IN THE *DESCRIPTION*",
+          "sub": "SUBSCRIBE FOR PART 2"
+        }
+      ]
+    }
+  ]
+}

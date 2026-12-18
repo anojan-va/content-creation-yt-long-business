@@ -1,0 +1,16 @@
+{
+ "layout": "face",
+ "brand_text": "CLAUDE + FREE SKILL",
+ "headline": "*VIRAL* SHORTS\\nIN 10 MIN",
+ "badge": "NO EDITING",
+ "glow": "#6d28d9",
+ "subject_prompt": "photo of a shocked excited young content creator pointing at the camera, mouth open, dramatic rim light, dark purple studio background, youtube thumbnail style, high detail",
+ "cards": [
+  {
+   "src": "assets/stickman.mp4",
+   "t": 3.0,
+   "views": "2.4M"
+  }
+ ],
+ "subject": "assets/thumb_subject.jpg"
+}

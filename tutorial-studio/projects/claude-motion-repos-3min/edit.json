@@ -1,0 +1,875 @@
+{
+ "title": "7 Free GitHub Repos That Turn Claude Into a Motion Graphics Studio",
+ "voice": {
+  "provider": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.06
+ },
+ "captions": {
+  "enabled": true
+ },
+ "music": {
+  "mood": "action",
+  "intensity": 0.3,
+  "volume_db": -28
+ },
+ "sfx": true,
+ "brand": {
+  "accent": "#FFD400",
+  "accent2": "#22C55E",
+  "channel": ""
+ },
+ "grade": {
+  "grain": 3,
+  "vignette": true
+ },
+ "timeline": [
+  {
+   "section": "hook",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "None of this is *After Effects*",
+     "aspect": "16:9",
+     "dur": 2.8,
+     "items": [
+      {
+       "src": "assets/tiltshift.mp4",
+       "in": 9
+      },
+      {
+       "src": "assets/physics.mp4",
+       "in": 9
+      },
+      {
+       "src": "assets/pixelfx.mp4",
+       "in": 1
+      },
+      {
+       "src": "assets/manim.mp4",
+       "in": 8
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/tiltshift.mp4",
+     "in": 6.0,
+     "move": "push",
+     "dur": 2.0,
+     "callouts": [
+      {
+       "text": "Tilt-shift *city*",
+       "t": 0.2,
+       "pos": "top-left",
+       "dur": 1.7,
+       "style": "tag"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/physics.mp4",
+     "in": 8.4,
+     "move": "pull",
+     "dur": 2.4,
+     "callouts": [
+      {
+       "text": "Real *physics*",
+       "t": 0.3,
+       "pos": "top-left",
+       "dur": 2.0,
+       "style": "tag"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pixelfx.mp4",
+     "in": 2.0,
+     "move": "push",
+     "dur": 1.5,
+     "callouts": [
+      {
+       "text": "Pixel *spells*",
+       "t": 0.1,
+       "pos": "top-left",
+       "dur": 1.3,
+       "style": "tag"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/manim.mp4",
+     "in": 7.0,
+     "move": "push",
+     "dur": 1.9,
+     "callouts": [
+      {
+       "text": "Math that *draws itself*",
+       "t": 0.1,
+       "pos": "top-left",
+       "dur": 1.7,
+       "style": "tag"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Every frame\nrendered from *code*",
+     "sub": "free GitHub repos + Claude",
+     "palette": "dark",
+     "dur": 4.7,
+     "emph": [
+      "code"
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "In this video",
+     "palette": "purple",
+     "items": [
+      {
+       "text": "*7* free repos",
+       "t": "w:seven"
+      },
+      {
+       "text": "What each one *makes*",
+       "t": "w:makes,"
+      },
+      {
+       "text": "The *one line* to install it",
+       "t": "w:line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "opuscar",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "01",
+     "owner": "lemomo-ai",
+     "repo": "lemo-opuscar",
+     "desc": "99 film styles your coding agent turns into films, entirely in code",
+     "chips": [
+      {
+       "text": "JavaScript",
+       "color": "#f1e05a"
+      },
+      {
+       "text": "MIT code",
+       "color": "#8b949e"
+      },
+      {
+       "text": "20K+ stars",
+       "color": "#e3b341"
+      }
+     ],
+     "bg": "assets/tiltshift.mp4",
+     "bg_in": 10,
+     "dur": 6.0,
+     "palette": "purple"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/tiltshift.mp4",
+     "in": 9.0,
+     "move": "push",
+     "dur": 8.9,
+     "callouts": [
+      {
+       "text": "*99* film styles",
+       "t": 0.2,
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag"
+      },
+      {
+       "text": "A short film per style, *all code*",
+       "t": "w:entirely",
+       "pos": "top",
+       "dur": 3.0,
+       "style": "pill"
+      },
+      {
+       "text": "+ a *STYLE.md* your agent follows",
+       "t": "w:file",
+       "pos": "bottom",
+       "dur": 2.6,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "term",
+     "bg": "assets/tiltshift.mp4",
+     "bg_in": 14,
+     "title": "Install it as a *Claude Code plugin*",
+     "bar": "claude code",
+     "size": 38,
+     "dur": 8.0,
+     "lines": [
+      {
+       "cmd": "claude plugin install lemo-opuscar@lemolab",
+       "t": 0.7,
+       "cps": 30
+      },
+      {
+       "cmd": "claude \"make a tilt-shift film about my morning commute\"",
+       "t": "w:make",
+       "cps": 34
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/tiltshift.mp4",
+     "in": 24.0,
+     "move": "push",
+     "callouts": [
+      {
+       "text": "The films are *yours*",
+       "t": 0.3,
+       "pos": "top",
+       "dur": 2.0,
+       "style": "pill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "manim",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "02",
+     "owner": "ManimCommunity",
+     "repo": "manim",
+     "desc": "The animation engine behind 3Blue1Brown, in Python",
+     "chips": [
+      {
+       "text": "Python",
+       "color": "#3572A5"
+      },
+      {
+       "text": "MIT",
+       "color": "#8b949e"
+      },
+      {
+       "text": "math explainers",
+       "color": "#a371f7"
+      }
+     ],
+     "bg": "assets/manim.mp4",
+     "bg_in": 10,
+     "dur": 4.4,
+     "palette": "blue"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/manim.mp4",
+     "in": 1.0,
+     "move": "push",
+     "dur": 10.8,
+     "callouts": [
+      {
+       "text": "Claude writes the *Python scene*",
+       "t": "w:writes",
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag"
+      },
+      {
+       "text": "*41* spinning circles",
+       "t": "w:spinning",
+       "pos": "top",
+       "dur": 2.6,
+       "style": "pill"
+      },
+      {
+       "text": "A *Fourier series*, one prompt",
+       "t": "w:series",
+       "pos": "bottom",
+       "dur": 2.2,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "term",
+     "bg": "assets/manim.mp4",
+     "bg_in": 8,
+     "title": "Explainers · charts · *anything with numbers*",
+     "bar": "terminal",
+     "lines": [
+      {
+       "cmd": "pip install manim",
+       "t": 0.5
+      },
+      {
+       "out": "Successfully installed manim",
+       "t": 1.6
+      },
+      {
+       "cmd": "manim -qh scene.py Heart",
+       "t": 2.6
+      },
+      {
+       "out": "File ready at media/videos/Heart.mp4",
+       "t": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "pixelfx",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "03",
+     "owner": "patch-gg",
+     "repo": "pixelfx",
+     "desc": "244 pixel art effects, each one a small piece of code",
+     "chips": [
+      {
+       "text": "JavaScript",
+       "color": "#f1e05a"
+      },
+      {
+       "text": "MIT",
+       "color": "#8b949e"
+      },
+      {
+       "text": "Claude Code skill",
+       "color": "#da7756"
+      }
+     ],
+     "bg": "assets/pixelfx.mp4",
+     "bg_in": 15,
+     "dur": 6.5,
+     "palette": "red"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pixelfx.mp4",
+     "in": 0.0,
+     "move": "push",
+     "dur": 5.0,
+     "callouts": [
+      {
+       "text": "Fire · lightning · *magic*",
+       "t": "w:Fire,",
+       "pos": "top-left",
+       "dur": 3.0,
+       "style": "tag"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/pixelfx.mp4",
+     "in": 7.2,
+     "move": "push",
+     "dur": 3.2,
+     "callouts": [
+      {
+       "text": "Wind-up → *strike* → hit",
+       "t": 0.1,
+       "pos": "top",
+       "dur": 3.0,
+       "style": "pill"
+      }
+     ],
+     "fx": {
+      "shake": [
+       1.25
+      ]
+     }
+    },
+    {
+     "type": "motion",
+     "layout": "list",
+     "title": "The pixelfx *skill*",
+     "palette": "red",
+     "icon": "num",
+     "items": [
+      {
+       "text": "*Drafts* the effect",
+       "t": "w:drafts"
+      },
+      {
+       "text": "*Renders* it",
+       "t": "w:renders"
+      },
+      {
+       "text": "*Looks* at it",
+       "t": "w:looks"
+      },
+      {
+       "text": "*Refines* it",
+       "t": "w:refines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "librosa",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "04",
+     "owner": "librosa",
+     "repo": "librosa",
+     "desc": "Python library for music and audio analysis",
+     "chips": [
+      {
+       "text": "Python",
+       "color": "#3572A5"
+      },
+      {
+       "text": "ISC",
+       "color": "#8b949e"
+      },
+      {
+       "text": "beat tracking",
+       "color": "#22d3ee"
+      }
+     ],
+     "bg": "assets/librosa.mp4",
+     "bg_in": 3,
+     "dur": 4.7,
+     "palette": "green"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/librosa.mp4",
+     "in": 0.0,
+     "move": "push",
+     "dur": 11.5,
+     "callouts": [
+      {
+       "text": "Finds every *beat*",
+       "t": "w:beats",
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag"
+      },
+      {
+       "text": "Cut · flash · zoom *on the beat*",
+       "t": "w:exactly",
+       "pos": "top",
+       "dur": 3.0,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "term",
+     "bg": "assets/librosa.mp4",
+     "bg_in": 12,
+     "bar": "python",
+     "size": 44,
+     "lines": [
+      {
+       "cmd": "pip install librosa",
+       "t": 0.3,
+       "cps": 30
+      },
+      {
+       "out": "tempo, beats = librosa.beat.beat_track(y=y, sr=sr)",
+       "t": 1.3
+      },
+      {
+       "out": "-> 123 BPM, 47 beats",
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "shotcraft",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "05",
+     "owner": "Vincentwei1021",
+     "repo": "video-shotcraft",
+     "desc": "Shot cards for cinematic product videos, built on Remotion",
+     "chips": [
+      {
+       "text": "TypeScript",
+       "color": "#3178c6"
+      },
+      {
+       "text": "Apache-2.0",
+       "color": "#8b949e"
+      },
+      {
+       "text": "Remotion",
+       "color": "#0b84f3"
+      }
+     ],
+     "bg": "assets/shotcraft.mp4",
+     "bg_in": 6,
+     "dur": 4.5,
+     "palette": "dark"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/shotcraft.mp4",
+     "in": 0.0,
+     "move": "push",
+     "dur": 8.0,
+     "callouts": [
+      {
+       "text": "Camera *moves*",
+       "t": "w:Camera",
+       "pos": "top-left",
+       "dur": 1.2,
+       "style": "tag"
+      },
+      {
+       "text": "Text *slams*",
+       "t": "w:text",
+       "pos": "top-left",
+       "dur": 1.0,
+       "style": "tag"
+      },
+      {
+       "text": "Scan *lines*",
+       "t": "w:scan",
+       "pos": "top-left",
+       "dur": 0.8,
+       "style": "tag"
+      },
+      {
+       "text": "Terminal *fly-throughs*",
+       "t": "w:terminal",
+       "pos": "top-left",
+       "dur": 1.6,
+       "style": "tag"
+      },
+      {
+       "text": "1 card = 1 *recipe*",
+       "t": "w:recipe",
+       "pos": "bottom",
+       "dur": 2.0,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "term",
+     "bg": "assets/shotcraft.mp4",
+     "bg_in": 5,
+     "title": "Card → *Remotion shot*",
+     "bar": "terminal",
+     "size": 44,
+     "dur": 3.0,
+     "lines": [
+      {
+       "cmd": "npx remotion render Terminal3D out.mp4",
+       "t": 0.3,
+       "cps": 34
+      },
+      {
+       "out": "✓ 246 frames rendered",
+       "t": 1.7
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/shotcraft.mp4",
+     "in": 3.7,
+     "move": "push",
+     "callouts": [
+      {
+       "text": "My *own commands*",
+       "t": "w:commands",
+       "pos": "top",
+       "dur": 1.6,
+       "style": "pill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "blender",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "06",
+     "owner": "ahujasid",
+     "repo": "mcp-for-blender",
+     "desc": "Connect Blender to Claude through MCP",
+     "chips": [
+      {
+       "text": "Python",
+       "color": "#3572A5"
+      },
+      {
+       "text": "GPL-3.0",
+       "color": "#8b949e"
+      },
+      {
+       "text": "Claude Desktop · Claude Code",
+       "color": "#da7756"
+      }
+     ],
+     "bg": "assets/blender.mp4",
+     "bg_in": 2,
+     "dur": 4.7,
+     "palette": "blue"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/blender.mp4",
+     "in": 0.0,
+     "move": "push",
+     "dur": 5.6,
+     "callouts": [
+      {
+       "text": "Builds the *scene*",
+       "t": "w:builds",
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag"
+      },
+      {
+       "text": "Materials · *lights* · render",
+       "t": "w:materials",
+       "pos": "top",
+       "dur": 2.6,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "term",
+     "bg": "assets/blender.mp4",
+     "bg_in": 4,
+     "title": "*One command* setup",
+     "bar": "terminal",
+     "dur": 6.8,
+     "lines": [
+      {
+       "cmd": "uvx mcp-for-blender setup",
+       "t": "w:uvx",
+       "cps": 26
+      },
+      {
+       "out": "✓ found Claude Desktop",
+       "t": "w:finds"
+      },
+      {
+       "out": "✓ found Claude Code",
+       "t": "w:code"
+      },
+      {
+       "out": "✓ Blender addon installed + enabled",
+       "t": "w:you."
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/blender.mp4",
+     "in": 5.0,
+     "move": "pull",
+     "callouts": [
+      {
+       "text": "*$0* 3D studio",
+       "t": "w:free,",
+       "pos": "center",
+       "dur": 3.0,
+       "style": "big"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "rapier",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "repo",
+     "n": "07",
+     "owner": "pmndrs",
+     "repo": "react-three-rapier",
+     "desc": "Rapier physics for React Three Fiber",
+     "chips": [
+      {
+       "text": "TypeScript",
+       "color": "#3178c6"
+      },
+      {
+       "text": "MIT",
+       "color": "#8b949e"
+      },
+      {
+       "text": "WASM physics",
+       "color": "#7ee787"
+      }
+     ],
+     "bg": "assets/physics.mp4",
+     "bg_in": 11,
+     "dur": 4.6,
+     "palette": "purple"
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/physics.mp4",
+     "in": 0.0,
+     "move": "push",
+     "dur": 5.6,
+     "callouts": [
+      {
+       "text": "Claude builds the *world*",
+       "t": "w:world",
+       "pos": "top-left",
+       "dur": 2.6,
+       "style": "tag"
+      },
+      {
+       "text": "*Gravity* does the work",
+       "t": "w:gravity",
+       "pos": "top",
+       "dur": 2.6,
+       "style": "pill"
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "media",
+     "src": "assets/physics.mp4",
+     "in": 5.7,
+     "move": "push",
+     "dur": 5.8,
+     "callouts": [
+      {
+       "text": "Each one *bigger*",
+       "t": "w:bigger",
+       "pos": "top",
+       "dur": 1.8,
+       "style": "pill"
+      }
+     ],
+     "fx": {
+      "shake": [
+       "w:smashing"
+      ],
+      "flash": [
+       "w:smashing"
+      ]
+     }
+    },
+    {
+     "type": "motion",
+     "layout": "kinetic",
+     "text": "Nothing was\n*keyframed*",
+     "sub": "real physics, rendered frame by frame",
+     "palette": "purple",
+     "emph": [
+      "keyframed"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "cta",
+   "visuals": [
+    {
+     "type": "motion",
+     "layout": "fan",
+     "title": "*7* free repos · 1 motion studio",
+     "aspect": "16:9",
+     "dur": 4.6,
+     "items": [
+      {
+       "src": "assets/tiltshift.mp4",
+       "in": 12
+      },
+      {
+       "src": "assets/blender.mp4",
+       "in": 1
+      },
+      {
+       "src": "assets/pixelfx.mp4",
+       "in": 15
+      },
+      {
+       "src": "assets/physics.mp4",
+       "in": 9.5
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "layout": "cta",
+     "text": "Which one\n*first?*",
+     "sub": "Tell me in the comments",
+     "t_click": "w:Subscribe",
+     "items": [
+      {
+       "src": "assets/tiltshift.mp4",
+       "in": 18
+      },
+      {
+       "src": "assets/manim.mp4",
+       "in": 9
+      },
+      {
+       "src": "assets/pixelfx.mp4",
+       "in": 11
+      },
+      {
+       "src": "assets/physics.mp4",
+       "in": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

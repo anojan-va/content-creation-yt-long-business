@@ -26,9 +26,15 @@ The method lives in `tutorial-studio/references/storytelling-playbook.md`; read 
    - Aim for ~140 words per minute; every section must last 10 s or more, so YouTube chapters work.
 5. **Check it.** Run the playbook's pre-voice checklist. Count the words per section, using `parse_script` from `tutorial-studio/tools/voice.py`. `grep` for "and then".
 6. **Show the user the script**, list every `[[…]]` placeholder, and wait for their decisions.
-7. **Voice lines (after approval).** Write `voice/chatterbox.txt` as `section_NN|text` lines of about 26 words or fewer, with `[narration]` on the first line.
-   - Spell out letters that must be read one by one ("I T", "B to B", "S P F").
-   - Generate the takes with `python ../../tools/tts_chatterbox.py voice/chatterbox.txt voice/chatterbox`, run from the project folder after `mkdir -p voice/chatterbox`. Use the "mev" voice and the turbo model, as configured in the tool.
-   - Join them with `tools/chatterbox_join.py` into a preview MP3 and send it to the user for approval before any edit work. The user may send back an enhanced version of the voice; use theirs with `voice.py --recorded`.
+7. **Voice lines (after approval): perform them, don't just split them.** The creator rejected a flat read, then chose this style ("sample A", Dec 2026):
+   - Write `voice/chatterbox.txt` as `section_NN|text|pause` lines. Each line is one thought of about 4–15 words; never chop the script into long even chunks.
+   - Put acting into the punctuation: "..." for hesitation or suspense, "?" and "!" where a tutor would lift their voice, and full stops that break the rhythm ("That's a big ask. For zero reason.").
+   - Set the `pause` (seconds of silence after the line) by beat: 0.3 between connected thoughts, 0.4–0.6 between sentences, 0.7–0.9 after a punchline or before an email is read out, and about 1.0 at the end of a section.
+   - Keep the words identical to `script.md` (the take check compares them). Spell out letters ("I T", "B to B", "S P F").
+   - Generate the takes from the project folder after `mkdir -p voice/chatterbox`:
+     `CB_MODEL=turbo CB_TEMP=0.8 CB_PAUSE=0.4 CB_MAXPAUSE=1.0 python3 ../../tools/tts_chatterbox.py voice/chatterbox.txt voice/chatterbox`
+     This uses the "mev" voice. The Standard model with `CB_EXAG`/`CB_CFG` was tested and not chosen.
+   - Join them at natural speed: `python3 ../../tools/chatterbox_join.py voice/chatterbox.txt voice/chatterbox voice/<slug>_voiceover.mp3 1.0` (tempo 1.0, no speed-up).
+   - Send the preview for approval before any edit work. The user may send back an enhanced version; use theirs with `voice.py --recorded`.
 
 Then hand off to `make-tutorial` (from step 4 of its pipeline) to build the video.

@@ -1,0 +1,31 @@
+{
+ "viewport": [
+  1920,
+  1080
+ ],
+ "steps": [
+  {
+   "goto": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+   "ms": 2500
+  },
+  {
+   "highlight": "text=The law makes no exception for business-to-business email.",
+   "ms": 2200
+  },
+  {
+   "hover": "text=Tell recipients where you\u2019re located.",
+   "ms": 900
+  },
+  {
+   "highlight": "text=Tell recipients where you\u2019re located.",
+   "ms": 2000
+  },
+  {
+   "highlight": "text=Tell recipients how to opt out of receiving future marketing email from you.",
+   "ms": 2600
+  },
+  {
+   "wait": 800
+  }
+ ]
+}

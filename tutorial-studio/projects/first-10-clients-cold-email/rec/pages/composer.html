@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.row{display:flex;align-items:center;border-bottom:1px solid #EEE7DA;padding:0 40px;height:84px;font-size:28px}
+.row label{width:130px;color:#9A9284;font-weight:500}
+.row input{flex:1;border:none;outline:none;font:500 30px Inter,sans-serif;background:transparent;color:#1B1B1F}
+textarea{width:100%;height:560px;border:none;outline:none;resize:none;padding:34px 40px;font:400 33px/1.55 Inter,sans-serif;background:transparent;color:#1B1B1F}
+.foot{position:absolute;bottom:0;left:0;right:0;height:96px;border-top:1px solid #EEE7DA;display:flex;align-items:center;justify-content:space-between;padding:0 40px;background:#FBF7EF}
+.count{font-size:22px;color:#9A9284}.tag{font-size:20px;font-weight:600;color:#7A6F5D;background:#F1ECE2;padding:8px 16px;border-radius:30px}
+</style></head><body>
+<div class="win"><div class="bar"><span class="dot" style="background:#F26A5E"></span><span class="dot" style="background:#F5BE4F"></span><span class="dot" style="background:#5FC454"></span>
+<span class="title" id="wt">New message</span><span style="flex:1"></span><span class="tag" id="tag">Plain text</span></div>
+<div class="row"><label>To</label><input id="to" value="Priya Shah"></div>
+<div class="row"><label>Subject</label><input id="subj"></div>
+<textarea id="body" spellcheck="false"></textarea>
+<div class="foot"><span class="count" id="cnt">0 words</span><button class="btn" id="send">Send</button></div></div>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('title'))document.getElementById('wt').textContent=q.get('title');
+if(q.get('tag'))document.getElementById('tag').textContent=q.get('tag');
+if(q.get('subj'))document.getElementById('subj').value=q.get('subj');
+if(q.get('to'))document.getElementById('to').value=q.get('to');
+const b=document.getElementById('body'),c=document.getElementById('cnt');
+const upd=()=>{const n=(b.value.trim().match(/\S+/g)||[]).length;c.textContent=n+' words'};
+b.addEventListener('input',upd);upd();
+</script></body></html>

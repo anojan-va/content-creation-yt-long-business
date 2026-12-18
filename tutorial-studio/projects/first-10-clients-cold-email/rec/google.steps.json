@@ -1,0 +1,19 @@
+{
+ "viewport": [
+  1920,
+  1080
+ ],
+ "steps": [
+  {
+   "goto": "https://support.google.com/mail/answer/81126?hl=en",
+   "ms": 2500
+  },
+  {
+   "highlight": "text=one-click unsubscribe",
+   "ms": 2600
+  },
+  {
+   "wait": 800
+  }
+ ]
+}

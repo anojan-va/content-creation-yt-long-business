@@ -1,0 +1,48 @@
+{
+ "viewport": [
+  1920,
+  1080
+ ],
+ "steps": [
+  {
+   "goto": "file:///home/user/content-creation-yt-long-business/tutorial-studio/projects/first-10-clients-cold-email/rec/pages/composer.html?title=New+message&tag=Plain+text&to=Priya+Shah",
+   "ms": 700
+  },
+  {
+   "move": [
+    900,
+    520
+   ],
+   "ms": 400
+  },
+  {
+   "click": "#subj"
+  },
+  {
+   "type": [
+    "#subj",
+    "backups at Riverside Dental"
+   ],
+   "delay": 45,
+   "after": 300
+  },
+  {
+   "click": "#body"
+  },
+  {
+   "type": [
+    "#body",
+    "Hi Priya,\n\nSaw you just opened the second clinic on King Street. Congratulations.\n\nTwo sites usually means patient files living in two places, and that's where backups quietly break.\n\nI run a small IT support company here in Leeds. Would a free 15-minute backup check be useful? You'd know by the end whether your files would survive a dead server.\n\nSam"
+   ],
+   "delay": 32,
+   "after": 900
+  },
+  {
+   "hover": "#send",
+   "ms": 600
+  },
+  {
+   "wait": 900
+  }
+ ]
+}

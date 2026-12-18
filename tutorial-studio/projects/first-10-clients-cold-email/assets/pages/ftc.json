@@ -1,0 +1,39 @@
+{
+ "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+ "width": 1440,
+ "height": 6000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "Tell recipients where you’re located.": [
+   [
+    342,
+    1299,
+    297,
+    20
+   ]
+  ],
+  "Tell recipients how to opt out of receiving future marketing email from you.": [
+   [
+    342,
+    1428,
+    611,
+    20
+   ]
+  ],
+  "The law makes no exception for business-to-business email.": [
+   [
+    660,
+    787,
+    435,
+    20
+   ],
+   [
+    310,
+    820,
+    47,
+    20
+   ]
+  ]
+ }
+}

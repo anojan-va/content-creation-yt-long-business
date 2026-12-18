@@ -1,0 +1,37 @@
+{
+ "viewport": [
+  1920,
+  1080
+ ],
+ "steps": [
+  {
+   "goto": "file:///home/user/content-creation-yt-long-business/tutorial-studio/projects/first-10-clients-cold-email/rec/pages/composer.html?title=Reply+%C2%B7+same+thread+%C2%B7+day+7&tag=Plain+text&to=Priya+Shah&subj=Re%3A+backups+at+Riverside+Dental",
+   "ms": 700
+  },
+  {
+   "move": [
+    900,
+    520
+   ],
+   "ms": 400
+  },
+  {
+   "click": "#body"
+  },
+  {
+   "type": [
+    "#body",
+    "Hi Priya,\n\nHere's what the check looks like, so you know it's not a sales call in disguise.\n\nFifteen minutes, one page, and the fixes are yours to keep, whether we work together or not.\n\nSam"
+   ],
+   "delay": 32,
+   "after": 900
+  },
+  {
+   "hover": "#send",
+   "ms": 600
+  },
+  {
+   "wait": 900
+  }
+ ]
+}

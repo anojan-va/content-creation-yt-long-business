@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.side{position:absolute;left:0;top:64px;bottom:0;width:300px;background:#FBF7EF;border-right:1px solid #EEE7DA;padding:30px 22px;font-size:26px}
+.side div{padding:16px 18px;border-radius:12px;display:flex;justify-content:space-between;color:#5C5548}
+.side .on{background:#EAF1FF;color:#1F4FB8;font-weight:600}
+.main{position:absolute;left:300px;right:0;top:64px;bottom:0}
+.top{height:90px;display:flex;align-items:center;justify-content:space-between;padding:0 36px;border-bottom:1px solid #EEE7DA;font-size:30px;font-weight:600}
+.empty{position:absolute;top:330px;width:100%;text-align:center;color:#A69E90;font-size:32px}
+.empty b{display:block;font-size:84px;margin-bottom:10px}
+.mail{display:none;margin:0;padding:30px 36px;border-bottom:1px solid #EEE7DA;background:#F4F8FF;font-size:28px;animation:drop .5s cubic-bezier(.2,1.3,.4,1)}
+.mail .f{font-weight:700;font-size:30px}.mail .s{font-weight:600;margin-top:6px}.mail .p{color:#6B6458;margin-top:6px}
+.badge{background:#1F6FEB;color:#fff;border-radius:20px;padding:2px 14px;font-size:22px}
+@keyframes drop{from{transform:translateY(-40px);opacity:0}to{transform:none;opacity:1}}
+</style></head><body>
+<div class="win"><div class="bar"><span class="dot" style="background:#F26A5E"></span><span class="dot" style="background:#F5BE4F"></span><span class="dot" style="background:#5FC454"></span><span class="title">Inbox</span></div>
+<div class="side"><div class="on">Inbox <span id="un"></span></div><div>Sent <span id="sent">40</span></div><div>Drafts</div><div>Archive</div></div>
+<div class="main"><div class="top">Inbox<button class="btn ghost" id="refresh">&#8635; Refresh</button></div>
+<div class="mail" id="m1"><div class="f">Priya Shah <span class="badge">New</span></div><div class="s">Re: backups at Riverside Dental</div><div class="p">Sure, what does the check involve?</div></div>
+<div class="empty" id="empty"><b>0</b>No new replies</div></div></div>
+<script>
+const q=new URLSearchParams(location.search);let n=0;
+document.getElementById('refresh').onclick=()=>{n++;const e=document.getElementById('empty');e.style.opacity=.3;setTimeout(()=>e.style.opacity=1,250);
+ if(q.get('reply')&&n>=+q.get('reply')){e.style.display='none';document.getElementById('m1').style.display='block';document.getElementById('un').innerHTML='<span class="badge">1</span>'}};
+</script></body></html>

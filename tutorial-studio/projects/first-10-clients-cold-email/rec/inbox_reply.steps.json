@@ -1,0 +1,1 @@
+{"viewport": [1920, 1080], "steps": [{"goto": "file:///home/user/content-creation-yt-long-business/tutorial-studio/projects/first-10-clients-cold-email/rec/pages/inbox.html?reply=1", "ms": 1200}, {"click": "#refresh"}, {"wait": 2200}, {"hover": "#m1", "ms": 700}, {"wait": 2000}]}

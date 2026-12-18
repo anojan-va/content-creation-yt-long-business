@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.win{left:90px;width:1740px}
+table{border-collapse:collapse;width:100%;font-size:24px}
+th{background:#F4EFE5;color:#6B6458;font-weight:600;text-align:left;padding:18px 16px;border-bottom:2px solid #E6DECF;border-right:1px solid #EEE7DA}
+td{padding:17px 16px;border-bottom:1px solid #EEE7DA;border-right:1px solid #F1EBDF;white-space:nowrap}
+td input{border:none;outline:none;font:500 24px Inter,sans-serif;width:100%;background:transparent;color:#1F4FB8}
+.ok{color:#178A4C;font-weight:700}.n{color:#A69E90;width:50px;text-align:center}
+th.hot{background:#FFF1C9;color:#8A5A00}
+.note{position:absolute;right:30px;top:14px;font-size:20px;font-weight:700;color:#8A5A00;background:#FFF1C9;padding:6px 14px;border-radius:20px}
+</style></head><body>
+<div class="win"><div class="bar"><span class="dot" style="background:#F26A5E"></span><span class="dot" style="background:#F5BE4F"></span><span class="dot" style="background:#5FC454"></span><span class="title">lead-list.sheet</span><span class="note">EXAMPLE DATA</span></div>
+<table><thead><tr><th class="n">#</th><th>Business</th><th>City</th><th>Owner / manager</th><th>Email</th><th>Verified</th><th class="hot">One specific detail</th></tr></thead><tbody id="tb"></tbody></table></div>
+<script>
+const rows=[["Riverside Dental","Leeds","Priya Shah","priya@riverside-dental.example","valid"],
+["Northgate Dental Care","Leeds","Tom Akers","tom@northgate-dental.example","valid"],
+["Kirkstall Smile Studio","Leeds","Hannah Lowe","hannah@kirkstallsmile.example","catch-all"],
+["Westpark Family Dentists","Bradford","Imran Qureshi","imran@westparkdentists.example","valid"],
+["Lister Lane Dental","Bradford","Claire Dunn","claire@listerlane.example","valid"],
+["Moorside Dental Practice","Leeds","Gareth Pole","gareth@moorside-dental.example","valid"],
+["Chapel Street Dentistry","Bradford","Aisha Khan","aisha@chapelst-dentistry.example","valid"]];
+document.getElementById('tb').innerHTML=rows.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="${r[4]=='valid'?'ok':''}">${r[4]=='valid'?'&#10003; valid':'? catch-all'}</td><td><input id="d${i}"></td></tr>`).join('');
+</script></body></html>

@@ -1,0 +1,1 @@
+{"viewport": [1920, 1080], "steps": [{"goto": "https://www.google.com/maps/search/dentists+in+Leeds/@53.8008,-1.5491,13z", "ms": 6000, "dismissPopups": true}, {"wait": 2500}, {"move": [260, 560], "ms": 800}, {"scroll": 420}, {"wait": 1600}, {"scroll": 420}, {"wait": 1600}, {"scroll": 420}, {"wait": 2000}]}

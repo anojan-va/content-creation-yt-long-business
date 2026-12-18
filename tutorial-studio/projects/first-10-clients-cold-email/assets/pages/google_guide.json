@@ -1,0 +1,45 @@
+{
+ "url": "https://support.google.com/mail/answer/81126?hl=en",
+ "width": 1440,
+ "height": 9000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "Messages that aren’t authenticated with these methods might be marked as spam or rejected with a 5.7.26 error.": [
+   [
+    370,
+    1384,
+    477,
+    20
+   ],
+   [
+    193,
+    1408,
+    341,
+    20
+   ]
+  ],
+  "Bulk senders: SPF, DKIM, and DMARC": [
+   [
+    209,
+    1064,
+    272,
+    20
+   ]
+  ],
+  "Important: If you send more than 5,000 message per day, your marketing and subscribed messages must support one-click unsubscribe.": [
+   [
+    193,
+    3422,
+    660,
+    20
+   ],
+   [
+    193,
+    3446,
+    346,
+    20
+   ]
+  ]
+ }
+}

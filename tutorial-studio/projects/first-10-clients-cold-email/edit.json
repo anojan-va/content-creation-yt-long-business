@@ -1,0 +1,76 @@
+{
+  "title": "How I'd Get My First 10 B2B Clients With Cold Email",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "mood": "hopeful",
+    "intensity": 0.35,
+    "volume_db": -26
+  },
+  "sfx": true,
+  "brand": {
+    "accent": "#FFD400",
+    "accent2": "#22C55E",
+    "channel": "YOUR CHANNEL"
+  },
+  "timeline": [
+    {
+      "section": "hook",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "title",
+          "text": "HOW I'D GET MY FIRST 10 B2B CLIENTS WITH COLD EMAIL",
+          "sub": "FREE METHOD"
+        }
+      ]
+    },
+    {
+      "section": "proof",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "Why this niche works"
+        }
+      ]
+    },
+    {
+      "section": "step1",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "Step 1"
+        }
+      ]
+    },
+    {
+      "section": "result",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "chapter",
+          "text": "The result"
+        }
+      ]
+    },
+    {
+      "section": "cta",
+      "visuals": [
+        {
+          "type": "card",
+          "style": "cta",
+          "text": "FREE SKILL IN THE DESCRIPTION",
+          "sub": "Subscribe for part 2"
+        }
+      ]
+    }
+  ]
+}

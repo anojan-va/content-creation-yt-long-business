@@ -23,6 +23,7 @@ Channel strategy, formats and topics: `docs/faceless-channel-plan.md` (this chan
 |---|---|
 | Finish the creator's own screen recording (cuts, zooms, blurs, callouts, captions, Shorts) | `/finish-screencast` (`screencast-studio/`) |
 | Channel-styled Remotion shots (TerminalRun, MarkerTitle, adapted shotcraft cards) | `motion/` (README there) |
+| Write / rewrite / review a script with the storytelling playbook | `.claude/skills/write-script/SKILL.md` |
 | Long-form 16:9 tutorial end to end (research → script → voice → edit → thumbnail → SEO) | `.claude/skills/make-tutorial/SKILL.md` |
 | "N GitHub repos that make Claude insane at X" listicle + showcase clips | `make-tutorial` + `tutorial-studio/showcase/README.md` |
 | Cinematic shots / product promo animations (Remotion shot cards) | `.claude/skills/video-shotcraft/SKILL.md` (catalog: `tutorial-studio/references/shotcraft-catalog.md`) |

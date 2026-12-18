@@ -8,6 +8,7 @@ This repo also carries the full production system of the sister channel (`anojan
 | Need | Use |
 |---|---|
 | Finish the creator's own screen + voice recording: cuts, zooms, blurs, callouts, captions, Shorts | `/finish-screencast` (`screencast-studio/`) |
+| Write, rewrite or review a script (storytelling: but/therefore, true micro-stories, last line first) + Chatterbox voice lines | `write-script` skill (`.claude/skills/write-script/`, method in `tutorial-studio/references/storytelling-playbook.md`) |
 | Scripted long-form tutorial / documentary end to end (research → script → voice → captures → motion scenes → render → thumbnail → SEO) | `make-tutorial` skill (`.claude/skills/make-tutorial/`, tools in `tutorial-studio/`) |
 | Full multi-agent episode (director plan, captures, QA gates, parts) | `AGENTS.md` + `.agents/skills/yt-channel-producer` |
 | **Any animation** (hook, title/end card, chapter transition, data reveal, how-it-works diagram, recap) | **video-shotcraft shot cards**: in `motion/` (channel style; insert with `/finish-screencast` `inserts`, see `screencast-studio/skills/finish-screencast/references/animations.md`) or via `tutorial-studio/tools/shot_render.mjs` inside a `make-tutorial` edit |

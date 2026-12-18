@@ -1,0 +1,57 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 60.84
+  },
+  {
+    "section": "layers",
+    "start": 60.84,
+    "dur": 44.73
+  },
+  {
+    "section": "rules",
+    "start": 105.57,
+    "dur": 54.95
+  },
+  {
+    "section": "starter",
+    "start": 160.52,
+    "dur": 87.39
+  },
+  {
+    "section": "interrupt",
+    "start": 247.91,
+    "dur": 11.81
+  },
+  {
+    "section": "signal",
+    "start": 259.72,
+    "dur": 77.61
+  },
+  {
+    "section": "agency",
+    "start": 337.33,
+    "dur": 77.41
+  },
+  {
+    "section": "autopilot",
+    "start": 414.74,
+    "dur": 59.49
+  },
+  {
+    "section": "missing",
+    "start": 474.23,
+    "dur": 53.83
+  },
+  {
+    "section": "recap",
+    "start": 528.06,
+    "dur": 38.98
+  },
+  {
+    "section": null,
+    "start": 567.04,
+    "dur": 10.0
+  }
+]

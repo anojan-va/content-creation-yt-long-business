@@ -160,7 +160,7 @@ S = {
  "email-1": [
   SC(0, [ENV(1, "The reason", "Day 1", 170, 330, t=0.1, rot=-5, w=380, h=460),
          T("One job:|give them a|*reason to reply.*", 700, 270, size=135, t="w:give", w=1150)], tr="zoomin"),
-  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("← about THEM (from your list)", 1370, 400, size=50, t=10.4, color=RED, anim="up", w=700),
+  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("← about THEM", 1380, 395, size=58, t=10.4, color=RED, anim="up", w=700),
                                            MARK(1100, 680, 440, 28, t=19.6), MARK(250, 732, 120, 28, t=19.9)]),
   SC("that's#2", [CNT(0, 61, 180, 150, t=0, size=230, d=0.9, suffix=" words"), H("(the limit: under 80)", 190, 400, size=80, t="w:under", anim="up"),
                   *[x for i, (lab, cue) in enumerate([("links", "links"), ("attachments", "attachments"), ("logo", "logo")])

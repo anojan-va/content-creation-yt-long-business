@@ -7,7 +7,7 @@ transparent paper overlays (marker strokes, notes) on top, plus one re-texted vi
 Every visual starts on a spoken word, and scene elements cue on words too ("w:word#n"), so they stay in sync.
 Channel rule: real screens only, Sam is a labelled illustration, no invented numbers.
 
-  python3 build_edit.py                      # -> edit.json + build/scenes.json
+  python3 build_edit.py                      # → edit.json + build/scenes.json
   CHROME_PATH=/opt/pw-browsers/chromium node render_scenes.cjs --jobs 4
   cd ../.. && python tools/compose.py --project projects/first-10-clients-cold-email
 """
@@ -77,7 +77,7 @@ def PIC(cue, src, ov=None, **v):          # a real page capture / screenshot
 # ------------------------------------------------------------------ FTC crops (real page capture, CSS px x2)
 ftc = Image.open("assets/pages/ftc.png")
 ftc.crop((220 * 2, 1130 * 2, (220 + 960) * 2, (1130 + 540) * 2)).save("assets/pages/ftc_rules.png")
-FX = lambda cx, cy: ((cx - 220) * 2, (cy - 1130) * 2)     # css -> crop px (= 1920x1080 frame px)
+FX = lambda cx, cy: ((cx - 220) * 2, (cy - 1130) * 2)     # css → crop px (= 1920x1080 frame px)
 
 ENVS5 = lambda t0=0.0, step=0.12, y=560, labels=("The reason", "The nudge", "The proof", "New door", "Close the loop"): [
     ENV(i + 1, labels[i], "Day " + str((1, 3, 7, 12, 18)[i]), 250 + i * 290, y + (0, 14, 0, 14, 0)[i], t=t0 + i * step, rot=(-7, -3, 1, 4, 8)[i])
@@ -86,7 +86,7 @@ ENVS5 = lambda t0=0.0, step=0.12, y=560, labels=("The reason", "The nudge", "The
 S = {
  "hook": [
   SC(0, [T("Five emails.|10 new *B2B clients.*", y=110, size=150, out="w:and#1"),
-         T("All I had:|a *laptop* +|*$150* a month.", y=110, size=130, t="w:all"),
+         T("All I had: a *laptop*|and *$150* a month.", y=110, size=130, t="w:all"),
          *ENVS5(0.25, 0.1)], push=0.05),
   SC("not", [T("~Not+a+funnel.~|~Not+ads.~", y=170, size=170, stt=None, dim=True),
              T("Five *plain* emails.", y=620, size=170, t="w:five#2")], tr="hblur"),
@@ -96,7 +96,7 @@ S = {
   REC("it's", "inbox_empty", ov=[CIRC(205, 228, 300, 72, t="w:40"),
                                   N("come on... just one.", 1260, 760, w=520, t="w:come", rot=-4, size=62)], **{"in": 0.3}),
   SC("nothing", [CNT(40, 40, 260, 230, t=0, size=200, suffix=" sent", d=0.1), CNT(0, 0, 260, 520, t=0.35, size=260, suffix=" replies", color=RED, d=0.1),
-                 STAMP("Nothing", 1180, 640, t=0.5, rot=-9, size=80)], push=0.06),
+                 STAMP("Nothing", 1150, 800, t=0.5, rot=-9, size=80)], push=0.06),
   SC("so#1", [T("So he decides:|cold email _doesn't_ work.", y=200, size=130),
               N("...back to waiting|for referrals", 1180, 640, w=540, t="w:waiting", tone="pink", rot=4)]),
   SC("but#1", [T("But Sam's problem|wasn't ~cold+email.~", y=160, size=140, out="w:he#2"),
@@ -106,14 +106,14 @@ S = {
   SC("so#2", [TAG("You're getting the whole sequence", y=130),
               *[x for i, (lab, cue) in enumerate([("The offer", "offer"), ("The list", "list"), ("All 5 emails, word for word", "word#1"), ("What to do when someone replies", "replies")])
                 for x in (CHECK(170, 230 + i * 175, t="w:" + cue, s=110), T(lab, 320, 235 + i * 175, size=100, t="w:" + cue, sync=False, stag=0.03))]]),
-  SC("stay", [*ENVS5(0, 0.05, y=520), STAMP("Most people skip this one", 980, 330, t="w:skip", rot=-5, size=52),
-              ARROW(1460, 420, [-10, 150], t="w:skip"),
+  SC("stay", [*ENVS5(0, 0.05, y=520), STAMP("Most people skip this one", 860, 330, t="w:skip", rot=-5, size=50),
+              ARROW(1400, 420, [60, 150], t="w:skip"),
               T("...quietly books the *most calls.*", y=900, size=96, t="w:quietly", sync=False, stag=0.05, x=170)]),
  ],
  "offer": [
   SC(0, [TAG("Step 1 · The offer", y=150, color=BLUE), T("Something worth|saying *yes* to.", y=230, size=170)], tr="zoomin"),
   SC("most", [N("Hi, could I get *30 minutes* of your time to tell you about *our services?*", 230, 230, w=1050, t=0.2, tone="white", rot=-2, size=74, anim="up"),
-              STAMP("Big ask", 1330, 300, t="w:big", rot=-8, size=72), STAMP("Zero reason", 1240, 560, t="w:zero", rot=6, size=72)]),
+              STAMP("Big ask", 1330, 300, t="w:big", rot=-8, size=72), STAMP("Zero reason", 1080, 580, t="w:zero", rot=6, size=72)]),
   SC("so", [T("So we *flip* it.", y=400, size=200, align="center", x=960, w=1700, wanim="pop")], push=0.08),
   SC("the#1", [TAG("A good offer is", y=150),
                N("small", 180, 330, w=440, t="w:small", rot=-4, size=96), N("specific", 720, 300, w=440, t="w:specific", tone="blue", rot=2, size=96),
@@ -128,7 +128,7 @@ S = {
                T("Would your files *survive*|if your server died|tomorrow?", y=240, size=135, t="w:whether")]),
   SC("see", [T("See the difference?", y=110, size=110),
              T("A sales call", 170, 420, size=120, t="w:sales", sync=False, w=760), CROSS(170, 600, t="w:sales", s=170),
-             T("An *answer* they want", 1000, 420, size=120, t="w:other", sync=False, w=820, mk="green"), CHECK(1000, 600, t="w:answer", s=170),
+             T("An *answer* they want", 1000, 420, size=100, t="w:other", sync=False, w=900, mk="green"), CHECK(1000, 640, t="w:answer", s=170),
              dict(k="rule", x=940, y=380, w=4, h=500, t=0.3, d=0.4, anim="fade", color="#B9B09E")]),
   SC("version", [TAG("Your version might be", y=150),
               N("a free quote review", 160, 330, w=500, t="w:quote", rot=-3, size=70), N("a 5-minute audit video", 710, 380, w=500, t="w:audit", tone="blue", rot=2, size=70),
@@ -138,9 +138,9 @@ S = {
  ],
  "list": [
   SC(0, [TAG("Step 2 · The list", y=150, color=BLUE), T("Who gets|this email?", y=230, size=170),
-         STAMP("Not everyone", 1120, 560, t="w:not", rot=-7, size=80)], tr="zoomin"),
+         STAMP("Not everyone", 1020, 600, t="w:not", rot=-7, size=80)], tr="zoomin"),
   SC("one#1", [T("One *niche.*|One *area.*", y=130, size=150),
-               N("dental practices|Leeds + Bradford", 1120, 170, w=560, t="w:dental", tone="blue", rot=3, size=70),
+               N("dental practices|Leeds & Bradford", 1120, 170, w=560, t="w:dental", tone="blue", rot=3, size=70),
                *[x for i, (lab, cue) in enumerate([("small teams", "small"), ("patient records they can't lose", "patient"), ("no IT person in the building", "usually")])
                  for x in (CHECK(170, 540 + i * 150, t="w:" + cue, s=100), H(lab, 310, 535 + i * 150, size=88, t="w:" + cue, anim="up", w=1300))]]),
   REC("here's", "maps", ov=[TAG("Google Maps · \u201cdentists in Leeds\u201d · real results", 640, 34, t=0.2, color=INK, size=22),
@@ -160,11 +160,11 @@ S = {
  "email-1": [
   SC(0, [ENV(1, "The reason", "Day 1", 170, 330, t=0.1, rot=-5, w=380, h=460),
          T("One job:|give them a|*reason to reply.*", 700, 270, size=135, t="w:give", w=1150)], tr="zoomin"),
-  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("<- about THEM (from your list)", 1150, 380, size=58, t=10.4, color=RED, anim="up", w=700),
+  REC("here", "email1", **{"in": 2.3}, ov=[MARK(248, 420, 880, 28, t=10.2), H("← about THEM (from your list)", 1150, 380, size=58, t=10.4, color=RED, anim="up", w=700),
                                            MARK(1075, 680, 445, 28, t=19.6), MARK(250, 732, 120, 28, t=19.9)]),
-  SC("that's#2", [CNT(0, 61, 180, 150, t=0, size=230, d=0.9, suffix=" words"), H("(the limit: under 80)", 1000, 260, size=80, t="w:under", anim="up"),
+  SC("that's#2", [CNT(0, 61, 180, 150, t=0, size=230, d=0.9, suffix=" words"), H("(the limit: under 80)", 190, 400, size=80, t="w:under", anim="up"),
                   *[x for i, (lab, cue) in enumerate([("links", "links"), ("attachments", "attachments"), ("logo", "logo")])
-                    for x in (CROSS(180 + i * 520, 560, t="w:" + cue, s=110), T(lab, 320 + i * 520, 565, size=90, t="w:" + cue, sync=False, w=380))],
+                    for x in (CROSS((180, 640, 1260)[i], 580, t="w:" + cue, s=110), T(lab, (320, 780, 1400)[i], 585, size=90, t="w:" + cue, sync=False, w=460))],
                   H("Reads like an email from a person. Because it is.", 180, 800, size=84, t="w:reads", anim="up", w=1600)]),
   SC("notice", [TAG("What's NOT in there", y=150, color=RED),
                 T("~\u201cI+hope+this+finds+you+well.\u201d~", y=240, size=110, t="w:hope", sync=False, stag=0.04, dim=True),
@@ -175,7 +175,7 @@ S = {
   SC(0, [T("Most people won't reply|to email one.", y=150, size=130),
          T("Not because they ~hated~ it.", y=520, size=110, t="w:not"),
          N("They're busy.|It slid down the inbox.", 1150, 700, w=600, t="w:busy", tone="blue", rot=3, size=62)]),
-  SC("therefore", [ENV(2, "The nudge", "Day 3", 170, 300, t=0.1, rot=-4, w=380, h=460), T("Day 3.|Same *thread.*", 700, 330, size=170, t="w:day", w=1100)], tr="zoomin"),
+  SC("therefore", [ENV(2, "The nudge", "Day 3", 170, 300, t=0.1, rot=-4, w=380, h=460), T("Day 3.|Same *thread.*", 700, 330, size=170, t="w:day", w=1100, sync=False, stag=0.25)], tr="zoomin"),
   REC("in#1", "email2", ov=[CIRC(325, 78, 330, 52, t=0.6), MARK(1030, 452, 595, 28, t="w:tested"),
                              N("one NEW piece of value", 1260, 740, w=520, t="w:far", rot=-3, size=60)]),
   SC("short", [N("Short.", 170, 200, w=380, t=0, rot=-4, size=100), N("One new piece of value.", 650, 220, w=600, t="w:piece", tone="green", rot=2, size=80),
@@ -190,27 +190,27 @@ S = {
   REC("hi#1", "email3", **{"in": 1.2}, ov=[MARK(830, 452, 740, 28, t="w:disguise")]),
   SC("if#1", [T("Got a real client result?", y=140, size=110),
               T("One sentence.|One *real* number.", y=330, size=150, t="w:sentence"),
-              STAMP("Never invent one", 1080, 760, t="w:never", rot=-6, size=70)]),
+              STAMP("Never invent one", 860, 760, t="w:never", rot=-6, size=70)]),
  ],
  "email-4": [
   SC(0, [*[ENV(i + 1, "", "Day " + str((1, 3, 7)[i]), 220 + i * 320, 480, t=0.05 * i, rot=(-5, 0, 5)[i]) for i in range(3)],
-         *[CHECK(400 + i * 320, 470, t=0.6 + 0.12 * i, s=90) for i in range(3)],
+         *[CHECK(300 + i * 320, 650, t=0.6 + 0.12 * i, s=100) for i in range(3)],
          T("Maybe it's not the ~offer.~", y=150, size=120, t="w:maybe#1"),
          N("Maybe Priya isn't|the right person", 1270, 520, w=520, t="w:priya", tone="pink", rot=4, size=66)]),
   SC("so", [ENV(4, "New door", "Day 12", 170, 300, t=0.1, rot=-4, w=380, h=460), T("Open a|*different door.*", 700, 330, size=170, t="w:opens", w=1150)], tr="zoomin"),
   REC("hi", "email4", ov=[MARK(440, 452, 760, 28, t="w:computers")]),
   SC("this#2", [STAMP("Gold", 760, 140, t=0, rot=-8, size=130, tone="green"),
               N("easy to answer", 170, 520, w=470, t="w:easy", rot=-4, size=76), N("not pushy", 730, 560, w=420, t="w:pushy", tone="blue", rot=2, size=76),
-              N("gets you a name + a warm intro", 1230, 520, w=540, t="w:name", tone="green", rot=-2, size=70)]),
+              N("gets you a name & a warm intro", 1230, 520, w=540, t="w:name", tone="green", rot=-2, size=70)]),
  ],
  "email-5": [
-  SC(0, [*ENVS5(0, 0.05, y=520), STAMP("I promised you this one", 960, 300, t="w:promised", rot=-5, size=54),
+  SC(0, [*ENVS5(0, 0.05, y=520), STAMP("I promised you this one", 900, 300, t="w:promised", rot=-5, size=54),
          T("The email most people *never send.*", y=900, size=96, t="w:email#1", x=170)]),
   SC("day", [ENV(5, "Close the loop", "Day 18", 170, 300, t=0.1, rot=-4, w=380, h=460), T("The|*close-the-loop.*", 700, 330, size=170, t=0, sync=False, stag=0.2, w=1150)], tr="zoomin"),
   REC("hi", "email5", ov=[MARK(250, 452, 430, 28, t="w:stop"), MARK(358, 604, 372, 28, t="w:stands")]),
   SC("why", [T("Why does it work?", y=140, size=110),
              T("It removes the *pressure.*", y=330, size=130, t="w:removes"),
-             N("\u201cthis is the last one\u201d|-> people finally answer", 1080, 640, w=640, t="w:something", tone="blue", rot=-3, size=62)]),
+             N("\u201cthis is the last one\u201d|→ people finally answer", 1080, 640, w=640, t="w:something", tone="blue", rot=-3, size=62)]),
   SC("sometimes#1", [N("\u201cYes, actually, let's do it.\u201d", 170, 170, w=760, t=0, tone="green", rot=-3, size=76, anim="left"),
                      N("\u201cNot now, try me in March.\u201d", 990, 380, w=760, t="w:sometimes#2", tone="white", rot=2, size=76, anim="right"),
                      T("Both are *wins.* Now you know.", y=780, size=120, t="w:both", mk="green")]),
@@ -229,7 +229,7 @@ S = {
   PIC("one#2", "assets/pages/ftc_rules.png", ov=[TAG("FTC · CAN-SPAM compliance guide (US)", 1330, 40, t=0.2, color=INK, size=22),
                                                MARK(*FX(342, 1299 - 4), 297 * 2, 34, t="w:address"), MARK(*FX(342, 1428 - 4), 611 * 2, 34, t="w:opt")]),
   SC("rules", [T("Rules differ by country.", y=200, size=130), T("*Check yours.*", y=400, size=150, t="w:check"),
-               H("who you are · your address · an easy opt-out = the honest minimum", 170, 760, size=72, t="w:honest", anim="up", w=1600)]),
+               H("who you are · your address · an easy opt-out = the honest minimum", 170, 760, size=58, t="w:honest", anim="up", w=1600)]),
  ],
  "replies": [
   REC(0, "inbox_reply", ov=[CIRC(1210, 300, 620, 170, t="w:sure"), STAMP("A reply!", 1380, 600, t="w:reply", rot=-8, size=70, tone="green")]),
@@ -247,9 +247,9 @@ S = {
                 T("Reply rate", 170, 300, size=140, t="w:reply", sync=False), CHECK(780, 280, t="w:reply", s=150),
                 T("~Open+rate~", 170, 560, size=140, t="w:open", sync=False, dim=True)]),
   SC("if#1", [TAG("Diagnosis", y=140, color=RED),
-              T("Nobody replies -> fix the *offer.*", y=250, size=105, t="w:if#1", sync=False, stag=0.04),
+              T("Nobody replies → fix the *offer.*", y=250, size=105, t="w:if#1", sync=False, stag=0.04),
               H("(not the subject line)", 1100, 390, size=72, t="w:not#2", color=RED, anim="up"),
-              T("Replies, no bookings -> fix your *speed.*", y=560, size=105, t="w:if#2", sync=False, stag=0.04, mk="blue")]),
+              T("Replies, no bookings → fix your *speed.*", y=560, size=105, t="w:if#2", sync=False, stag=0.04, mk="blue")]),
   SC("ten", [T("10 clients \u2260 one great email.", y=170, size=120),
              N("small, specific offer", 170, 480, w=480, t="w:small", rot=-4, size=70), N("the right list", 720, 520, w=420, t="w:right", tone="blue", rot=2, size=70),
              N("again & again", 1220, 480, w=440, t="w:again", tone="green", rot=-2, size=74)]),
@@ -260,7 +260,7 @@ S = {
          CHECK(170, 300, t="w:niche", s=90), T("One niche · Google Maps · *verified.*", 300, 305, size=90, t="w:niche", sync=False, w=1500),
          *[ENV(i + 1, ("Reason", "Nudge", "Proof", "Right person", "Close loop")[i], "Day " + str((1, 3, 7, 12, 18)[i]), 170 + i * 330, 520,
                t=f"w:email#{i + 1}", rot=(-4, 2, -2, 3, -3)[i], w=290, h=360) for i in range(5)]], tr="zoomin"),
-  SC("all", [T("All 5 templates", y=250, size=160), T("-> in the *description.*", y=450, size=140, t="w:description"),
+  SC("all", [T("All 5 templates", y=250, size=160), T("→ in the *description.*", y=450, size=140, t="w:description"),
              ARROW(960, 760, [0, 230], t="w:description"), H("copy them, make them yours", 1050, 800, size=76, t="w:copy", anim="up")]),
   SC("because", [T("Most cold emails don't fail|on email one.", y=180, size=120),
                  T("They fail because there was|never an *email two.*", y=520, size=120, t="w:they", mk="pink")]),
@@ -296,7 +296,7 @@ def rel(sid, s0, v):
 
 def sync_words(sid, s0, e):
     """time each displayed word to the spoken word it matches (in order), from the element's start"""
-    toks = [norm(re.sub(r"[*~_]", "", x).replace("+", " ")) for line in e["text"].split("|") for x in line.split(" ") if x]
+    toks = [norm(re.sub(r"[*~_]", "", x).split("+")[0]) for line in e["text"].split("|") for x in line.split(" ") if x]
     ws = [w for w in secs[sid]["words"] if w["s"] >= s0 + e["t"] - 0.35]
     out, j, last = [], 0, e["t"]
     for tk in toks:
@@ -329,6 +329,8 @@ for sid, vis in S.items():
         def resolve(els):
             cues = []
             for e in els:
+                if "text" in e:   # spaces inside *marker* / ~strike~ spans join the words of one span
+                    e["text"] = re.sub(r"([*~])([^*~|]+?)\1", lambda m: m.group(1) + m.group(2).replace(" ", "+") + m.group(1), e["text"])
                 for key in ("t", "out", "mt", "stt"):
                     if key in e and e[key] is not None:
                         e[key] = rel(sid, s0, e[key])

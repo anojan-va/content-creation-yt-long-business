@@ -1,69 +1,146 @@
-hook_01|[narration] These are the five emails I'd send if I needed ten new B to B clients, and all I had was a laptop and about a hundred and fifty dollars a month.
-hook_02|Not a funnel. Not ads. Five plain emails. Picture this. Sam runs a small I T support company.
-hook_03|It's Monday, he's sitting in his van, refreshing his inbox, thinking, come on, just one. Forty emails went out last week. Nothing.
-hook_04|So he decides cold email doesn't work, and goes back to waiting for referrals. But Sam's problem wasn't cold email.
-hook_05|He sent one email, it was about Sam, and nobody had a reason to reply.
-hook_06|The reason I'm telling you this is that this is exactly where most small businesses quit.
-hook_07|So you're getting the whole sequence: the offer, the list, all five emails word for word, and what to do the second someone replies.
-hook_08|And stay for the end, because the email most people skip is the one that quietly books the most calls.
-offer_01|Before we write a single word, we need something worth saying yes to.
-offer_02|Most cold emails ask a stranger for thirty minutes of their time, to hear about your services. That's a big ask, for zero reason.
-offer_03|So we flip it. The offer should be small, specific, and useful even if they never buy from you. Here's the formula I use.
-offer_04|A quick check, of one thing they care about, with a clear result at the end. For Sam's I T company, that's not "I T services".
-offer_05|It's this: a free fifteen minute backup check, and at the end, you'll know whether your client files would survive if your server died tomorrow.
-offer_06|See the difference? One is a sales call. The other is an answer they actually want.
-offer_07|Your version might be a free quote review, a five-minute audit video, or a teardown of their booking page.
-offer_08|Whatever it is, write it in one sentence before you do anything else. If you can't, no email sequence will save it.
-list_01|Now, who gets this email? Not everyone. One niche, in one area, where your offer obviously fits. For Sam, that's dental practices in two nearby cities.
-list_02|Small teams, patient records they can't lose, and usually no I T person in the building. Here's the cheapest way to build that list.
-list_03|Search the niche on Google Maps. Every result is a real business, with a website, a phone number, and reviews.
-list_04|You can copy them by hand at first, or use a Maps scraping tool once you need hundreds.
-list_05|Then for each business, find the owner or practice manager, find their email, and verify it, exactly like the Starter Stack video showed.
-list_06|And add one more column, the one most people skip. One specific detail about them.
-list_07|A recent review, a second location they just opened, a job ad they posted.
-list_08|That one detail is going to become the first line of your first email. Aim for a hundred to two hundred businesses to start.
-list_09|That's plenty to learn what works, without burning anything.
-email-1_01|Email one goes out on day one, and it has one job. Give them a reason to reply. Here it is. Subject: backups at Riverside Dental.
-email-1_02|Hi Priya, Saw you just opened the second clinic on King Street. Congratulations.
-email-1_03|Two sites usually means patient files living in two places, and that's where backups quietly break.
-email-1_04|I run a small I T support company here in Leeds. Would a free fifteen minute backup check be useful?
-email-1_05|You'd know by the end whether your files would survive a dead server. Sam. That's it. Under eighty words.
-email-1_06|No links, no attachments, no logo, so it reads like an email from a person, because it is. Notice what's not in there.
-email-1_07|No "I hope this finds you well." No paragraph about Sam's company. The first line is about them, and the ask is tiny.
-email-2_01|But most people won't reply to email one. Not because they hated it. Because they're busy, and it slid down the inbox.
-email-2_02|Therefore, email two goes out on day three, in the same thread, so they see the first one again. Hi Priya, just bumping this up.
-email-2_03|Most clinics we check have a backup running. Far fewer have ever tested restoring one. Happy to do the check whenever suits. Short.
-email-2_04|One new piece of value. And no guilt trip, ever. No "just following up again", no "did you see my last email".
-email-3_01|Email three, day seven, is where you show them, instead of telling them. For Sam, that's a one-page sample of what the backup check looks like.
-email-3_02|A simple checklist. Three green ticks, one red cross, and a plain-English fix underneath.
-email-3_03|Hi Priya, Here's what the check looks like, so you know it's not a sales call in disguise.
-email-3_04|Fifteen minutes, one page, and the fixes are yours to keep, whether we work together or not.
-email-3_05|If you've got a real client result, this is the place for it. One sentence, one real number. Never invent one.
-email-3_06|A made-up case study is the fastest way to lose a client you haven't even met.
-email-4_01|By now, they've seen three emails. But maybe the problem isn't the offer. Maybe Priya just isn't the person who deals with this.
-email-4_02|So email four, day twelve, opens a different door. Hi Priya, Quick one. Is there someone else at Riverside who looks after the computers and backups?
-email-4_03|Happy to send them the details instead. This email is gold.
-email-4_04|It's easy to answer, it isn't pushy, and it often gets you a name, and a warm introduction, from inside the business.
-email-5_01|And this is the one I promised you at the start. The email most people never send. Day eighteen. The close-the-loop.
-email-5_02|Hi Priya, I'll stop emailing about this.
-email-5_03|If backups ever become a headache, especially with the second clinic, just reply to this and the free check still stands. All the best, Sam.
-email-5_04|Why does it work? Because it removes the pressure. And something about "this is the last one" makes people finally answer.
-email-5_05|Sometimes it's "yes, actually, let's do it". Sometimes it's "not now, try me in March". And both of those are wins, because now you know.
-send_01|Now, how do you actually send this? With the Starter Stack from my last video.
-send_02|Separate domains, warmed-up inboxes, and twenty to thirty emails per inbox per day.
-send_03|Load the five emails as one sequence, with those gaps: day one, three, seven, twelve, eighteen. Plain text, and stop the sequence the moment someone replies.
-send_04|One more thing. Put who you are, your business address, and a simple way to opt out in every email.
-send_05|The rules differ by country, so check yours, but that's the honest minimum everywhere.
-replies_01|And then it happens. A reply.
-replies_02|"Sure, what does the check involve?" This is the moment where most people lose the client they just spent three weeks earning.
-replies_03|Because they answer the next day. Answer in minutes, not hours. Reply with two time slots, not a booking link and a paragraph.
-replies_04|And if they gave you a phone number, call. Email opened the door. You walk through it.
-results_01|I'm running this exact sequence right now, on a real list, and I'll show you the real numbers, good or bad, in a follow-up video.
-results_02|Here's how I'd judge it in the meantime. Look at reply rate, not open rate. If almost nobody replies, fix the offer, not the subject line.
-results_03|If people reply but don't book, fix how fast you answer. Ten clients doesn't come from one great email.
-results_04|It comes from a small, specific offer, sent to the right list, again and again, until you find what lands.
-recap_01|So here's the whole system. One small, useful offer. One niche, from Google Maps, verified. Email one gives the reason. Email two nudges.
-recap_02|Email three shows the proof. Email four finds the right person. And email five closes the loop.
-recap_03|All five templates are in the description, so copy them and make them yours. Because most cold emails don't fail on email one.
-recap_04|They fail because there was never an email two. Nobody remembers the stranger who emailed once.
-recap_05|They remember the one who kept showing up with something useful.
+hook_01|These are the five emails I'd send if I needed ten new B to B clients...|0.25
+hook_02|and all I had was a laptop, and about a hundred and fifty dollars a month.|0.6
+hook_03|Not a funnel. Not ads.|0.35
+hook_04|Five plain emails.|0.9
+hook_05|Picture this.|0.5
+hook_06|Sam runs a small I T support company.|0.4
+hook_07|It's Monday... he's sitting in his van, refreshing his inbox...|0.3
+hook_08|thinking... come on. Just one.|0.6
+hook_09|Forty emails went out last week.|0.5
+hook_10|Nothing.|1.0
+hook_11|So he decides cold email doesn't work... and goes back to waiting for referrals.|0.7
+hook_12|But Sam's problem wasn't cold email.|0.4
+hook_13|He sent one email. It was about Sam. And nobody had a reason to reply.|0.8
+hook_14|The reason I'm telling you this... is that this is exactly where most small businesses quit.|0.7
+hook_15|So you're getting the whole sequence. The offer, the list, all five emails, word for word...|0.3
+hook_16|and what to do the second someone replies.|0.6
+hook_17|And stay for the end. Because the email most people skip...|0.3
+hook_18|is the one that quietly books the most calls.|1.0
+offer_01|Before we write a single word, we need something worth saying yes to.|0.6
+offer_02|Most cold emails ask a stranger for thirty minutes of their time... to hear about your services.|0.5
+offer_03|That's a big ask. For zero reason.|0.7
+offer_04|So we flip it.|0.5
+offer_05|The offer should be small, specific, and useful... even if they never buy from you.|0.6
+offer_06|Here's the formula I use.|0.4
+offer_07|A quick check, of one thing they care about, with a clear result at the end.|0.7
+offer_08|For Sam's I T company, that's not "I T services."|0.5
+offer_09|It's this. A free fifteen minute backup check...|0.3
+offer_10|and at the end, you'll know whether your client files would survive if your server died tomorrow.|0.7
+offer_11|See the difference?|0.6
+offer_12|One is a sales call.|0.3
+offer_13|The other is an answer they actually want.|0.8
+offer_14|Your version might be a free quote review, a five minute audit video, or a teardown of their booking page.|0.6
+offer_15|Whatever it is, write it in one sentence before you do anything else.|0.4
+offer_16|If you can't... no email sequence will save it.|1.0
+list_01|Now. Who gets this email?|0.4
+list_02|Not everyone.|0.5
+list_03|One niche, in one area, where your offer obviously fits.|0.5
+list_04|For Sam, that's dental practices in two nearby cities.|0.4
+list_05|Small teams, patient records they can't lose, and usually no I T person in the building.|0.7
+list_06|Here's the cheapest way to build that list.|0.4
+list_07|Search the niche on Google Maps.|0.4
+list_08|Every result is a real business. With a website, a phone number, and reviews.|0.5
+list_09|You can copy them by hand at first, or use a Maps scraping tool once you need hundreds.|0.6
+list_10|Then for each business, find the owner or practice manager, find their email...|0.3
+list_11|and verify it, exactly like the Starter Stack video showed.|0.6
+list_12|And add one more column. The one most people skip.|0.5
+list_13|One specific detail about them.|0.5
+list_14|A recent review. A second location they just opened. A job ad they posted.|0.6
+list_15|That one detail is going to become the first line of your first email.|0.7
+list_16|Aim for a hundred to two hundred businesses to start.|0.4
+list_17|That's plenty to learn what works, without burning anything.|1.0
+email-1_01|Email one goes out on day one. And it has one job.|0.4
+email-1_02|Give them a reason to reply.|0.6
+email-1_03|Here it is.|0.7
+email-1_04|Subject... backups at Riverside Dental.|0.6
+email-1_05|Hi Priya. Saw you just opened the second clinic on King Street. Congratulations!|0.5
+email-1_06|Two sites usually means patient files living in two places... and that's where backups quietly break.|0.5
+email-1_07|I run a small I T support company here in Leeds.|0.4
+email-1_08|Would a free fifteen minute backup check be useful?|0.3
+email-1_09|You'd know by the end whether your files would survive a dead server. Sam.|0.9
+email-1_10|That's it.|0.4
+email-1_11|Under eighty words.|0.4
+email-1_12|No links, no attachments, no logo... so it reads like an email from a person. Because it is.|0.7
+email-1_13|Notice what's not in there.|0.4
+email-1_14|No "I hope this finds you well."|0.4
+email-1_15|No paragraph about Sam's company.|0.5
+email-1_16|The first line is about them. And the ask is tiny.|1.0
+email-2_01|But most people won't reply to email one.|0.5
+email-2_02|Not because they hated it.|0.3
+email-2_03|Because they're busy, and it slid down the inbox.|0.6
+email-2_04|Therefore, email two goes out on day three. In the same thread, so they see the first one again.|0.7
+email-2_05|Hi Priya, just bumping this up.|0.4
+email-2_06|Most clinics we check have a backup running. Far fewer have ever tested restoring one.|0.4
+email-2_07|Happy to do the check whenever suits.|0.8
+email-2_08|Short. One new piece of value.|0.5
+email-2_09|And no guilt trip. Ever.|0.5
+email-2_10|No "just following up again." No "did you see my last email?"|1.0
+email-3_01|Email three, day seven, is where you show them... instead of telling them.|0.6
+email-3_02|For Sam, that's a one page sample of what the backup check looks like.|0.4
+email-3_03|A simple checklist. Three green ticks, one red cross, and a plain English fix underneath.|0.7
+email-3_04|Hi Priya. Here's what the check looks like, so you know it's not a sales call in disguise.|0.4
+email-3_05|Fifteen minutes, one page, and the fixes are yours to keep... whether we work together or not.|0.8
+email-3_06|If you've got a real client result, this is the place for it.|0.4
+email-3_07|One sentence. One real number.|0.5
+email-3_08|Never invent one.|0.5
+email-3_09|A made-up case study is the fastest way to lose a client you haven't even met.|1.0
+email-4_01|By now, they've seen three emails.|0.5
+email-4_02|But maybe the problem isn't the offer.|0.4
+email-4_03|Maybe Priya just isn't the person who deals with this.|0.6
+email-4_04|So email four, day twelve, opens a different door.|0.6
+email-4_05|Hi Priya. Quick one.|0.3
+email-4_06|Is there someone else at Riverside who looks after the computers and backups?|0.3
+email-4_07|Happy to send them the details instead.|0.8
+email-4_08|This email is gold.|0.5
+email-4_09|It's easy to answer, it isn't pushy...|0.3
+email-4_10|and it often gets you a name, and a warm introduction, from inside the business.|1.0
+email-5_01|And this... is the one I promised you at the start.|0.5
+email-5_02|The email most people never send.|0.5
+email-5_03|Day eighteen. The close the loop.|0.7
+email-5_04|Hi Priya. I'll stop emailing about this.|0.4
+email-5_05|If backups ever become a headache, especially with the second clinic, just reply to this...|0.3
+email-5_06|and the free check still stands. All the best, Sam.|0.8
+email-5_07|Why does it work?|0.5
+email-5_08|Because it removes the pressure.|0.4
+email-5_09|And something about "this is the last one"... makes people finally answer.|0.6
+email-5_10|Sometimes it's "yes, actually, let's do it!"|0.4
+email-5_11|Sometimes it's "not now, try me in March."|0.5
+email-5_12|And both of those are wins. Because now you know.|1.0
+send_01|Now. How do you actually send this?|0.4
+send_02|With the Starter Stack from my last video.|0.4
+send_03|Separate domains, warmed-up inboxes, and twenty to thirty emails per inbox per day.|0.6
+send_04|Load the five emails as one sequence, with those gaps...|0.3
+send_05|day one, three, seven, twelve, eighteen.|0.5
+send_06|Plain text. And stop the sequence the moment someone replies.|0.7
+send_07|One more thing.|0.4
+send_08|Put who you are, your business address, and a simple way to opt out, in every email.|0.5
+send_09|The rules differ by country, so check yours. But that's the honest minimum everywhere.|1.0
+replies_01|And then it happens.|0.5
+replies_02|A reply!|0.4
+replies_03|"Sure, what does the check involve?"|0.7
+replies_04|This is the moment where most people lose the client they just spent three weeks earning.|0.4
+replies_05|Because they answer the next day.|0.7
+replies_06|Answer in minutes, not hours.|0.4
+replies_07|Reply with two time slots. Not a booking link and a paragraph.|0.5
+replies_08|And if they gave you a phone number... call.|0.7
+replies_09|Email opened the door.|0.4
+replies_10|You walk through it.|1.0
+results_01|I'm running this exact sequence right now, on a real list...|0.3
+results_02|and I'll show you the real numbers, good or bad, in a follow-up video.|0.6
+results_03|Here's how I'd judge it in the meantime.|0.4
+results_04|Look at reply rate. Not open rate.|0.5
+results_05|If almost nobody replies, fix the offer. Not the subject line.|0.4
+results_06|If people reply but don't book, fix how fast you answer.|0.7
+results_07|Ten clients doesn't come from one great email.|0.5
+results_08|It comes from a small, specific offer, sent to the right list... again and again, until you find what lands.|1.0
+recap_01|So here's the whole system.|0.5
+recap_02|One small, useful offer.|0.4
+recap_03|One niche, from Google Maps, verified.|0.5
+recap_04|Email one gives the reason. Email two nudges.|0.4
+recap_05|Email three shows the proof. Email four finds the right person.|0.4
+recap_06|And email five... closes the loop.|0.7
+recap_07|All five templates are in the description. So copy them, and make them yours.|0.7
+recap_08|Because most cold emails don't fail on email one.|0.4
+recap_09|They fail because there was never an email two.|0.9
+recap_10|Nobody remembers the stranger who emailed once.|0.6
+recap_11|They remember the one who kept showing up... with something useful.|0.3

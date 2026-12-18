@@ -1,5 +1,8 @@
 # Chatterbox TTS (Modal) voiceover: one take per "id|text" line, re-generated until Whisper matches the script.
 # Usage: python tools/tts_chatterbox.py <script.txt> <outdir> [id1,id2]   (key injected by the proxy for the Chatterbox host)
+# Lines: "id|text" or "id|text|pause" (pause = seconds of silence after the line, used by chatterbox_join.py).
+# Delivery (env vars): CB_MODEL turbo|standard, CB_TEMP, CB_EXAG (exaggeration, standard model), CB_CFG (cfg_weight,
+# lower = slower and more expressive), CB_PAUSE (in-line sentence pause), CB_MAXPAUSE (longest pause kept inside a take).
 # generate each chunk until its transcript matches the script (no repeats/misreads); keeps best attempt
 import json, sys, subprocess, pathlib, re, difflib
 from faster_whisper import WhisperModel
@@ -31,7 +34,7 @@ def norm(t):
     s = " " + " ".join(say(x) for x in w).replace("a hundred", "one hundred") + " "
     return s.replace(" i t ", " it ").split()  # "I T" in the TTS text is said as "IT"
 def clean(path):
-    """Silence breath/sigh noise in pauses between words (house rule: no sighs); cap long pauses at 0.6 s."""
+    """Silence breath/sigh noise in pauses between words (house rule: no sighs); cap long pauses at CB_MAXPAUSE (0.6 s)."""
     import soundfile as sf, numpy as np
     a, sr = sf.read(str(path)); a = a if a.ndim == 1 else a.mean(1)
     ws = [w for s in m.transcribe(str(path), word_timestamps=True)[0] for w in s.words]
@@ -41,19 +44,26 @@ def clean(path):
         if j - i > int(.2 * sr) and np.sqrt(np.mean(a[i:j] ** 2)) / sp > 0.25:
             fd = int(.02 * sr); a[i - fd:i] *= np.linspace(1, 0, fd); a[j:j + fd] *= np.linspace(0, 1, fd); a[i:j] = 0
             print(f"  cleaned pause after '{x.word.strip()}'", flush=True)
-        if j - i > int(.6 * sr): cuts.append((i + int(.6 * sr), j))
+        if j - i > int(MAXP * sr): cuts.append((i + int(MAXP * sr), j))
     for i, j in reversed(cuts):
         if not np.any(np.abs(a[i:j]) > 0.02): a = np.concatenate([a[:i], a[j:]])
     sf.write(str(path), a, sr)
 
+import os
+MAXP = float(os.environ.get("CB_MAXPAUSE", "0.6"))
+CFG = {"voice": "mev", "model": os.environ.get("CB_MODEL", "turbo"), "temperature": float(os.environ.get("CB_TEMP", "0.7")),
+       "pause": float(os.environ.get("CB_PAUSE", "0.3"))}
+if "CB_EXAG" in os.environ: CFG["exaggeration"] = float(os.environ["CB_EXAG"])
+if "CB_CFG" in os.environ: CFG["cfg_weight"] = float(os.environ["CB_CFG"])
 for line in open(src):
     if "|" not in line: continue
     sid, text = line.rstrip("\n").split("|", 1)
+    text = text.split("|")[0]
     text = re.sub(r"\s*\[(sigh|groan|crying|sniff)\]", "", text)  # house rule: never sigh-type tags
     if only and sid not in only: continue
     want = norm(text); best = (-1, None)
     for k in range(4):
-        req = outdir / f"{sid}.json"; req.write_text(json.dumps({"text": text, "voice": "mev", "model": "turbo", "temperature": 0.7, "pause": 0.3}))
+        req = outdir / f"{sid}.json"; req.write_text(json.dumps({"text": text, **CFG}))
         tmp = outdir / f"{sid}.try{k}.wav"
         r = subprocess.run(["curl", "-sS", "-f", "-X", "POST", URL, "-H", "Content-Type: application/json", "-H", "x-api-key: proxy-injected",
                             "--max-time", "900", "-o", str(tmp), "--data-binary", f"@{req}"], capture_output=True, text=True)

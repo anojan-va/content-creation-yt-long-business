@@ -1,0 +1,95 @@
+RAISE YOUR PRICES: voiceover text for ElevenLabs
+Paste one section per generation (keeps each under the character limit). Same settings as your money1 file:
+stability 50, similarity 75. Export each as MP3 named after the section (01_hook.mp3 ...), or one full MP3.
+Line breaks = a short beat. A blank line inside a section = a longer pause.
+
+===== 01_hook  (Hook) =====
+You're busier than you've ever been. The diary's full. The phone doesn't stop. And somehow... there's less left at the end of the month than there was three years ago.
+
+Your suppliers put their prices up. Your rent. Your fuel. Your insurance. Everyone raised their prices on you. Except you.
+
+Because every time you think about it, there's that voice in your head. They'll leave. They'll go with someone cheaper. So you swallow it. Another year.
+
+Here's what that voice never tells you. Raise your prices by ten percent, and you can lose one customer in every eleven... and still take home the same money.
+
+Picture this. A painter and decorator, nine o'clock on a Sunday night, finishing a quote at the kitchen table. The job's worth two thousand four hundred. He types it. He looks at it. And he deletes it... and types two thousand. He's done that on every quote for five years.
+
+The reason I'm telling you this... is that most small businesses don't lose money to competitors. They lose it at the kitchen table.
+
+So let's look at what really happens when businesses raise their prices. One that put prices up two hundred and fifty percent... and grew overnight. One that lost nearly half its regulars. And one company that refuses to raise one single price... no matter what it costs them. And stay to the end. Because whether your customers stay or leave... mostly comes down to one sentence in the announcement.
+
+[1383 characters]
+
+===== 02_maths  (The maths nobody does) =====
+Let's do the maths first. Because fear is bad at maths. Say you've got a hundred customers, paying a hundred pounds each. That's ten thousand. Put the price up ten percent. Now you only need ninety-one of them to stay... to make the same ten thousand. That's the one in eleven. But that's just revenue. Your profit is where it gets interesting. Say each job costs you sixty pounds to deliver, so you keep forty. At a hundred and ten... you keep fifty. Now you could lose one customer in five... and still make the same profit. With fewer jobs, fewer hours, and fewer headaches.
+
+Now flip it. Give a ten percent discount, and you keep thirty pounds a job. To stand still, you need a third more customers. A third! Just to stay where you were.
+
+And this isn't only small business maths. McKinsey looked at big companies and found that a one percent price rise, with the same sales... lifted operating profit by about eight percent. Nothing else you can change comes close. So why don't more of us do it?
+
+[978 characters]
+
+===== 03_fear  (Why it feels so dangerous) =====
+Because customers really do judge prices. Not just with their wallet. Morally.
+
+In nineteen eighty-six, Daniel Kahneman and two colleagues rang people up... and asked them a simple question. A hardware store sells snow shovels for fifteen dollars. The morning after a big snowstorm, it raises the price to twenty. Is that fair? Eighty-two percent said... unfair.
+
+That's the fear you're feeling, and it's real. But the same study found something most owners never hear. When a business raised its price because its own costs went up... people said that was fair. Same price rise. Different reason. Completely different reaction.
+
+So the question isn't really... can I raise my prices? It's... can I explain why?
+
+[691 characters]
+
+===== 04_baremetrics  (The one that worked) =====
+Here's a company that did it. Then wrote down everything they got wrong. Baremetrics is a small software company. For eight years, they never raised their price. Not once. In twenty twenty-two, they put it up by two hundred and fifty percent. And their general manager wrote... "Practically overnight, our M R R increased by over eighty-six percent." That's monthly revenue, almost doubled, in one move. But here's the part I actually find useful. The announcement email took about five minutes to read. It didn't even include the new prices. So when the bills arrived, the angriest customers weren't angry about the price. They believed nobody had told them. He ended up on about a hundred calls with customers... over three months. And his lesson, in his own words, was this. "It's not what you did... it's how you did it."
+
+The reason I'm telling you this is that the price was never the problem. The surprise was. A short, clear message, with the new number in it... would have saved him most of those calls.
+
+[992 characters]
+
+===== 05_bushwick  (The one that got hurt) =====
+But it doesn't always end like that. In twenty twenty-two, the Associated Press spoke to Kymme Williams-Davis... who runs Bushwick Grind, a small café in Brooklyn. Milk, coffee, cups... everything had gone up. So she raised her prices. And she lost nearly half of her regular customers.
+
+Listen to how she described her spot. Sandwiched between a McDonald's and a corner shop that both sell coffee for a dollar... and hers is three. One of her regulars simply bought himself a coffee maker.
+
+I want to be careful here, because she did nothing wrong. Her costs went up, and she passed them on. But her story shows the real risk. When a customer can't see the difference between you and the cheaper option next door... a price rise just hands them the excuse. Therefore, before you raise anything, ask one honest question. What do people get from me... that they can't get from the dollar coffee? If the answer is clear, say it out loud, every time. If it isn't... fix that first.
+
+[958 characters]
+
+===== 06_netflix  (Even the giants get it wrong) =====
+And this happens at every size. In twenty eleven, Netflix raised the price for people who wanted DVDs and streaming together... by up to sixty percent. All in one go. Customers were furious. They lost eight hundred thousand U S subscribers in a single quarter. The boss apologised... then announced a confusing plan to split the company in two, which made people angrier. They dropped the split. But they kept the price. And within a year, they had more U S subscribers than before the rise.
+
+So what's the lesson? Not "never raise prices". It's this. A big jump, with a confusing change on top, makes the backlash loud. But if what you sell is genuinely worth it, the backlash is usually loud... and short.
+
+[690 characters]
+
+===== 07_costco  (The price you never touch) =====
+Now here's the opposite story, and I love it. Costco's hot dog and drink has cost one dollar fifty since the mid-eighties. Years ago, the next boss went to the founder, Jim Sinegal, and said... we're losing money on this hot dog, we have to raise it. Sinegal's answer is now famous. "If you raise the effing hot dog, I will kill you. Figure it out."
+
+Why would a company protect a price it loses money on? Because that hot dog isn't a product. It's a promise. Every member who buys one thinks... these people aren't trying to rip me off. Then they walk in and do the rest of their shopping.
+
+The reason I'm telling you this is that you probably have a hot dog too. The callout fee you never charge. The free quote. The price your oldest customers brag about. Find it, and protect it. Then raise everything else.
+
+[793 characters]
+
+===== 08_how  (Who leaves, who stays, and what to say) =====
+So who actually leaves when you raise your prices? Mostly, the people who chose you because you were the cheapest. And here's the uncomfortable truth. Someone will always be cheaper. Those customers were going to leave the day that someone turned up.
+
+Who stays? The people who came for you. Your reliability, your work, the fact that you answer the phone.
+
+So here's what I'd actually do. Straight answers. Pick a real number, like ten percent... not a nervous two. Start with new customers and new quotes, where nobody has an old price in their head. Give existing customers at least thirty days' notice, and longer for annual contracts. Keep the message short. The reason, the new price, the date, and what stays the same. Something like this.
+
+"Our materials and wages have gone up... so from the first of March our day rate goes from two hundred and twenty to two hundred and forty. Everything else stays exactly the same... and anything already booked stays at today's price."
+
+That's it. No three paragraphs of apology. And for your best customers, don't send an email. Pick up the phone.
+
+[1068 characters]
+
+===== 09_recap  (Recap) =====
+So here's what actually happens when small businesses raise their prices. The maths gives you far more room than your fear does. Customers forgive a price rise. They don't forgive a surprise. And they don't forgive a business that looks exactly like the cheaper one next door.
+
+So remember the decorator at the kitchen table... deleting the right number. Don't be him.
+
+Raise the price. Keep the hot dog. And tell them why.
+
+[412 characters]

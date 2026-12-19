@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- A/B thumbnails, same paper look as the video. Real frames from rec/ only (f_*.png, extracted by make_thumbs.cjs).
+     ?v=a : "THE 5 EMAILS → 10 CLIENTS" + the real email-1 composer frame
+     ?v=b : "0 REPLIES" inbox vs the reply inbox, "MOST QUIT AT EMAIL 1" -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Hand;src:url(../rec/pages/fonts/caveat-latin-700-normal.woff2)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden}
+body{background:radial-gradient(ellipse 70% 70% at 35% 30%,#FFFBF2,#EBE2D0 75%,#DDD2BC);font-family:Inter;position:relative}
+.g{position:absolute;inset:0;opacity:.3;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .32  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.h{position:absolute;font-weight:900;color:#141310;letter-spacing:-.035em;line-height:.92;text-transform:uppercase}
+.mk{position:relative;z-index:0;white-space:nowrap}
+.mk::before{content:"";position:absolute;left:-.06em;right:-.06em;bottom:.02em;height:.48em;background:#FFD43B;z-index:-1;border-radius:.06em .2em .1em .16em;transform:rotate(-1deg)}
+.mk.red::before{background:#FF8A9A}.mk.green::before{background:#8EE3A0}
+.shot{position:absolute;border-radius:14px;box-shadow:0 30px 60px rgba(40,30,10,.35),0 3px 8px rgba(0,0,0,.15);overflow:hidden;background:#fff}
+.shot img{display:block;width:100%}
+.stamp{position:absolute;border:7px solid #D7263D;color:#D7263D;font-weight:900;letter-spacing:.05em;padding:6px 20px;border-radius:12px;text-transform:uppercase;background:rgba(255,250,240,.85)}
+.stamp.green{border-color:#1E8E3E;color:#1E8E3E}
+.note{position:absolute;background:#FFE680;font-family:Hand;color:#141310;padding:16px 24px;box-shadow:0 14px 26px rgba(60,40,0,.25)}
+.hl{position:absolute;background:rgba(255,212,59,.6);mix-blend-mode:multiply}
+svg{position:absolute;overflow:visible}
+</style></head><body><div class="g"></div><div id="root"></div>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'a';
+const R=document.getElementById('root');
+if(v==='a'){R.innerHTML=`
+ <div class="shot" style="left:640px;top:70px;width:700px;transform:rotate(3deg)"><img src="f_email1.png">
+   <div class="hl" style="left:14px;top:176px;width:412px;height:15px"></div><div class="hl" style="left:406px;top:296px;width:205px;height:15px"></div></div>
+ <div class="h" style="left:56px;top:70px;font-size:122px">THE <span class="mk">5</span><br>EMAILS</div>
+ <div class="h" style="left:60px;top:330px;font-size:44px;font-weight:800;letter-spacing:-.01em;color:#4a4537">I'd send to get</div>
+ <div class="h" style="left:56px;top:390px;font-size:150px"><span class="mk">10</span> B2B</div>
+ <div class="h" style="left:56px;top:530px;font-size:150px">CLIENTS</div>
+ <div class="stamp" style="left:880px;top:560px;font-size:46px;transform:rotate(-7deg)">Copy these</div>`}
+else{R.innerHTML=`
+ <div class="shot" style="left:40px;top:272px;width:600px;transform:rotate(-3deg)"><img src="f_empty.png"></div>
+ <div class="shot" style="left:650px;top:290px;width:600px;transform:rotate(2.5deg)"><img src="f_reply.png">
+   <div class="hl" style="left:134px;top:106px;width:192px;height:13px"></div></div>
+ <div class="h" style="left:44px;top:34px;font-size:108px">MOST QUIT AT</div>
+ <div class="h" style="left:44px;top:140px;font-size:108px"><span class="mk red">EMAIL 1</span></div>
+ <div class="stamp" style="left:120px;top:520px;font-size:54px;transform:rotate(-8deg)">0 replies</div>
+ <div class="stamp green" style="left:820px;top:540px;font-size:54px;transform:rotate(-5deg)">"Sure!"</div>
+ <svg style="left:560px;top:205px"><path d="M0 0 Q120 -70 230 40" stroke="#D7263D" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M190 40 L232 42 L224 2" stroke="#D7263D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+ <div class="note" style="left:860px;top:60px;font-size:58px;transform:rotate(4deg)">send email 2 →5</div>`}
+</script></body></html>

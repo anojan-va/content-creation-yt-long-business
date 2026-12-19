@@ -3,7 +3,7 @@
 # Lines: "id|text" or "id|text|pause" or "id|text|pause|k=v,k=v" (pause = seconds of silence after the line, used by
 # chatterbox_join.py). Per-line acting in the 4th field: model, exag, cfg, temp (sent to Chatterbox) and pitch (semitones),
 # tempo (applied by chatterbox_join.py). Turbo also reads paralinguistic tags in the text: [chuckle] [laugh] (no sighs).
-# Delivery (env vars): CB_MODEL turbo|standard, CB_TEMP, CB_EXAG (exaggeration, standard model), CB_CFG (cfg_weight,
+# Delivery (env vars): CB_VOICE (server voice name, default mev), CB_MODEL turbo|standard, CB_TEMP, CB_EXAG (exaggeration, standard model), CB_CFG (cfg_weight,
 # lower = slower and more expressive), CB_PAUSE (in-line sentence pause), CB_MAXPAUSE (longest pause kept inside a take).
 # generate each chunk until its transcript matches the script (no repeats/misreads); keeps best attempt
 import json, sys, subprocess, pathlib, re, difflib
@@ -53,7 +53,7 @@ def clean(path):
 
 import os
 MAXP = float(os.environ.get("CB_MAXPAUSE", "0.6"))
-CFG = {"voice": "mev", "model": os.environ.get("CB_MODEL", "turbo"), "temperature": float(os.environ.get("CB_TEMP", "0.7")),
+CFG = {"voice": os.environ.get("CB_VOICE", "mev"), "model": os.environ.get("CB_MODEL", "turbo"), "temperature": float(os.environ.get("CB_TEMP", "0.7")),
        "pause": float(os.environ.get("CB_PAUSE", "0.3"))}
 if "CB_EXAG" in os.environ: CFG["exaggeration"] = float(os.environ["CB_EXAG"])
 if "CB_CFG" in os.environ: CFG["cfg_weight"] = float(os.environ["CB_CFG"])

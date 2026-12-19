@@ -72,7 +72,7 @@ So why don't more of us do it?
 Because customers really do judge prices.
 Not just with their wallet.
 Morally.
-In 1986, Daniel Kahneman and two colleagues rang people up and asked them a simple question.
+In nineteen eighty-six, Daniel Kahneman and two colleagues rang people up and asked them a simple question.
 A hardware store sells snow shovels for fifteen dollars.
 The morning after a big snowstorm, it raises the price to twenty.
 Is that fair?
@@ -92,8 +92,8 @@ Here's a company that did it. Then wrote down everything they got wrong.
 Baremetrics is a small software company.
 For eight years, they never raised their price.
 Not once.
-In 2022, they put it up by two hundred and fifty percent.
-And their general manager wrote: "Practically overnight, our MRR increased by over eighty-six percent."
+In twenty twenty-two, they put it up by two hundred and fifty percent.
+And their general manager wrote: "Practically overnight, our M R R increased by over eighty-six percent."
 That's monthly revenue, almost doubled, in one move.
 But here's the part I actually find useful.
 The announcement email took about five minutes to read.
@@ -110,7 +110,7 @@ A short, clear message, with the new number in it, would have saved him most of 
 ## bushwick | The one that got hurt
 <!-- VISUAL: the real AP article (2022), headline "As small businesses raise prices, some customers push back". Highlight the "$1 / $3" line. -->
 But it doesn't always end like that.
-In 2022, the Associated Press spoke to Kymme Williams-Davis, who runs Bushwick Grind, a small café in Brooklyn.
+In twenty twenty-two, the Associated Press spoke to Kymme Williams-Davis, who runs Bushwick Grind, a small café in Brooklyn.
 Milk, coffee, cups, everything had gone up.
 So she raised her prices.
 And she lost nearly half of her regular customers.
@@ -129,14 +129,14 @@ If it isn't, fix that first.
 ## netflix | Even the giants get it wrong
 <!-- VISUAL: real 2011 headlines: the price change, the 800,000 lost subscribers. Then the later report of 26.1 million vs 24.6 million. -->
 And this happens at every size.
-In 2011, Netflix raised the price for people who wanted DVDs and streaming together, by up to sixty percent.
+In twenty eleven, Netflix raised the price for people who wanted DVDs and streaming together, by up to sixty percent.
 All in one go.
 Customers were furious.
-They lost eight hundred thousand US subscribers in a single quarter.
+They lost eight hundred thousand U S subscribers in a single quarter.
 The boss apologised, then announced a confusing plan to split the company in two, which made people angrier.
 They dropped the split.
 But they kept the price.
-And within a year, they had more US subscribers than before the rise.
+And within a year, they had more U S subscribers than before the rise.
 So what's the lesson?
 Not "never raise prices".
 It's this.

@@ -1,0 +1,170 @@
+hook_01|Raise your prices by ten percent...|0.3
+hook_02|and you can lose one customer in every eleven...|0.3
+hook_03|and still take home the same money.|0.8
+hook_04|Not more work.|0.3
+hook_05|Not more customers.|0.4
+hook_06|Fewer customers. Same money.|1.0
+hook_07|Picture this.|0.5
+hook_08|A painter and decorator, nine o'clock on a Sunday night...|0.3
+hook_09|finishing a quote at the kitchen table.|0.5
+hook_10|The job's worth two thousand four hundred.|0.5
+hook_11|He types it.|0.4
+hook_12|He looks at it.|0.5
+hook_13|And he thinks... they'll go with someone cheaper.|0.6
+hook_14|So he deletes it... and types two thousand.|0.7
+hook_15|He's done that on every quote for five years.|0.9
+hook_16|The reason I'm telling you this... is that most small businesses don't lose money to competitors.|0.5
+hook_17|They lose it at the kitchen table... before the customer ever sees the number.|0.8
+hook_18|So in this video, I'm going to show you what actually happens when businesses raise their prices.|0.5
+hook_19|One that put prices up two hundred and fifty percent... and grew overnight.|0.5
+hook_20|One that lost nearly half its regulars.|0.5
+hook_21|And one company that refuses to raise one single price... no matter what it costs them.|0.7
+hook_22|And stay to the end. Because the difference between those stories...|0.3
+hook_23|mostly comes down to one sentence in the announcement.|1.0
+maths_01|Let's do the maths first. Because fear is bad at maths.|0.7
+maths_02|Say you've got a hundred customers, paying a hundred pounds each.|0.4
+maths_03|That's ten thousand.|0.5
+maths_04|Put the price up ten percent.|0.4
+maths_05|Now you only need ninety-one of them to stay... to make the same ten thousand.|0.5
+maths_06|That's the one in eleven.|0.6
+maths_07|But that's just revenue.|0.4
+maths_08|Your profit is where it gets interesting.|0.6
+maths_09|Say each job costs you sixty pounds to deliver, so you keep forty.|0.4
+maths_10|At a hundred and ten... you keep fifty.|0.5
+maths_11|Now you could lose one customer in five... and still make the same profit.|0.5
+maths_12|With fewer jobs, fewer hours, and fewer headaches.|0.8
+maths_13|Now flip it.|0.5
+maths_14|Give a ten percent discount, and you keep thirty pounds a job.|0.4
+maths_15|To stand still, you need a third more customers.|0.5
+maths_16|A third!|0.4
+maths_17|Just to stay where you were.|0.8
+maths_18|And this isn't only small business maths.|0.4
+maths_19|McKinsey looked at big companies and found that a one percent price rise, with the same sales...|0.3
+maths_20|lifted operating profit by about eight percent.|0.6
+maths_21|Nothing else you can change comes close.|0.7
+maths_22|So why don't more of us do it?|1.0
+fear_01|Because customers really do judge prices.|0.4
+fear_02|Not just with their wallet.|0.4
+fear_03|Morally.|0.8
+fear_04|In nineteen eighty-six, Daniel Kahneman and two colleagues rang people up...|0.3
+fear_05|and asked them a simple question.|0.6
+fear_06|A hardware store sells snow shovels for fifteen dollars.|0.4
+fear_07|The morning after a big snowstorm, it raises the price to twenty.|0.5
+fear_08|Is that fair?|0.7
+fear_09|Eighty-two percent said... unfair.|0.8
+fear_10|That's the fear you're feeling, and it's real.|0.6
+fear_11|But the same study found something most owners never hear.|0.5
+fear_12|When a business raised its price because its own costs went up...|0.3
+fear_13|people said that was fair.|0.7
+fear_14|Same price rise.|0.3
+fear_15|Different reason.|0.3
+fear_16|Completely different reaction.|0.8
+fear_17|So the question isn't really... can I raise my prices?|0.5
+fear_18|It's... can I explain why?|1.0
+baremetrics_01|Here's a company that did it. Then wrote down everything they got wrong.|0.6
+baremetrics_02|Baremetrics is a small software company.|0.4
+baremetrics_03|For eight years, they never raised their price.|0.4
+baremetrics_04|Not once.|0.6
+baremetrics_05|In twenty twenty-two, they put it up by two hundred and fifty percent.|0.6
+baremetrics_06|And their general manager wrote...|0.7
+baremetrics_07|"Practically overnight, our M R R increased by over eighty-six percent."|0.7
+baremetrics_08|That's monthly revenue, almost doubled, in one move.|0.7
+baremetrics_09|But here's the part I actually find useful.|0.5
+baremetrics_10|The announcement email took about five minutes to read.|0.4
+baremetrics_11|It didn't even include the new prices.|0.6
+baremetrics_12|So when the bills arrived, the angriest customers weren't angry about the price.|0.4
+baremetrics_13|They believed nobody had told them.|0.6
+baremetrics_14|He ended up on about a hundred calls with customers... over three months.|0.6
+baremetrics_15|And his lesson, in his own words, was this.|0.7
+baremetrics_16|"It's not what you did... it's how you did it."|0.9
+baremetrics_17|The reason I'm telling you this is that the price was never the problem.|0.4
+baremetrics_18|The surprise was.|0.7
+baremetrics_19|A short, clear message, with the new number in it...|0.3
+baremetrics_20|would have saved him most of those calls.|1.0
+bushwick_01|But it doesn't always end like that.|0.6
+bushwick_02|In twenty twenty-two, the Associated Press spoke to Kymme Williams-Davis...|0.3
+bushwick_03|who runs Bushwick Grind, a small café in Brooklyn.|0.5
+bushwick_04|Milk, coffee, cups... everything had gone up.|0.5
+bushwick_05|So she raised her prices.|0.5
+bushwick_06|And she lost nearly half of her regular customers.|0.8
+bushwick_07|Listen to how she described her spot.|0.5
+bushwick_08|Sandwiched between a McDonald's and a corner shop that both sell coffee for a dollar...|0.4
+bushwick_09|and hers is three.|0.7
+bushwick_10|One of her regulars simply bought himself a coffee maker.|0.8
+bushwick_11|I want to be careful here, because she did nothing wrong.|0.4
+bushwick_12|Her costs went up, and she passed them on.|0.5
+bushwick_13|But her story shows the real risk.|0.5
+bushwick_14|When a customer can't see the difference between you and the cheaper option next door...|0.3
+bushwick_15|a price rise just hands them the excuse.|0.7
+bushwick_16|Therefore, before you raise anything, ask one honest question.|0.5
+bushwick_17|What do people get from me... that they can't get from the dollar coffee?|0.7
+bushwick_18|If the answer is clear, say it out loud, every time.|0.4
+bushwick_19|If it isn't... fix that first.|1.0
+netflix_01|And this happens at every size.|0.5
+netflix_02|In twenty eleven, Netflix raised the price for people who wanted DVDs and streaming together...|0.3
+netflix_03|by up to sixty percent.|0.4
+netflix_04|All in one go.|0.6
+netflix_05|Customers were furious.|0.5
+netflix_06|They lost eight hundred thousand U S subscribers in a single quarter.|0.6
+netflix_07|The boss apologised...|0.3
+netflix_08|then announced a confusing plan to split the company in two, which made people angrier.|0.6
+netflix_09|They dropped the split.|0.4
+netflix_10|But they kept the price.|0.6
+netflix_11|And within a year, they had more U S subscribers than before the rise.|0.8
+netflix_12|So what's the lesson?|0.5
+netflix_13|Not "never raise prices".|0.4
+netflix_14|It's this.|0.5
+netflix_15|A big jump, with a confusing change on top, makes the backlash loud.|0.5
+netflix_16|But if what you sell is genuinely worth it, the backlash is usually loud...|0.4
+netflix_17|and short.|1.0
+costco_01|Now here's the opposite story, and I love it.|0.6
+costco_02|Costco's hot dog and drink has cost one dollar fifty since the mid-eighties.|0.6
+costco_03|Years ago, the next boss went to the founder, Jim Sinegal, and said...|0.3
+costco_04|we're losing money on this hot dog, we have to raise it.|0.6
+costco_05|Sinegal's answer is now famous.|0.7
+costco_06|"If you raise the effing hot dog, I will kill you. Figure it out."|0.9
+costco_07|Why would a company protect a price it loses money on?|0.6
+costco_08|Because that hot dog isn't a product.|0.4
+costco_09|It's a promise.|0.7
+costco_10|Every member who buys one thinks... these people aren't trying to rip me off.|0.5
+costco_11|Then they walk in and do the rest of their shopping.|0.8
+costco_12|The reason I'm telling you this is that you probably have a hot dog too.|0.6
+costco_13|The callout fee you never charge.|0.3
+costco_14|The free quote.|0.3
+costco_15|The price your oldest customers brag about.|0.6
+costco_16|Find it, and protect it.|0.5
+costco_17|Then raise everything else.|1.0
+how_01|So who actually leaves when you raise your prices?|0.6
+how_02|Mostly, the people who chose you because you were the cheapest.|0.6
+how_03|And here's the uncomfortable truth.|0.4
+how_04|Someone will always be cheaper.|0.5
+how_05|Those customers were going to leave the day that someone turned up.|0.8
+how_06|Who stays?|0.5
+how_07|The people who came for you.|0.4
+how_08|Your reliability, your work, the fact that you answer the phone.|0.8
+how_09|So here's what I'd actually do.|0.4
+how_10|Straight answers.|0.6
+how_11|Pick a real number, like ten percent... not a nervous two.|0.6
+how_12|Start with new customers and new quotes, where nobody has an old price in their head.|0.5
+how_13|Give existing customers at least thirty days' notice, and longer for annual contracts.|0.5
+how_14|Keep the message short.|0.4
+how_15|The reason, the new price, the date, and what stays the same.|0.5
+how_16|Something like this.|0.8
+how_17|"Our materials and wages have gone up...|0.3
+how_18|so from the first of March our day rate goes from two hundred and twenty to two hundred and forty.|0.4
+how_19|Everything else stays exactly the same...|0.3
+how_20|and anything already booked stays at today's price."|0.8
+how_21|That's it.|0.4
+how_22|No three paragraphs of apology.|0.7
+how_23|And for your best customers, don't send an email.|0.5
+how_24|Pick up the phone.|1.0
+recap_01|So here's what actually happens when small businesses raise their prices.|0.5
+recap_02|The maths gives you far more room than your fear does.|0.6
+recap_03|Customers forgive a price rise.|0.4
+recap_04|They don't forgive a surprise.|0.5
+recap_05|And they don't forgive a business that looks exactly like the cheaper one next door.|0.8
+recap_06|So remember the decorator at the kitchen table... deleting the right number.|0.5
+recap_07|Don't be him.|0.9
+recap_08|Raise the price.|0.5
+recap_09|Keep the hot dog.|0.6
+recap_10|And tell them why.|1.2

@@ -1,6 +1,8 @@
 # Chatterbox TTS (Modal) voiceover: one take per "id|text" line, re-generated until Whisper matches the script.
 # Usage: python tools/tts_chatterbox.py <script.txt> <outdir> [id1,id2]   (key injected by the proxy for the Chatterbox host)
-# Lines: "id|text" or "id|text|pause" (pause = seconds of silence after the line, used by chatterbox_join.py).
+# Lines: "id|text" or "id|text|pause" or "id|text|pause|k=v,k=v" (pause = seconds of silence after the line, used by
+# chatterbox_join.py). Per-line acting in the 4th field: model, exag, cfg, temp (sent to Chatterbox) and pitch (semitones),
+# tempo (applied by chatterbox_join.py). Turbo also reads paralinguistic tags in the text: [chuckle] [laugh] (no sighs).
 # Delivery (env vars): CB_MODEL turbo|standard, CB_TEMP, CB_EXAG (exaggeration, standard model), CB_CFG (cfg_weight,
 # lower = slower and more expressive), CB_PAUSE (in-line sentence pause), CB_MAXPAUSE (longest pause kept inside a take).
 # generate each chunk until its transcript matches the script (no repeats/misreads); keeps best attempt
@@ -58,12 +60,16 @@ if "CB_CFG" in os.environ: CFG["cfg_weight"] = float(os.environ["CB_CFG"])
 for line in open(src):
     if "|" not in line: continue
     sid, text = line.rstrip("\n").split("|", 1)
-    text = text.split("|")[0]
+    f = text.split("|"); text = f[0]
+    kv = dict(x.split("=", 1) for x in f[2].split(",") if "=" in x) if len(f) > 2 else {}
+    cfg = dict(CFG)
+    for k, n in (("model", "model"), ("exag", "exaggeration"), ("cfg", "cfg_weight"), ("temp", "temperature")):
+        if k in kv: cfg[n] = kv[k] if k == "model" else float(kv[k])
     text = re.sub(r"\s*\[(sigh|groan|crying|sniff)\]", "", text)  # house rule: never sigh-type tags
     if only and sid not in only: continue
     want = norm(text); best = (-1, None)
     for k in range(4):
-        req = outdir / f"{sid}.json"; req.write_text(json.dumps({"text": text, **CFG}))
+        req = outdir / f"{sid}.json"; req.write_text(json.dumps({"text": text, **cfg}))
         tmp = outdir / f"{sid}.try{k}.wav"
         r = subprocess.run(["curl", "-sS", "-f", "-X", "POST", URL, "-H", "Content-Type: application/json", "-H", "x-api-key: proxy-injected",
                             "--max-time", "900", "-o", str(tmp), "--data-binary", f"@{req}"], capture_output=True, text=True)

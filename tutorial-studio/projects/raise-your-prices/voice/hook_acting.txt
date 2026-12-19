@@ -1,0 +1,28 @@
+hook_01|You're busier than you've ever been.|0.4|E=0.6,C=0.45,temp=0.85,pitch=-0.5
+hook_02|The diary's full. The phone doesn't stop.|0.5|E=0.6,C=0.45,temp=0.85,tempo=1.05
+hook_03|And somehow... there's less left at the end of the month than there was three years ago.|0.8|E=0.75,C=0.35,temp=0.9,pitch=-1,tempo=0.95
+hook_04|Your suppliers put their prices up.|0.35|E=0.6,C=0.45,temp=0.85
+hook_05|Your rent. Your fuel. Your insurance.|0.6|E=0.7,C=0.4,temp=0.85,tempo=1.06,pitch=0.5
+hook_06|Everyone raised their prices on you.|0.6|E=0.7,C=0.4,temp=0.85
+hook_07|Except you.|1.0|E=0.85,C=0.3,temp=0.8,pitch=-1.5,tempo=0.9
+hook_08|Because every time you think about it, there's that voice in your head.|0.5|E=0.6,C=0.4,temp=0.85
+hook_09|They'll leave. They'll go with someone cheaper.|0.6|E=0.9,C=0.3,temp=0.95,pitch=1,tempo=1.04
+hook_10|So you swallow it. Another year.|1.0|E=0.7,C=0.35,temp=0.85,pitch=-1,tempo=0.93
+hook_11|Here's what that voice never tells you.|0.6|E=0.8,C=0.4,temp=0.9,pitch=0.5
+hook_12|Raise your prices by ten percent, and you can lose one customer in every eleven...|0.4|E=0.65,C=0.45,temp=0.85
+hook_13|and still take home the same money.|1.0|E=0.8,C=0.35,temp=0.85,pitch=-0.5,tempo=0.95
+hook_14|Picture this.|0.5|E=0.55,C=0.4,temp=0.8,pitch=-0.5
+hook_15|A painter and decorator, nine o'clock on a Sunday night, finishing a quote at the kitchen table.|0.5|E=0.55,C=0.4,temp=0.85,tempo=0.97
+hook_16|The job's worth two thousand four hundred.|0.5|E=0.6,C=0.4,temp=0.85
+hook_17|He types it.|0.4|E=0.5,C=0.35,temp=0.8,tempo=0.95
+hook_18|He looks at it.|0.6|E=0.5,C=0.35,temp=0.8,pitch=-0.5,tempo=0.93
+hook_19|And he deletes it... and types two thousand.|0.7|E=0.7,C=0.3,temp=0.85,pitch=-1,tempo=0.92
+hook_20|He's done that on every quote for five years.|1.0|E=0.75,C=0.35,temp=0.85
+hook_21|The reason I'm telling you this... is that most small businesses don't lose money to competitors.|0.4|E=0.65,C=0.4,temp=0.85
+hook_22|They lose it at the kitchen table.|0.9|E=0.85,C=0.3,temp=0.85,pitch=-1,tempo=0.94
+hook_23|So let's look at what really happens when businesses raise their prices.|0.5|E=0.7,C=0.45,temp=0.9,pitch=0.5,tempo=1.03
+hook_24|One that put prices up two hundred and fifty percent... and grew overnight.|0.5|E=0.8,C=0.4,temp=0.9,pitch=0.5
+hook_25|One that lost nearly half its regulars.|0.5|E=0.7,C=0.4,temp=0.85,pitch=-0.5
+hook_26|And one company that refuses to raise one single price... no matter what it costs them.|0.7|E=0.8,C=0.4,temp=0.9
+hook_27|And stay to the end. Because whether your customers stay or leave...|0.3|E=0.7,C=0.4,temp=0.85
+hook_28|mostly comes down to one sentence in the announcement.|1.2|E=0.75,C=0.35,temp=0.85,pitch=-0.5,tempo=0.95

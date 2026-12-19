@@ -20,28 +20,36 @@ CHANNEL RULES:
 -->
 
 ## hook | Hook
-<!-- VISUAL: a plain calculator on paper. Type 100 customers × £100. Then ×1.10 and 91 customers. Totals match. -->
+<!-- VISUAL: a paper invoice pad. Price rises stamp onto it one by one: SUPPLIER +, RENT +, FUEL +, SOFTWARE +. Last row: "YOUR PRICE: same as 2021". -->
+You're busier than you've ever been.
+The diary's full. The phone doesn't stop.
+And somehow... there's less left at the end of the month than there was three years ago.
+Your suppliers put their prices up.
+Your rent. Your fuel. Your insurance.
+Everyone raised their prices on you.
+Except you.
+Because every time you think about it, there's that voice in your head.
+They'll leave. They'll go with someone cheaper.
+So you swallow it. Another year.
+<!-- VISUAL: a plain calculator on paper. 100 customers × £100. Then ×1.10 and 91 customers. Totals match. -->
+Here's what that voice never tells you.
 Raise your prices by ten percent, and you can lose one customer in every eleven... and still take home the same money.
-Not more work.
-Not more customers.
-Fewer customers, same money.
 <!-- VISUAL: label "ILLUSTRATION". A quote document on a laptop, the cursor over the price. -->
 Picture this.
 A painter and decorator, nine o'clock on a Sunday night, finishing a quote at the kitchen table.
 The job's worth two thousand four hundred.
 He types it.
 He looks at it.
-And he thinks, they'll go with someone cheaper.
-So he deletes it, and types two thousand.
+And he deletes it... and types two thousand.
 He's done that on every quote for five years.
 <!-- [[STORY: optional. Your own version of this moment: the first time you dropped your price before anyone even asked. One or two lines, present tense.]] -->
 The reason I'm telling you this is that most small businesses don't lose money to competitors.
-They lose it at the kitchen table, before the customer ever sees the number.
-So in this video, I'm going to show you what actually happens when businesses raise their prices.
+They lose it at the kitchen table.
+So let's look at what really happens when businesses raise their prices.
 One that put prices up two hundred and fifty percent, and grew overnight.
 One that lost nearly half its regulars.
 And one company that refuses to raise one single price, no matter what it costs them.
-And stay to the end, because the difference between those stories mostly comes down to one sentence in the announcement.
+And stay to the end. Because whether your customers stay or leave mostly comes down to one sentence in the announcement.
 
 ## maths | The maths nobody does
 <!-- VISUAL: the calculator again, live. Revenue first, then a cost column appears for the profit version. -->

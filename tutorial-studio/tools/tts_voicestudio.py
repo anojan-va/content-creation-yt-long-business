@@ -33,10 +33,13 @@ for n, para in enumerate(paras):
     want = norm(para); best = None
     for seed in (7, 11, 23, 42, 99):
         wav = D / f"p{n:02d}_s{seed}.wav"
-        r = subprocess.run(["curl", "-sS", "-L", "-m", "1500", "-H", "Authorization: Bearer proxy-injected", f"{B}/generate",
-                            "-F", f"text={para}", "-F", "engine=omnivoice", "-F", "language=English", "-F", "num_step=64",
-                            "-F", "effect_preset=raw", "-F", "denoise=false", "-F", "postprocess_output=false", "-F", f"seed={seed}",
-                            "-F", f"ref_audio=@{ref}", "-F", f"ref_text=<{reftxt}", *EXTRA, "-o", str(wav), "-w", "%{http_code}"], capture_output=True, text=True)
+        for _wait in range(40):  # 503 = server cold-starting (scaled to zero): wait, same seed
+            r = subprocess.run(["curl", "-sS", "-L", "-m", "1500", "-H", "Authorization: Bearer proxy-injected", f"{B}/generate",
+                                "-F", f"text={para}", "-F", "engine=omnivoice", "-F", "language=English", "-F", "num_step=64",
+                                "-F", "effect_preset=raw", "-F", "denoise=false", "-F", "postprocess_output=false", "-F", f"seed={seed}",
+                                "-F", f"ref_audio=@{ref}", "-F", f"ref_text=<{reftxt}", *EXTRA, "-o", str(wav), "-w", "%{http_code}"], capture_output=True, text=True)
+            if r.stdout != "503": break
+            import time; print(f"p{n}: server starting (503), waiting...", flush=True); time.sleep(20)
         if r.stdout != "200": print(f"p{n} seed {seed}: HTTP {r.stdout} {r.stderr[:80]}", flush=True); continue
         a, sr = sf.read(str(wav)); C = chunks(a, sr); T = [norm(asr(a[i:j], sr)) for i, j in C]
         # drop edge chunks that are not part of the paragraph (leaked "and"/"when")
@@ -51,6 +54,7 @@ for n, para in enumerate(paras):
         score = sum(len(d[1]) + len(d[2]) for d in diffs)
         if best is None or score < best[0]: best = (score, seg, sr, seed, diffs)
         if score == 0: break
+    if best is None: sys.exit(f"p{n}: no take generated (server errors above)")
     print(f"== p{n} using seed {best[3]} (diffs {best[4]})", flush=True)
     s = best[1]; fd = int(.01 * best[2]); s[:fd] *= np.linspace(0, 1, fd); s[-fd:] *= np.linspace(1, 0, fd)
     final += [s, np.zeros(int(gap * best[2]))]

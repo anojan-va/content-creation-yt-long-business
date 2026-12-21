@@ -14,42 +14,25 @@ expected and affordable (the maths), and what decides the outcome is the reason 
 
 CHANNEL RULES:
   Every case is real and sourced (see SOURCES at the bottom; they go in the description).
-  The decorator in the hook is a labelled illustration with no invented results.
-  [[STORY ...]] = optional spot for the creator's own true pricing moment. If you have one, it replaces
-  or follows the illustration; if not, the script works without it.
+  [[STORY ...]] = optional spot for the creator's own true pricing moment; the script works without it.
 -->
 
 ## hook | Hook
-<!-- VISUAL: a paper invoice pad. Price rises stamp onto it one by one: SUPPLIER +, RENT +, FUEL +, SOFTWARE +. Last row: "YOUR PRICE: same as 2021". -->
-You're busier than you've ever been.
-The diary's full. The phone doesn't stop.
-And somehow... there's less left at the end of the month than there was three years ago.
-Your suppliers put their prices up.
-Your rent. Your fuel. Your insurance.
+<!-- VISUAL: a paper invoice pad. Price rises stamp onto it one by one: SUPPLIERS +, RENT +, FUEL +. Last row: "YOUR PRICE: same". -->
 Everyone raised their prices on you.
+Your suppliers. Your rent. Your fuel.
 Except you.
-Because every time you think about it, there's that voice in your head.
-They'll leave. They'll go with someone cheaper.
-So you swallow it. Another year.
+Because there's a voice in your head that says... they'll leave.
 <!-- VISUAL: a plain calculator on paper. 100 customers × £100. Then ×1.10 and 91 customers. Totals match. -->
 Here's what that voice never tells you.
-Raise your prices by ten percent, and you can lose one customer in every eleven... and still take home the same money.
-<!-- VISUAL: label "ILLUSTRATION". A quote document on a laptop, the cursor over the price. -->
-Picture this.
-A painter and decorator, nine o'clock on a Sunday night, finishing a quote at the kitchen table.
-The job's worth two thousand four hundred.
-He types it.
-He looks at it.
-And he deletes it... and types two thousand.
-He's done that on every quote for five years.
-<!-- [[STORY: optional. Your own version of this moment: the first time you dropped your price before anyone even asked. One or two lines, present tense.]] -->
-The reason I'm telling you this is that most small businesses don't lose money to competitors.
-They lose it at the kitchen table.
-So let's look at what really happens when businesses raise their prices.
-One that put prices up two hundred and fifty percent, and grew overnight.
-One that lost nearly half its regulars.
-And one company that refuses to raise one single price, no matter what it costs them.
-And stay to the end. Because whether your customers stay or leave mostly comes down to one sentence in the announcement.
+Put your prices up ten percent, and you can lose one customer in every eleven... and still take home the same money.
+<!-- VISUAL: three paper cards drop in: 250% (Baremetrics), nearly half the regulars (Bushwick Grind), $1.50 (Costco). -->
+So I looked at three real businesses that faced this.
+One put its prices up two hundred and fifty percent, and grew overnight.
+One lost nearly half its regulars.
+And one refuses to raise one single price, no matter what it costs.
+The difference between them? Mostly one sentence.
+I'll show you which one.
 
 ## maths | The maths nobody does
 <!-- VISUAL: the calculator again, live. Revenue first, then a cost column appears for the profit version. -->
@@ -203,8 +186,8 @@ The maths gives you far more room than your fear does.
 Customers forgive a price rise.
 They don't forgive a surprise.
 And they don't forgive a business that looks exactly like the cheaper one next door.
-So remember the decorator at the kitchen table, deleting the right number.
-Don't be him.
+So the next time that voice says they'll leave...
+do the maths first.
 Raise the price.
 Keep the hot dog.
 And tell them why.

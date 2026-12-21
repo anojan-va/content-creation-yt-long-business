@@ -1,4 +1,4 @@
-# Usage: python tools/tts_voicestudio.py <text.txt: paragraphs split by blank lines> <ref.wav> <ref.txt> <out.mp3> [gap_s=0.45]
+# Usage: [VS_ONLY=2,5] [VS_REUSE=1] [VS_EXTRA=k=v,...] python tools/tts_voicestudio.py <text.txt: paragraphs split by blank lines> <ref.wav> <ref.txt> <out.mp3> [gap_s=0.45]
 # Auth: the proxy injects the VoiceStudio Bearer key for the Modal host. Reference: 6-10 s, must not start with "and"/"so" (it leaks).
 # Generate one take per paragraph on VoiceStudio/OmniVoice, verify strictly (pause-split chunk ASR),
 # trim leaked syllables at the edges, retry other seeds on any mid-paragraph extra/missing word, join.
@@ -28,9 +28,15 @@ def asr(a, sr):
     p = str(D / "_tmp.wav"); sf.write(p, a, sr)
     return " ".join(s.text.strip() for s in m.transcribe(p, beam_size=5, condition_on_previous_text=False, without_timestamps=True)[0])
 
+# VS_ONLY="2,5": regenerate only those paragraph numbers, reuse every other paragraph's saved pNN_final.wav
+ONLY = {int(x) for x in os.environ.get("VS_ONLY", "").split(",") if x.strip()}
 final = []
 for n, para in enumerate(paras):
     want = norm(para); best = None
+    keepf = D / f"p{n:02d}_final.wav"
+    if keepf.exists() and (ONLY and n not in ONLY or not ONLY and os.environ.get("VS_REUSE") == "1"):
+        s_, sr_ = sf.read(str(keepf)); final += [s_, np.zeros(int(gap * sr_))]; best = (0, s_, sr_, "saved", [])
+        print(f"== p{n} reused saved take", flush=True); continue
     for seed in (7, 11, 23, 42, 99):
         wav = D / f"p{n:02d}_s{seed}.wav"
         for _wait in range(40):  # 503 = server cold-starting (scaled to zero): wait, same seed
@@ -57,6 +63,8 @@ for n, para in enumerate(paras):
     if best is None: sys.exit(f"p{n}: no take generated (server errors above)")
     print(f"== p{n} using seed {best[3]} (diffs {best[4]})", flush=True)
     s = best[1]; fd = int(.01 * best[2]); s[:fd] *= np.linspace(0, 1, fd); s[-fd:] *= np.linspace(1, 0, fd)
+    sf.write(str(keepf), s, best[2]); (D / f"p{n:02d}_final.txt").write_text(para + "\n")
+    if best[4]: print(f"!! p{n} still differs after all seeds: {best[4]}", flush=True)
     final += [s, np.zeros(int(gap * best[2]))]
 sr = best[2]; full = np.concatenate(final[:-1]); sf.write(str(D / "joined.wav"), full, sr)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(D / "joined.wav"), "-ar", "48000", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5", out], check=True)

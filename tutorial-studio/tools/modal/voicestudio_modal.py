@@ -66,7 +66,10 @@ image = (
         f"git clone --depth 1 https://github.com/index-tts/index-tts.git {INDEXTTS_DIR}",
         f"cd {INDEXTTS_DIR} && python3 -m uv venv .venv --python 3.11",
         f"cd {INDEXTTS_DIR} && python3 -m uv pip install --python .venv/bin/python -e . 'huggingface_hub[cli]'",
-        f"cd {INDEXTTS_DIR} && .venv/bin/hf download IndexTeam/IndexTTS-2.5 --local-dir=checkpoints",
+        # the base image sets HF_HOME inside DATA; download through a temp cache instead, then leave
+        # DATA empty, or Modal refuses to mount the volume there ("cannot mount volume on non-empty path")
+        f"cd {INDEXTTS_DIR} && HF_HOME=/tmp/hf-build .venv/bin/hf download IndexTeam/IndexTTS-2.5 --local-dir=checkpoints",
+        f"rm -rf /tmp/hf-build {DATA} && mkdir -p {DATA}",
     )
     .env(env)
 )

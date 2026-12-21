@@ -8,6 +8,9 @@ sys.path.insert(0, "/home/user/content-creation-yt-long-business/tutorial-studio
 src = open("/home/user/content-creation-yt-long-business/tutorial-studio/tools/tts_chatterbox.py").read()
 ns = {}; exec("import re\n" + src.split("m = WhisperModel")[1].split("\n", 1)[1].split("def clean(")[0], ns); norm = ns["norm"]
 B = "https://v-anojan1991--voicestudio-studio.us-east.modal.run"
+import os
+# extra generation fields, e.g. VS_EXTRA="class_temperature=0.7,guidance_scale=1.6" (0 = greedy = flat read)
+EXTRA = [x for kv in os.environ.get("VS_EXTRA", "").split(",") if "=" in kv for x in ("-F", kv.strip())]
 textfile, ref, reftxt, out = sys.argv[1:5]; gap = float(sys.argv[5]) if len(sys.argv) > 5 else 0.45
 D = pathlib.Path(out).with_suffix(""); D.mkdir(exist_ok=True)
 m = WhisperModel("medium.en", compute_type="int8")
@@ -33,7 +36,7 @@ for n, para in enumerate(paras):
         r = subprocess.run(["curl", "-sS", "-L", "-m", "1500", "-H", "Authorization: Bearer proxy-injected", f"{B}/generate",
                             "-F", f"text={para}", "-F", "engine=omnivoice", "-F", "language=English", "-F", "num_step=64",
                             "-F", "effect_preset=raw", "-F", "denoise=false", "-F", "postprocess_output=false", "-F", f"seed={seed}",
-                            "-F", f"ref_audio=@{ref}", "-F", f"ref_text=<{reftxt}", "-o", str(wav), "-w", "%{http_code}"], capture_output=True, text=True)
+                            "-F", f"ref_audio=@{ref}", "-F", f"ref_text=<{reftxt}", *EXTRA, "-o", str(wav), "-w", "%{http_code}"], capture_output=True, text=True)
         if r.stdout != "200": print(f"p{n} seed {seed}: HTTP {r.stdout} {r.stderr[:80]}", flush=True); continue
         a, sr = sf.read(str(wav)); C = chunks(a, sr); T = [norm(asr(a[i:j], sr)) for i, j in C]
         # drop edge chunks that are not part of the paragraph (leaked "and"/"when")

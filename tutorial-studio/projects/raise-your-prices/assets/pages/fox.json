@@ -1,0 +1,37 @@
+{
+ "url": "https://www.foxbusiness.com/lifestyle/why-costco-hot-dogs-have-kept-1-50-price-tag-since-1985",
+ "width": 1440,
+ "height": 9000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "Why Costco hot dogs have kept $1.50 price tag since 1985": [
+   [
+    302,
+    382,
+    836,
+    71
+   ],
+   [
+    364,
+    454,
+    712,
+    71
+   ]
+  ],
+  "the pair pledged never to raise the price of the hot dog and soda combo": [
+   [
+    692,
+    1704,
+    197,
+    21
+   ],
+   [
+    192,
+    1730,
+    368,
+    21
+   ]
+  ]
+ }
+}

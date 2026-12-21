@@ -1,0 +1,47 @@
+{
+ "url": "https://whyy.org/articles/as-small-businesses-raise-prices-some-customers-push-back/",
+ "width": 1440,
+ "height": 8981,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "As small businesses raise prices, some customers push back": [
+   [
+    145,
+    177,
+    629,
+    51
+   ],
+   [
+    145,
+    223,
+    350,
+    51
+   ]
+  ],
+  "Williams-Davis says she has lost nearly half of her regular customers.": [
+   [
+    145,
+    1290,
+    611,
+    25
+   ]
+  ],
+  "instead of paying the $3 she charges": [
+   [
+    282,
+    1362,
+    319,
+    25
+   ]
+  ],
+  "he bought himself a coffeemaker": [
+   [
+    145,
+    1836,
+    290,
+    25
+   ]
+  ]
+ }
+}

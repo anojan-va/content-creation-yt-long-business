@@ -1,0 +1,10 @@
+{"viewport": [1920, 1080], "steps": [
+ {"goto": "file:///home/user/content-creation-yt-long-business/tutorial-studio/projects/raise-your-prices/rec/pages/composer.html?title=New+message&tag=Example&to=Our+customers", "ms": 500},
+ {"move": [900, 520], "ms": 300},
+ {"click": "#subj"},
+ {"type": ["#subj", "Our day rate from 1 March"], "delay": 40, "after": 250},
+ {"click": "#body"},
+ {"type": ["#body", "Hi Sarah,\n\nOur materials and wages have gone up, so from 1 March our day rate goes from £220 to £240.\n\nEverything else stays exactly the same, and anything already booked stays at today's price.\n\nThanks for being with us,\nDan"], "delay": 30, "after": 900},
+ {"hover": "#send", "ms": 600},
+ {"wait": 900}
+]}

@@ -1,0 +1,11 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E9E4DA;color:#1B1B1F;
+ background-image:radial-gradient(circle at 20% 10%,#F6F1E7 0,transparent 55%),radial-gradient(circle at 90% 100%,#DCD3C3 0,transparent 50%)}
+.win{position:absolute;left:210px;top:70px;width:1500px;height:940px;background:#FFFDF8;border-radius:22px;
+ box-shadow:0 40px 90px rgba(60,45,20,.22),0 4px 14px rgba(60,45,20,.12);overflow:hidden;border:1px solid #E2DACB}
+.bar{height:64px;display:flex;align-items:center;gap:12px;padding:0 26px;border-bottom:1px solid #EEE7DA;background:#FBF7EF}
+.dot{width:15px;height:15px;border-radius:50%}
+.title{margin-left:18px;font-weight:600;font-size:22px;color:#6B6458}
+.btn{background:#1F6FEB;color:#fff;border:none;border-radius:12px;font:600 22px Inter,sans-serif;padding:12px 26px;cursor:pointer}
+.ghost{background:#F1ECE2;color:#3A352D}

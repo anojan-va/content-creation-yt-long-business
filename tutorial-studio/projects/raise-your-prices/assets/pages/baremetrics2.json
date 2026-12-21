@@ -1,0 +1,49 @@
+{
+ "url": "https://baremetrics.com/blog/we-raised-prices-by-250-the-good-the-bad-and-what-we-would-have-done-differently",
+ "width": 1440,
+ "height": 7562,
+ "scale": 2,
+ "y0": 8015,
+ "finds": {
+  "Over a span of three months, I had about 100 calls with customers.": [
+   [
+    407,
+    500,
+    551,
+    21
+   ]
+  ],
+  "Practically overnight, our MRR increased by over 86%.": [
+   [
+    407,
+    2346,
+    451,
+    21
+   ]
+  ],
+  "“it’s not what you did, it’s how you did it.”": [
+   [
+    535,
+    5514,
+    336,
+    21
+   ]
+  ],
+  "(it took about 5 minutes to read)": [
+   [
+    578,
+    5645,
+    264,
+    21
+   ]
+  ],
+  "We didn’t include the updated pricing in our initial email": [
+   [
+    644,
+    7041,
+    456,
+    21
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+"Everything else stays exactly the same, and anything already booked stays at today's price."

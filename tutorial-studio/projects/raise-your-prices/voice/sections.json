@@ -1,0 +1,6397 @@
+[
+  {
+    "id": "hook",
+    "title": "Hook",
+    "text": "Everyone raised their prices on you. Your suppliers. Your rent. Your fuel. Except you. Because there's a voice in your head that says... they'll leave. Here's what that voice never tells you. Put your prices up ten percent, and you can lose one customer in every eleven... and still take home the same money. So I looked at three real businesses that faced this. One put its prices up two hundred and fifty percent, and grew overnight. One lost nearly half its regulars. And one refuses to raise one single price, no matter what it costs. The difference between them? Mostly one sentence. I'll show you which one.",
+    "source": "recording",
+    "dur": 39.99,
+    "words": [
+      {
+        "w": "Everyone",
+        "s": 0.0,
+        "e": 0.44
+      },
+      {
+        "w": "raised",
+        "s": 0.44,
+        "e": 0.82
+      },
+      {
+        "w": "their",
+        "s": 0.82,
+        "e": 0.98
+      },
+      {
+        "w": "prices",
+        "s": 0.98,
+        "e": 1.3
+      },
+      {
+        "w": "on",
+        "s": 1.3,
+        "e": 1.56
+      },
+      {
+        "w": "you.",
+        "s": 1.56,
+        "e": 1.8
+      },
+      {
+        "w": "Your",
+        "s": 2.36,
+        "e": 2.38
+      },
+      {
+        "w": "suppliers,",
+        "s": 2.38,
+        "e": 2.8
+      },
+      {
+        "w": "your",
+        "s": 3.22,
+        "e": 3.24
+      },
+      {
+        "w": "rent,",
+        "s": 3.24,
+        "e": 3.54
+      },
+      {
+        "w": "your",
+        "s": 3.74,
+        "e": 3.84
+      },
+      {
+        "w": "fuel,",
+        "s": 3.84,
+        "e": 4.18
+      },
+      {
+        "w": "except",
+        "s": 4.4,
+        "e": 4.7
+      },
+      {
+        "w": "you.",
+        "s": 4.7,
+        "e": 5.02
+      },
+      {
+        "w": "Because",
+        "s": 5.84,
+        "e": 6.32
+      },
+      {
+        "w": "there's",
+        "s": 6.32,
+        "e": 6.62
+      },
+      {
+        "w": "a",
+        "s": 6.62,
+        "e": 6.7
+      },
+      {
+        "w": "voice",
+        "s": 6.7,
+        "e": 6.92
+      },
+      {
+        "w": "in",
+        "s": 6.92,
+        "e": 7.1
+      },
+      {
+        "w": "your",
+        "s": 7.1,
+        "e": 7.2
+      },
+      {
+        "w": "head",
+        "s": 7.2,
+        "e": 7.4
+      },
+      {
+        "w": "that",
+        "s": 7.4,
+        "e": 7.56
+      },
+      {
+        "w": "says,",
+        "s": 7.56,
+        "e": 7.8
+      },
+      {
+        "w": "they'll",
+        "s": 8.66,
+        "e": 8.92
+      },
+      {
+        "w": "leave.",
+        "s": 8.92,
+        "e": 9.18
+      },
+      {
+        "w": "Here's",
+        "s": 10.36,
+        "e": 10.9
+      },
+      {
+        "w": "what",
+        "s": 10.9,
+        "e": 11.04
+      },
+      {
+        "w": "that",
+        "s": 11.04,
+        "e": 11.16
+      },
+      {
+        "w": "voice",
+        "s": 11.16,
+        "e": 11.44
+      },
+      {
+        "w": "never",
+        "s": 11.44,
+        "e": 11.68
+      },
+      {
+        "w": "tells",
+        "s": 11.68,
+        "e": 12.0
+      },
+      {
+        "w": "you.",
+        "s": 12.0,
+        "e": 12.2
+      },
+      {
+        "w": "Put",
+        "s": 12.76,
+        "e": 12.92
+      },
+      {
+        "w": "your",
+        "s": 12.92,
+        "e": 13.08
+      },
+      {
+        "w": "prices",
+        "s": 13.08,
+        "e": 13.48
+      },
+      {
+        "w": "up",
+        "s": 13.48,
+        "e": 13.76
+      },
+      {
+        "w": "10",
+        "s": 13.76,
+        "e": 14.0
+      },
+      {
+        "w": "%",
+        "s": 14.0,
+        "e": 14.36
+      },
+      {
+        "w": "and",
+        "s": 14.36,
+        "e": 15.04
+      },
+      {
+        "w": "you",
+        "s": 15.04,
+        "e": 15.16
+      },
+      {
+        "w": "can",
+        "s": 15.16,
+        "e": 15.3
+      },
+      {
+        "w": "lose",
+        "s": 15.3,
+        "e": 15.5
+      },
+      {
+        "w": "one",
+        "s": 15.5,
+        "e": 15.76
+      },
+      {
+        "w": "customer",
+        "s": 15.76,
+        "e": 16.16
+      },
+      {
+        "w": "in",
+        "s": 16.16,
+        "e": 16.5
+      },
+      {
+        "w": "every",
+        "s": 16.5,
+        "e": 16.8
+      },
+      {
+        "w": "11",
+        "s": 16.8,
+        "e": 17.12
+      },
+      {
+        "w": "and",
+        "s": 17.12,
+        "e": 18.02
+      },
+      {
+        "w": "still",
+        "s": 18.02,
+        "e": 18.32
+      },
+      {
+        "w": "take",
+        "s": 18.32,
+        "e": 18.56
+      },
+      {
+        "w": "home",
+        "s": 18.56,
+        "e": 18.82
+      },
+      {
+        "w": "the",
+        "s": 18.82,
+        "e": 18.96
+      },
+      {
+        "w": "same",
+        "s": 18.96,
+        "e": 19.14
+      },
+      {
+        "w": "money.",
+        "s": 19.14,
+        "e": 19.4
+      },
+      {
+        "w": "So",
+        "s": 20.06,
+        "e": 20.42
+      },
+      {
+        "w": "I",
+        "s": 20.42,
+        "e": 20.52
+      },
+      {
+        "w": "looked",
+        "s": 20.52,
+        "e": 20.66
+      },
+      {
+        "w": "at",
+        "s": 20.66,
+        "e": 20.82
+      },
+      {
+        "w": "three",
+        "s": 20.82,
+        "e": 21.18
+      },
+      {
+        "w": "real",
+        "s": 21.18,
+        "e": 21.62
+      },
+      {
+        "w": "businesses",
+        "s": 21.62,
+        "e": 22.12
+      },
+      {
+        "w": "that",
+        "s": 22.12,
+        "e": 22.44
+      },
+      {
+        "w": "faced",
+        "s": 22.44,
+        "e": 22.74
+      },
+      {
+        "w": "this.",
+        "s": 22.74,
+        "e": 22.96
+      },
+      {
+        "w": "One",
+        "s": 23.54,
+        "e": 23.82
+      },
+      {
+        "w": "put",
+        "s": 23.82,
+        "e": 24.02
+      },
+      {
+        "w": "its",
+        "s": 24.02,
+        "e": 24.18
+      },
+      {
+        "w": "prices",
+        "s": 24.18,
+        "e": 24.52
+      },
+      {
+        "w": "up",
+        "s": 24.52,
+        "e": 24.74
+      },
+      {
+        "w": "250",
+        "s": 24.74,
+        "e": 25.3
+      },
+      {
+        "w": "%",
+        "s": 25.3,
+        "e": 25.92
+      },
+      {
+        "w": "and",
+        "s": 25.92,
+        "e": 26.58
+      },
+      {
+        "w": "grew",
+        "s": 26.58,
+        "e": 26.9
+      },
+      {
+        "w": "overnight.",
+        "s": 26.9,
+        "e": 27.4
+      },
+      {
+        "w": "One",
+        "s": 28.3,
+        "e": 28.54
+      },
+      {
+        "w": "lost",
+        "s": 28.54,
+        "e": 28.84
+      },
+      {
+        "w": "nearly",
+        "s": 28.84,
+        "e": 29.04
+      },
+      {
+        "w": "half",
+        "s": 29.04,
+        "e": 29.4
+      },
+      {
+        "w": "its",
+        "s": 29.4,
+        "e": 29.56
+      },
+      {
+        "w": "regulars",
+        "s": 29.56,
+        "e": 30.12
+      },
+      {
+        "w": "and",
+        "s": 30.12,
+        "e": 30.66
+      },
+      {
+        "w": "one",
+        "s": 30.66,
+        "e": 30.86
+      },
+      {
+        "w": "refuses",
+        "s": 30.86,
+        "e": 31.24
+      },
+      {
+        "w": "to",
+        "s": 31.24,
+        "e": 31.52
+      },
+      {
+        "w": "raise",
+        "s": 31.52,
+        "e": 31.72
+      },
+      {
+        "w": "one",
+        "s": 31.72,
+        "e": 32.0
+      },
+      {
+        "w": "single",
+        "s": 32.0,
+        "e": 32.4
+      },
+      {
+        "w": "price",
+        "s": 32.4,
+        "e": 32.8
+      },
+      {
+        "w": "no",
+        "s": 32.8,
+        "e": 33.04
+      },
+      {
+        "w": "matter",
+        "s": 33.04,
+        "e": 33.26
+      },
+      {
+        "w": "what",
+        "s": 33.26,
+        "e": 33.46
+      },
+      {
+        "w": "it",
+        "s": 33.46,
+        "e": 33.58
+      },
+      {
+        "w": "costs.",
+        "s": 33.58,
+        "e": 33.9
+      },
+      {
+        "w": "The",
+        "s": 34.92,
+        "e": 35.14
+      },
+      {
+        "w": "difference",
+        "s": 35.14,
+        "e": 35.4
+      },
+      {
+        "w": "between",
+        "s": 35.4,
+        "e": 35.74
+      },
+      {
+        "w": "them?",
+        "s": 35.74,
+        "e": 36.0
+      },
+      {
+        "w": "Mostly",
+        "s": 36.7,
+        "e": 37.12
+      },
+      {
+        "w": "one",
+        "s": 37.12,
+        "e": 37.38
+      },
+      {
+        "w": "sentence.",
+        "s": 37.38,
+        "e": 37.72
+      },
+      {
+        "w": "I'll",
+        "s": 38.28,
+        "e": 38.38
+      },
+      {
+        "w": "show",
+        "s": 38.38,
+        "e": 38.54
+      },
+      {
+        "w": "you",
+        "s": 38.54,
+        "e": 38.68
+      },
+      {
+        "w": "which",
+        "s": 38.68,
+        "e": 38.88
+      },
+      {
+        "w": "one.",
+        "s": 38.88,
+        "e": 39.16
+      }
+    ],
+    "wav": "voice/hook.wav"
+  },
+  {
+    "id": "maths",
+    "title": "The maths nobody does",
+    "text": "Let's do the maths first, because fear is bad at maths. Say you've got a hundred customers, paying a hundred pounds each. That's ten thousand. Put the price up ten percent. Now you only need ninety-one of them to stay, to make the same ten thousand. That's the one in eleven. But that's just revenue. Your profit is where it gets interesting. Say each job costs you sixty pounds to deliver, so you keep forty. At a hundred and ten, you keep fifty. Now you could lose one customer in five... and still make the same profit. With fewer jobs, fewer hours, and fewer headaches. Now flip it. Give a ten percent discount, and you keep thirty pounds a job. To stand still, you need a third more customers. A third. Just to stay where you were. And this isn't only small business maths. McKinsey looked at big companies and found that a one percent price rise, with the same sales, lifted operating profit by about eight percent. Nothing else you can change comes close. So why don't more of us do it?",
+    "source": "recording",
+    "dur": 65.6,
+    "words": [
+      {
+        "w": "Let's",
+        "s": 0.0,
+        "e": 0.76
+      },
+      {
+        "w": "do",
+        "s": 0.76,
+        "e": 0.88
+      },
+      {
+        "w": "the",
+        "s": 0.88,
+        "e": 1.0
+      },
+      {
+        "w": "maths",
+        "s": 1.0,
+        "e": 1.26
+      },
+      {
+        "w": "first",
+        "s": 1.26,
+        "e": 1.6
+      },
+      {
+        "w": "because",
+        "s": 1.6,
+        "e": 2.16
+      },
+      {
+        "w": "fear",
+        "s": 2.16,
+        "e": 2.6
+      },
+      {
+        "w": "is",
+        "s": 2.6,
+        "e": 2.78
+      },
+      {
+        "w": "bad",
+        "s": 2.78,
+        "e": 3.02
+      },
+      {
+        "w": "at",
+        "s": 3.02,
+        "e": 3.14
+      },
+      {
+        "w": "maths.",
+        "s": 3.14,
+        "e": 3.5
+      },
+      {
+        "w": "Say",
+        "s": 4.44,
+        "e": 4.78
+      },
+      {
+        "w": "you've",
+        "s": 4.78,
+        "e": 5.0
+      },
+      {
+        "w": "got",
+        "s": 5.0,
+        "e": 5.12
+      },
+      {
+        "w": "a",
+        "s": 5.12,
+        "e": 5.24
+      },
+      {
+        "w": "hundred",
+        "s": 5.24,
+        "e": 5.48
+      },
+      {
+        "w": "customers",
+        "s": 5.48,
+        "e": 6.02
+      },
+      {
+        "w": "paying",
+        "s": 6.02,
+        "e": 6.62
+      },
+      {
+        "w": "a",
+        "s": 6.62,
+        "e": 6.82
+      },
+      {
+        "w": "hundred",
+        "s": 6.82,
+        "e": 7.04
+      },
+      {
+        "w": "pounds",
+        "s": 7.04,
+        "e": 7.34
+      },
+      {
+        "w": "each,",
+        "s": 7.34,
+        "e": 7.64
+      },
+      {
+        "w": "that's",
+        "s": 8.18,
+        "e": 8.48
+      },
+      {
+        "w": "ten",
+        "s": 8.48,
+        "e": 8.68
+      },
+      {
+        "w": "thousand.",
+        "s": 8.68,
+        "e": 9.08
+      },
+      {
+        "w": "Put",
+        "s": 9.58,
+        "e": 9.76
+      },
+      {
+        "w": "the",
+        "s": 9.76,
+        "e": 9.9
+      },
+      {
+        "w": "price",
+        "s": 9.9,
+        "e": 10.2
+      },
+      {
+        "w": "up",
+        "s": 10.2,
+        "e": 10.38
+      },
+      {
+        "w": "ten",
+        "s": 10.38,
+        "e": 10.6
+      },
+      {
+        "w": "percent.",
+        "s": 10.6,
+        "e": 11.06
+      },
+      {
+        "w": "Now",
+        "s": 12.22,
+        "e": 12.7
+      },
+      {
+        "w": "you",
+        "s": 12.7,
+        "e": 12.84
+      },
+      {
+        "w": "only",
+        "s": 12.84,
+        "e": 13.04
+      },
+      {
+        "w": "need",
+        "s": 13.04,
+        "e": 13.24
+      },
+      {
+        "w": "ninety",
+        "s": 13.24,
+        "e": 13.52
+      },
+      {
+        "w": "one",
+        "s": 13.52,
+        "e": 13.74
+      },
+      {
+        "w": "of",
+        "s": 13.74,
+        "e": 13.86
+      },
+      {
+        "w": "them",
+        "s": 13.86,
+        "e": 14.0
+      },
+      {
+        "w": "to",
+        "s": 14.0,
+        "e": 14.14
+      },
+      {
+        "w": "stay,",
+        "s": 14.14,
+        "e": 14.46
+      },
+      {
+        "w": "to",
+        "s": 14.7,
+        "e": 14.86
+      },
+      {
+        "w": "make",
+        "s": 14.86,
+        "e": 14.98
+      },
+      {
+        "w": "the",
+        "s": 14.98,
+        "e": 15.14
+      },
+      {
+        "w": "same",
+        "s": 15.14,
+        "e": 15.36
+      },
+      {
+        "w": "ten",
+        "s": 15.36,
+        "e": 15.6
+      },
+      {
+        "w": "thousand.",
+        "s": 15.6,
+        "e": 16.04
+      },
+      {
+        "w": "That's",
+        "s": 16.6,
+        "e": 17.0
+      },
+      {
+        "w": "the",
+        "s": 17.0,
+        "e": 17.12
+      },
+      {
+        "w": "one",
+        "s": 17.12,
+        "e": 17.28
+      },
+      {
+        "w": "in",
+        "s": 17.28,
+        "e": 17.4
+      },
+      {
+        "w": "eleven.",
+        "s": 17.4,
+        "e": 17.72
+      },
+      {
+        "w": "But",
+        "s": 18.62,
+        "e": 19.1
+      },
+      {
+        "w": "that's",
+        "s": 19.1,
+        "e": 19.34
+      },
+      {
+        "w": "just",
+        "s": 19.34,
+        "e": 19.44
+      },
+      {
+        "w": "revenue,",
+        "s": 19.44,
+        "e": 19.82
+      },
+      {
+        "w": "your",
+        "s": 20.26,
+        "e": 20.42
+      },
+      {
+        "w": "profit",
+        "s": 20.42,
+        "e": 20.8
+      },
+      {
+        "w": "is",
+        "s": 20.8,
+        "e": 20.98
+      },
+      {
+        "w": "where",
+        "s": 20.98,
+        "e": 21.14
+      },
+      {
+        "w": "it",
+        "s": 21.14,
+        "e": 21.26
+      },
+      {
+        "w": "gets",
+        "s": 21.26,
+        "e": 21.42
+      },
+      {
+        "w": "interesting.",
+        "s": 21.42,
+        "e": 21.82
+      },
+      {
+        "w": "Say",
+        "s": 22.54,
+        "e": 22.86
+      },
+      {
+        "w": "each",
+        "s": 22.86,
+        "e": 23.06
+      },
+      {
+        "w": "job",
+        "s": 23.06,
+        "e": 23.28
+      },
+      {
+        "w": "costs",
+        "s": 23.28,
+        "e": 23.62
+      },
+      {
+        "w": "you",
+        "s": 23.62,
+        "e": 23.78
+      },
+      {
+        "w": "sixty",
+        "s": 23.78,
+        "e": 24.12
+      },
+      {
+        "w": "pounds",
+        "s": 24.12,
+        "e": 24.48
+      },
+      {
+        "w": "to",
+        "s": 24.48,
+        "e": 24.7
+      },
+      {
+        "w": "deliver,",
+        "s": 24.7,
+        "e": 25.02
+      },
+      {
+        "w": "so",
+        "s": 25.28,
+        "e": 25.48
+      },
+      {
+        "w": "you",
+        "s": 25.48,
+        "e": 25.64
+      },
+      {
+        "w": "keep",
+        "s": 25.64,
+        "e": 25.82
+      },
+      {
+        "w": "forty.",
+        "s": 25.82,
+        "e": 26.16
+      },
+      {
+        "w": "At",
+        "s": 26.78,
+        "e": 27.02
+      },
+      {
+        "w": "a",
+        "s": 27.02,
+        "e": 27.2
+      },
+      {
+        "w": "hundred",
+        "s": 27.2,
+        "e": 27.4
+      },
+      {
+        "w": "and",
+        "s": 27.4,
+        "e": 27.56
+      },
+      {
+        "w": "ten,",
+        "s": 27.56,
+        "e": 27.78
+      },
+      {
+        "w": "you",
+        "s": 28.08,
+        "e": 29.06
+      },
+      {
+        "w": "keep",
+        "s": 29.06,
+        "e": 29.28
+      },
+      {
+        "w": "fifty.",
+        "s": 29.28,
+        "e": 29.62
+      },
+      {
+        "w": "Now",
+        "s": 30.18,
+        "e": 30.46
+      },
+      {
+        "w": "you",
+        "s": 30.46,
+        "e": 30.66
+      },
+      {
+        "w": "could",
+        "s": 30.66,
+        "e": 30.82
+      },
+      {
+        "w": "lose",
+        "s": 30.82,
+        "e": 31.0
+      },
+      {
+        "w": "one",
+        "s": 31.0,
+        "e": 31.24
+      },
+      {
+        "w": "customer",
+        "s": 31.24,
+        "e": 31.62
+      },
+      {
+        "w": "in",
+        "s": 31.62,
+        "e": 31.9
+      },
+      {
+        "w": "five",
+        "s": 31.9,
+        "e": 32.32
+      },
+      {
+        "w": "and",
+        "s": 32.32,
+        "e": 32.64
+      },
+      {
+        "w": "still",
+        "s": 32.64,
+        "e": 32.9
+      },
+      {
+        "w": "make",
+        "s": 32.9,
+        "e": 33.08
+      },
+      {
+        "w": "the",
+        "s": 33.08,
+        "e": 33.24
+      },
+      {
+        "w": "same",
+        "s": 33.24,
+        "e": 33.44
+      },
+      {
+        "w": "profit,",
+        "s": 33.44,
+        "e": 33.84
+      },
+      {
+        "w": "with",
+        "s": 34.24,
+        "e": 34.46
+      },
+      {
+        "w": "fewer",
+        "s": 34.46,
+        "e": 34.72
+      },
+      {
+        "w": "jobs,",
+        "s": 34.72,
+        "e": 35.18
+      },
+      {
+        "w": "fewer",
+        "s": 35.36,
+        "e": 35.52
+      },
+      {
+        "w": "hours,",
+        "s": 35.52,
+        "e": 35.9
+      },
+      {
+        "w": "and",
+        "s": 36.08,
+        "e": 36.1
+      },
+      {
+        "w": "fewer",
+        "s": 36.1,
+        "e": 36.34
+      },
+      {
+        "w": "headaches.",
+        "s": 36.34,
+        "e": 36.68
+      },
+      {
+        "w": "Now",
+        "s": 37.88,
+        "e": 38.02
+      },
+      {
+        "w": "flip",
+        "s": 38.02,
+        "e": 38.26
+      },
+      {
+        "w": "it,",
+        "s": 38.26,
+        "e": 38.48
+      },
+      {
+        "w": "give",
+        "s": 39.02,
+        "e": 39.16
+      },
+      {
+        "w": "a",
+        "s": 39.16,
+        "e": 39.28
+      },
+      {
+        "w": "ten",
+        "s": 39.28,
+        "e": 39.44
+      },
+      {
+        "w": "percent",
+        "s": 39.44,
+        "e": 39.74
+      },
+      {
+        "w": "discount,",
+        "s": 39.74,
+        "e": 40.18
+      },
+      {
+        "w": "and",
+        "s": 40.52,
+        "e": 40.66
+      },
+      {
+        "w": "you",
+        "s": 40.66,
+        "e": 40.78
+      },
+      {
+        "w": "keep",
+        "s": 40.78,
+        "e": 40.94
+      },
+      {
+        "w": "thirty",
+        "s": 40.94,
+        "e": 41.18
+      },
+      {
+        "w": "pounds",
+        "s": 41.18,
+        "e": 41.46
+      },
+      {
+        "w": "a",
+        "s": 41.46,
+        "e": 41.6
+      },
+      {
+        "w": "job.",
+        "s": 41.6,
+        "e": 41.86
+      },
+      {
+        "w": "To",
+        "s": 42.4,
+        "e": 42.52
+      },
+      {
+        "w": "stand",
+        "s": 42.52,
+        "e": 42.8
+      },
+      {
+        "w": "still,",
+        "s": 42.8,
+        "e": 43.06
+      },
+      {
+        "w": "you",
+        "s": 43.22,
+        "e": 43.3
+      },
+      {
+        "w": "need",
+        "s": 43.3,
+        "e": 43.46
+      },
+      {
+        "w": "a",
+        "s": 43.46,
+        "e": 43.6
+      },
+      {
+        "w": "third",
+        "s": 43.6,
+        "e": 43.78
+      },
+      {
+        "w": "more",
+        "s": 43.78,
+        "e": 43.98
+      },
+      {
+        "w": "customers.",
+        "s": 43.98,
+        "e": 44.34
+      },
+      {
+        "w": "A",
+        "s": 44.94,
+        "e": 45.1
+      },
+      {
+        "w": "third,",
+        "s": 45.1,
+        "e": 45.44
+      },
+      {
+        "w": "just",
+        "s": 46.06,
+        "e": 46.24
+      },
+      {
+        "w": "to",
+        "s": 46.24,
+        "e": 46.42
+      },
+      {
+        "w": "stay",
+        "s": 46.42,
+        "e": 46.6
+      },
+      {
+        "w": "where",
+        "s": 46.6,
+        "e": 46.78
+      },
+      {
+        "w": "you",
+        "s": 46.78,
+        "e": 46.94
+      },
+      {
+        "w": "were.",
+        "s": 46.94,
+        "e": 47.16
+      },
+      {
+        "w": "And",
+        "s": 47.82,
+        "e": 48.08
+      },
+      {
+        "w": "this",
+        "s": 48.08,
+        "e": 48.26
+      },
+      {
+        "w": "isn't",
+        "s": 48.26,
+        "e": 48.54
+      },
+      {
+        "w": "only",
+        "s": 48.54,
+        "e": 48.78
+      },
+      {
+        "w": "small",
+        "s": 48.78,
+        "e": 49.1
+      },
+      {
+        "w": "business",
+        "s": 49.1,
+        "e": 49.4
+      },
+      {
+        "w": "maths.",
+        "s": 49.4,
+        "e": 49.84
+      },
+      {
+        "w": "McKinsey",
+        "s": 51.44,
+        "e": 51.92
+      },
+      {
+        "w": "looked",
+        "s": 51.92,
+        "e": 52.14
+      },
+      {
+        "w": "at",
+        "s": 52.14,
+        "e": 52.32
+      },
+      {
+        "w": "big",
+        "s": 52.32,
+        "e": 52.5
+      },
+      {
+        "w": "companies",
+        "s": 52.5,
+        "e": 52.86
+      },
+      {
+        "w": "and",
+        "s": 52.86,
+        "e": 53.14
+      },
+      {
+        "w": "found",
+        "s": 53.14,
+        "e": 53.34
+      },
+      {
+        "w": "that",
+        "s": 53.34,
+        "e": 53.5
+      },
+      {
+        "w": "a",
+        "s": 53.5,
+        "e": 53.6
+      },
+      {
+        "w": "one",
+        "s": 53.6,
+        "e": 53.84
+      },
+      {
+        "w": "percent",
+        "s": 53.84,
+        "e": 54.2
+      },
+      {
+        "w": "price",
+        "s": 54.2,
+        "e": 54.54
+      },
+      {
+        "w": "rise",
+        "s": 54.54,
+        "e": 54.98
+      },
+      {
+        "w": "with",
+        "s": 54.98,
+        "e": 55.54
+      },
+      {
+        "w": "the",
+        "s": 55.54,
+        "e": 55.68
+      },
+      {
+        "w": "same",
+        "s": 55.68,
+        "e": 55.9
+      },
+      {
+        "w": "sales",
+        "s": 55.9,
+        "e": 56.42
+      },
+      {
+        "w": "lifted",
+        "s": 56.42,
+        "e": 57.12
+      },
+      {
+        "w": "operating",
+        "s": 57.12,
+        "e": 57.58
+      },
+      {
+        "w": "profit",
+        "s": 57.58,
+        "e": 57.98
+      },
+      {
+        "w": "by",
+        "s": 57.98,
+        "e": 58.24
+      },
+      {
+        "w": "about",
+        "s": 58.24,
+        "e": 58.44
+      },
+      {
+        "w": "eight",
+        "s": 58.44,
+        "e": 58.66
+      },
+      {
+        "w": "percent.",
+        "s": 58.66,
+        "e": 59.14
+      },
+      {
+        "w": "Nothing",
+        "s": 59.72,
+        "e": 60.16
+      },
+      {
+        "w": "else",
+        "s": 60.16,
+        "e": 60.4
+      },
+      {
+        "w": "you",
+        "s": 60.4,
+        "e": 60.54
+      },
+      {
+        "w": "can",
+        "s": 60.54,
+        "e": 60.7
+      },
+      {
+        "w": "change",
+        "s": 60.7,
+        "e": 61.04
+      },
+      {
+        "w": "comes",
+        "s": 61.04,
+        "e": 61.36
+      },
+      {
+        "w": "close.",
+        "s": 61.36,
+        "e": 61.74
+      },
+      {
+        "w": "So",
+        "s": 62.74,
+        "e": 63.16
+      },
+      {
+        "w": "why",
+        "s": 63.16,
+        "e": 63.36
+      },
+      {
+        "w": "don't",
+        "s": 63.36,
+        "e": 63.54
+      },
+      {
+        "w": "more",
+        "s": 63.54,
+        "e": 63.7
+      },
+      {
+        "w": "of",
+        "s": 63.7,
+        "e": 63.82
+      },
+      {
+        "w": "us",
+        "s": 63.82,
+        "e": 63.96
+      },
+      {
+        "w": "do",
+        "s": 63.96,
+        "e": 64.14
+      },
+      {
+        "w": "it?",
+        "s": 64.14,
+        "e": 64.32
+      }
+    ],
+    "wav": "voice/maths.wav"
+  },
+  {
+    "id": "fear",
+    "title": "Why it feels so dangerous",
+    "text": "Because customers really do judge prices. Not just with their wallet. Morally. In nineteen eighty-six, Daniel Kahneman and two colleagues rang people up and asked them a simple question. A hardware store sells snow shovels for fifteen dollars. The morning after a big snowstorm, it raises the price to twenty. Is that fair? Eighty-two percent said, unfair. That's the fear you're feeling, and it's real. But the same study found something most owners never hear. When a business raised its price because its own costs went up, people said that was fair. Same price rise. Different reason. Completely different reaction. So the question isn't really, can I raise my prices? It's, can I explain why?",
+    "source": "recording",
+    "dur": 46.58,
+    "words": [
+      {
+        "w": "Because",
+        "s": 0.0,
+        "e": 0.44
+      },
+      {
+        "w": "customers",
+        "s": 0.44,
+        "e": 0.84
+      },
+      {
+        "w": "really",
+        "s": 0.84,
+        "e": 1.22
+      },
+      {
+        "w": "do",
+        "s": 1.22,
+        "e": 1.4
+      },
+      {
+        "w": "judge",
+        "s": 1.4,
+        "e": 1.72
+      },
+      {
+        "w": "prices,",
+        "s": 1.72,
+        "e": 2.2
+      },
+      {
+        "w": "not",
+        "s": 2.5,
+        "e": 2.96
+      },
+      {
+        "w": "just",
+        "s": 2.96,
+        "e": 3.24
+      },
+      {
+        "w": "with",
+        "s": 3.24,
+        "e": 3.48
+      },
+      {
+        "w": "their",
+        "s": 3.48,
+        "e": 3.62
+      },
+      {
+        "w": "wallet,",
+        "s": 3.62,
+        "e": 3.98
+      },
+      {
+        "w": "morally.",
+        "s": 4.28,
+        "e": 4.72
+      },
+      {
+        "w": "In",
+        "s": 5.88,
+        "e": 6.06
+      },
+      {
+        "w": "1986,",
+        "s": 6.06,
+        "e": 6.68
+      },
+      {
+        "w": "Daniel",
+        "s": 7.22,
+        "e": 7.46
+      },
+      {
+        "w": "Kahneman",
+        "s": 7.46,
+        "e": 8.04
+      },
+      {
+        "w": "and",
+        "s": 8.04,
+        "e": 8.4
+      },
+      {
+        "w": "two",
+        "s": 8.4,
+        "e": 8.6
+      },
+      {
+        "w": "colleagues",
+        "s": 8.6,
+        "e": 9.02
+      },
+      {
+        "w": "rang",
+        "s": 9.02,
+        "e": 9.36
+      },
+      {
+        "w": "people",
+        "s": 9.36,
+        "e": 9.68
+      },
+      {
+        "w": "up",
+        "s": 9.68,
+        "e": 9.98
+      },
+      {
+        "w": "and",
+        "s": 9.98,
+        "e": 10.52
+      },
+      {
+        "w": "asked",
+        "s": 10.52,
+        "e": 10.82
+      },
+      {
+        "w": "them",
+        "s": 10.82,
+        "e": 10.98
+      },
+      {
+        "w": "a",
+        "s": 10.98,
+        "e": 11.06
+      },
+      {
+        "w": "simple",
+        "s": 11.06,
+        "e": 11.38
+      },
+      {
+        "w": "question.",
+        "s": 11.38,
+        "e": 11.86
+      },
+      {
+        "w": "A",
+        "s": 13.04,
+        "e": 13.14
+      },
+      {
+        "w": "hardware",
+        "s": 13.14,
+        "e": 13.44
+      },
+      {
+        "w": "store",
+        "s": 13.44,
+        "e": 13.8
+      },
+      {
+        "w": "sells",
+        "s": 13.8,
+        "e": 14.12
+      },
+      {
+        "w": "snow",
+        "s": 14.12,
+        "e": 14.46
+      },
+      {
+        "w": "shovels",
+        "s": 14.46,
+        "e": 14.92
+      },
+      {
+        "w": "for",
+        "s": 14.92,
+        "e": 15.04
+      },
+      {
+        "w": "$15.",
+        "s": 15.04,
+        "e": 15.52
+      },
+      {
+        "w": "The",
+        "s": 16.36,
+        "e": 16.56
+      },
+      {
+        "w": "morning",
+        "s": 16.56,
+        "e": 16.82
+      },
+      {
+        "w": "after",
+        "s": 16.82,
+        "e": 17.14
+      },
+      {
+        "w": "a",
+        "s": 17.14,
+        "e": 17.3
+      },
+      {
+        "w": "big",
+        "s": 17.3,
+        "e": 17.44
+      },
+      {
+        "w": "snowstorm,",
+        "s": 17.44,
+        "e": 18.06
+      },
+      {
+        "w": "it",
+        "s": 18.16,
+        "e": 18.24
+      },
+      {
+        "w": "raises",
+        "s": 18.24,
+        "e": 18.52
+      },
+      {
+        "w": "the",
+        "s": 18.52,
+        "e": 18.74
+      },
+      {
+        "w": "price",
+        "s": 18.74,
+        "e": 18.98
+      },
+      {
+        "w": "to",
+        "s": 18.98,
+        "e": 19.2
+      },
+      {
+        "w": "$20.",
+        "s": 19.2,
+        "e": 19.5
+      },
+      {
+        "w": "Is",
+        "s": 20.02,
+        "e": 20.16
+      },
+      {
+        "w": "that",
+        "s": 20.16,
+        "e": 20.34
+      },
+      {
+        "w": "fair?",
+        "s": 20.34,
+        "e": 20.6
+      },
+      {
+        "w": "82",
+        "s": 21.4,
+        "e": 21.9
+      },
+      {
+        "w": "%",
+        "s": 21.9,
+        "e": 22.3
+      },
+      {
+        "w": "said,",
+        "s": 22.3,
+        "e": 22.66
+      },
+      {
+        "w": "unfair.",
+        "s": 22.8,
+        "e": 23.22
+      },
+      {
+        "w": "That's",
+        "s": 23.92,
+        "e": 24.24
+      },
+      {
+        "w": "the",
+        "s": 24.24,
+        "e": 24.36
+      },
+      {
+        "w": "fear",
+        "s": 24.36,
+        "e": 24.6
+      },
+      {
+        "w": "you're",
+        "s": 24.6,
+        "e": 24.8
+      },
+      {
+        "w": "feeling,",
+        "s": 24.8,
+        "e": 25.1
+      },
+      {
+        "w": "and",
+        "s": 25.38,
+        "e": 25.52
+      },
+      {
+        "w": "it's",
+        "s": 25.52,
+        "e": 25.7
+      },
+      {
+        "w": "real.",
+        "s": 25.7,
+        "e": 25.96
+      },
+      {
+        "w": "But",
+        "s": 25.96,
+        "e": 26.52
+      },
+      {
+        "w": "the",
+        "s": 26.52,
+        "e": 27.26
+      },
+      {
+        "w": "same",
+        "s": 27.26,
+        "e": 27.5
+      },
+      {
+        "w": "study",
+        "s": 27.5,
+        "e": 27.8
+      },
+      {
+        "w": "found",
+        "s": 27.8,
+        "e": 28.12
+      },
+      {
+        "w": "something",
+        "s": 28.12,
+        "e": 28.46
+      },
+      {
+        "w": "most",
+        "s": 28.46,
+        "e": 28.78
+      },
+      {
+        "w": "owners",
+        "s": 28.78,
+        "e": 29.18
+      },
+      {
+        "w": "never",
+        "s": 29.18,
+        "e": 29.54
+      },
+      {
+        "w": "hear.",
+        "s": 29.54,
+        "e": 29.9
+      },
+      {
+        "w": "When",
+        "s": 30.58,
+        "e": 30.7
+      },
+      {
+        "w": "a",
+        "s": 30.7,
+        "e": 30.8
+      },
+      {
+        "w": "business",
+        "s": 30.8,
+        "e": 31.08
+      },
+      {
+        "w": "raised",
+        "s": 31.08,
+        "e": 31.52
+      },
+      {
+        "w": "its",
+        "s": 31.52,
+        "e": 31.68
+      },
+      {
+        "w": "price",
+        "s": 31.68,
+        "e": 32.06
+      },
+      {
+        "w": "because",
+        "s": 32.06,
+        "e": 32.52
+      },
+      {
+        "w": "its",
+        "s": 32.52,
+        "e": 32.78
+      },
+      {
+        "w": "own",
+        "s": 32.78,
+        "e": 33.04
+      },
+      {
+        "w": "costs",
+        "s": 33.04,
+        "e": 33.48
+      },
+      {
+        "w": "went",
+        "s": 33.48,
+        "e": 33.66
+      },
+      {
+        "w": "up,",
+        "s": 33.66,
+        "e": 33.94
+      },
+      {
+        "w": "people",
+        "s": 34.4,
+        "e": 34.56
+      },
+      {
+        "w": "said",
+        "s": 34.56,
+        "e": 34.8
+      },
+      {
+        "w": "that",
+        "s": 34.8,
+        "e": 34.98
+      },
+      {
+        "w": "was",
+        "s": 34.98,
+        "e": 35.16
+      },
+      {
+        "w": "fair.",
+        "s": 35.16,
+        "e": 35.48
+      },
+      {
+        "w": "Same",
+        "s": 36.48,
+        "e": 36.72
+      },
+      {
+        "w": "price",
+        "s": 36.72,
+        "e": 36.98
+      },
+      {
+        "w": "rise,",
+        "s": 36.98,
+        "e": 37.36
+      },
+      {
+        "w": "different",
+        "s": 37.8,
+        "e": 38.04
+      },
+      {
+        "w": "reason,",
+        "s": 38.04,
+        "e": 38.48
+      },
+      {
+        "w": "completely",
+        "s": 38.92,
+        "e": 39.3
+      },
+      {
+        "w": "different",
+        "s": 39.3,
+        "e": 39.62
+      },
+      {
+        "w": "reaction.",
+        "s": 39.62,
+        "e": 40.12
+      },
+      {
+        "w": "So",
+        "s": 41.22,
+        "e": 41.46
+      },
+      {
+        "w": "the",
+        "s": 41.46,
+        "e": 41.56
+      },
+      {
+        "w": "question",
+        "s": 41.56,
+        "e": 41.9
+      },
+      {
+        "w": "isn't",
+        "s": 41.9,
+        "e": 42.34
+      },
+      {
+        "w": "really,",
+        "s": 42.34,
+        "e": 42.6
+      },
+      {
+        "w": "can",
+        "s": 42.82,
+        "e": 42.9
+      },
+      {
+        "w": "I",
+        "s": 42.9,
+        "e": 43.06
+      },
+      {
+        "w": "raise",
+        "s": 43.06,
+        "e": 43.32
+      },
+      {
+        "w": "my",
+        "s": 43.32,
+        "e": 43.46
+      },
+      {
+        "w": "prices?",
+        "s": 43.46,
+        "e": 43.84
+      },
+      {
+        "w": "Can",
+        "s": 44.26,
+        "e": 44.38
+      },
+      {
+        "w": "I",
+        "s": 44.38,
+        "e": 44.82
+      },
+      {
+        "w": "explain",
+        "s": 44.82,
+        "e": 45.08
+      },
+      {
+        "w": "why?",
+        "s": 45.08,
+        "e": 45.44
+      }
+    ],
+    "wav": "voice/fear.wav"
+  },
+  {
+    "id": "baremetrics",
+    "title": "The one that worked",
+    "text": "Here's a company that did it. Then wrote down everything they got wrong. Baremetrics is a small software company. For eight years, they never raised their price. Not once. In twenty twenty-two, they put it up by two hundred and fifty percent. And their general manager wrote: \"Practically overnight, our M R R increased by over eighty-six percent.\" That's monthly revenue, almost doubled, in one move. But here's the part I actually find useful. The announcement email took about five minutes to read. It didn't even include the new prices. So when the bills arrived, the angriest customers weren't angry about the price. They believed nobody had told them. He ended up on about a hundred calls with customers, over three months. And his lesson, in his own words, was this. \"It's not what you did, it's how you did it.\" The reason I'm telling you this is that the price was never the problem. The surprise was. A short, clear message, with the new number in it, would have saved him most of those calls.",
+    "source": "recording",
+    "dur": 65.72,
+    "words": [
+      {
+        "w": "Here's",
+        "s": 0.0,
+        "e": 0.76
+      },
+      {
+        "w": "a",
+        "s": 0.76,
+        "e": 0.86
+      },
+      {
+        "w": "company",
+        "s": 0.86,
+        "e": 1.08
+      },
+      {
+        "w": "that",
+        "s": 1.08,
+        "e": 1.32
+      },
+      {
+        "w": "did",
+        "s": 1.32,
+        "e": 1.52
+      },
+      {
+        "w": "it,",
+        "s": 1.52,
+        "e": 1.72
+      },
+      {
+        "w": "then",
+        "s": 2.14,
+        "e": 2.56
+      },
+      {
+        "w": "wrote",
+        "s": 2.56,
+        "e": 2.86
+      },
+      {
+        "w": "down",
+        "s": 2.86,
+        "e": 3.12
+      },
+      {
+        "w": "everything",
+        "s": 3.12,
+        "e": 3.58
+      },
+      {
+        "w": "they",
+        "s": 3.58,
+        "e": 3.88
+      },
+      {
+        "w": "got",
+        "s": 3.88,
+        "e": 4.06
+      },
+      {
+        "w": "wrong.",
+        "s": 4.06,
+        "e": 4.34
+      },
+      {
+        "w": "Baremetrics",
+        "s": 5.3,
+        "e": 5.88
+      },
+      {
+        "w": "is",
+        "s": 5.88,
+        "e": 6.12
+      },
+      {
+        "w": "a",
+        "s": 6.12,
+        "e": 6.26
+      },
+      {
+        "w": "small",
+        "s": 6.26,
+        "e": 6.54
+      },
+      {
+        "w": "software",
+        "s": 6.54,
+        "e": 6.96
+      },
+      {
+        "w": "company.",
+        "s": 6.96,
+        "e": 7.34
+      },
+      {
+        "w": "For",
+        "s": 7.7,
+        "e": 7.84
+      },
+      {
+        "w": "eight",
+        "s": 7.84,
+        "e": 8.12
+      },
+      {
+        "w": "years,",
+        "s": 8.12,
+        "e": 8.5
+      },
+      {
+        "w": "they",
+        "s": 8.8,
+        "e": 8.92
+      },
+      {
+        "w": "never",
+        "s": 8.92,
+        "e": 9.2
+      },
+      {
+        "w": "raised",
+        "s": 9.2,
+        "e": 9.52
+      },
+      {
+        "w": "their",
+        "s": 9.52,
+        "e": 9.68
+      },
+      {
+        "w": "price,",
+        "s": 9.68,
+        "e": 10.1
+      },
+      {
+        "w": "not",
+        "s": 10.32,
+        "e": 10.52
+      },
+      {
+        "w": "once.",
+        "s": 10.52,
+        "e": 10.94
+      },
+      {
+        "w": "In",
+        "s": 11.98,
+        "e": 12.28
+      },
+      {
+        "w": "2022,",
+        "s": 12.28,
+        "e": 12.8
+      },
+      {
+        "w": "they",
+        "s": 13.48,
+        "e": 13.7
+      },
+      {
+        "w": "put",
+        "s": 13.7,
+        "e": 13.88
+      },
+      {
+        "w": "it",
+        "s": 13.88,
+        "e": 13.98
+      },
+      {
+        "w": "up",
+        "s": 13.98,
+        "e": 14.06
+      },
+      {
+        "w": "by",
+        "s": 14.06,
+        "e": 14.24
+      },
+      {
+        "w": "250%.",
+        "s": 14.24,
+        "e": 15.78
+      },
+      {
+        "w": "And",
+        "s": 15.78,
+        "e": 16.72
+      },
+      {
+        "w": "their",
+        "s": 16.72,
+        "e": 16.82
+      },
+      {
+        "w": "general",
+        "s": 16.82,
+        "e": 17.08
+      },
+      {
+        "w": "manager",
+        "s": 17.08,
+        "e": 17.5
+      },
+      {
+        "w": "wrote,",
+        "s": 17.5,
+        "e": 17.82
+      },
+      {
+        "w": "practically",
+        "s": 18.48,
+        "e": 18.84
+      },
+      {
+        "w": "overnight,",
+        "s": 18.84,
+        "e": 19.44
+      },
+      {
+        "w": "our",
+        "s": 19.7,
+        "e": 19.8
+      },
+      {
+        "w": "MRR",
+        "s": 19.8,
+        "e": 20.46
+      },
+      {
+        "w": "increased",
+        "s": 20.46,
+        "e": 20.88
+      },
+      {
+        "w": "by",
+        "s": 20.88,
+        "e": 21.18
+      },
+      {
+        "w": "over",
+        "s": 21.18,
+        "e": 21.46
+      },
+      {
+        "w": "86%.",
+        "s": 21.46,
+        "e": 22.38
+      },
+      {
+        "w": "That's",
+        "s": 23.16,
+        "e": 23.46
+      },
+      {
+        "w": "monthly",
+        "s": 23.46,
+        "e": 23.74
+      },
+      {
+        "w": "revenue",
+        "s": 23.74,
+        "e": 24.22
+      },
+      {
+        "w": "almost",
+        "s": 24.22,
+        "e": 24.96
+      },
+      {
+        "w": "doubled",
+        "s": 24.96,
+        "e": 25.34
+      },
+      {
+        "w": "in",
+        "s": 25.34,
+        "e": 25.56
+      },
+      {
+        "w": "one",
+        "s": 25.56,
+        "e": 25.8
+      },
+      {
+        "w": "move.",
+        "s": 25.8,
+        "e": 26.16
+      },
+      {
+        "w": "But",
+        "s": 26.82,
+        "e": 27.3
+      },
+      {
+        "w": "here's",
+        "s": 27.3,
+        "e": 27.56
+      },
+      {
+        "w": "the",
+        "s": 27.56,
+        "e": 27.66
+      },
+      {
+        "w": "part",
+        "s": 27.66,
+        "e": 27.92
+      },
+      {
+        "w": "I",
+        "s": 27.92,
+        "e": 28.12
+      },
+      {
+        "w": "actually",
+        "s": 28.12,
+        "e": 28.5
+      },
+      {
+        "w": "find",
+        "s": 28.5,
+        "e": 28.8
+      },
+      {
+        "w": "useful.",
+        "s": 28.8,
+        "e": 29.18
+      },
+      {
+        "w": "The",
+        "s": 29.65,
+        "e": 29.9
+      },
+      {
+        "w": "announcement",
+        "s": 29.9,
+        "e": 30.22
+      },
+      {
+        "w": "email",
+        "s": 30.22,
+        "e": 30.66
+      },
+      {
+        "w": "took",
+        "s": 30.66,
+        "e": 30.92
+      },
+      {
+        "w": "about",
+        "s": 30.92,
+        "e": 31.14
+      },
+      {
+        "w": "five",
+        "s": 31.14,
+        "e": 31.56
+      },
+      {
+        "w": "minutes",
+        "s": 31.56,
+        "e": 31.88
+      },
+      {
+        "w": "to",
+        "s": 31.88,
+        "e": 32.18
+      },
+      {
+        "w": "read.",
+        "s": 32.18,
+        "e": 32.44
+      },
+      {
+        "w": "It",
+        "s": 33.1,
+        "e": 33.36
+      },
+      {
+        "w": "didn't",
+        "s": 33.36,
+        "e": 33.68
+      },
+      {
+        "w": "even",
+        "s": 33.68,
+        "e": 33.86
+      },
+      {
+        "w": "include",
+        "s": 33.86,
+        "e": 34.3
+      },
+      {
+        "w": "the",
+        "s": 34.3,
+        "e": 34.48
+      },
+      {
+        "w": "new",
+        "s": 34.48,
+        "e": 34.62
+      },
+      {
+        "w": "prices.",
+        "s": 34.62,
+        "e": 35.0
+      },
+      {
+        "w": "So",
+        "s": 36.06,
+        "e": 36.56
+      },
+      {
+        "w": "when",
+        "s": 36.56,
+        "e": 36.7
+      },
+      {
+        "w": "the",
+        "s": 36.7,
+        "e": 36.8
+      },
+      {
+        "w": "bills",
+        "s": 36.8,
+        "e": 37.02
+      },
+      {
+        "w": "arrived,",
+        "s": 37.02,
+        "e": 37.56
+      },
+      {
+        "w": "the",
+        "s": 37.98,
+        "e": 38.06
+      },
+      {
+        "w": "angriest",
+        "s": 38.06,
+        "e": 38.58
+      },
+      {
+        "w": "customers",
+        "s": 38.58,
+        "e": 39.02
+      },
+      {
+        "w": "weren't",
+        "s": 39.02,
+        "e": 39.7
+      },
+      {
+        "w": "angry",
+        "s": 39.7,
+        "e": 40.08
+      },
+      {
+        "w": "about",
+        "s": 40.08,
+        "e": 40.32
+      },
+      {
+        "w": "the",
+        "s": 40.32,
+        "e": 40.48
+      },
+      {
+        "w": "price.",
+        "s": 40.48,
+        "e": 40.8
+      },
+      {
+        "w": "They",
+        "s": 41.28,
+        "e": 41.46
+      },
+      {
+        "w": "believed",
+        "s": 41.46,
+        "e": 41.74
+      },
+      {
+        "w": "nobody",
+        "s": 41.74,
+        "e": 42.16
+      },
+      {
+        "w": "had",
+        "s": 42.16,
+        "e": 42.34
+      },
+      {
+        "w": "told",
+        "s": 42.34,
+        "e": 42.56
+      },
+      {
+        "w": "them.",
+        "s": 42.56,
+        "e": 42.78
+      },
+      {
+        "w": "He",
+        "s": 44.04,
+        "e": 44.28
+      },
+      {
+        "w": "ended",
+        "s": 44.28,
+        "e": 44.54
+      },
+      {
+        "w": "up",
+        "s": 44.54,
+        "e": 44.74
+      },
+      {
+        "w": "on",
+        "s": 44.74,
+        "e": 44.96
+      },
+      {
+        "w": "about",
+        "s": 44.96,
+        "e": 45.12
+      },
+      {
+        "w": "100",
+        "s": 45.12,
+        "e": 45.6
+      },
+      {
+        "w": "calls",
+        "s": 45.6,
+        "e": 45.98
+      },
+      {
+        "w": "with",
+        "s": 45.98,
+        "e": 46.2
+      },
+      {
+        "w": "customers",
+        "s": 46.2,
+        "e": 46.62
+      },
+      {
+        "w": "over",
+        "s": 46.62,
+        "e": 47.0
+      },
+      {
+        "w": "three",
+        "s": 47.0,
+        "e": 47.32
+      },
+      {
+        "w": "months.",
+        "s": 47.32,
+        "e": 47.64
+      },
+      {
+        "w": "And",
+        "s": 47.86,
+        "e": 48.1
+      },
+      {
+        "w": "his",
+        "s": 48.1,
+        "e": 48.3
+      },
+      {
+        "w": "lesson",
+        "s": 48.3,
+        "e": 48.72
+      },
+      {
+        "w": "in",
+        "s": 48.72,
+        "e": 48.92
+      },
+      {
+        "w": "his",
+        "s": 48.92,
+        "e": 49.06
+      },
+      {
+        "w": "own",
+        "s": 49.06,
+        "e": 49.3
+      },
+      {
+        "w": "words",
+        "s": 49.3,
+        "e": 49.66
+      },
+      {
+        "w": "was",
+        "s": 49.66,
+        "e": 49.86
+      },
+      {
+        "w": "this,",
+        "s": 49.86,
+        "e": 50.18
+      },
+      {
+        "w": "it's",
+        "s": 50.66,
+        "e": 50.84
+      },
+      {
+        "w": "not",
+        "s": 50.84,
+        "e": 51.04
+      },
+      {
+        "w": "what",
+        "s": 51.04,
+        "e": 51.22
+      },
+      {
+        "w": "you",
+        "s": 51.22,
+        "e": 51.4
+      },
+      {
+        "w": "did,",
+        "s": 51.4,
+        "e": 51.66
+      },
+      {
+        "w": "it's",
+        "s": 51.84,
+        "e": 51.96
+      },
+      {
+        "w": "how",
+        "s": 51.96,
+        "e": 52.2
+      },
+      {
+        "w": "you",
+        "s": 52.2,
+        "e": 52.4
+      },
+      {
+        "w": "did",
+        "s": 52.4,
+        "e": 52.6
+      },
+      {
+        "w": "it.",
+        "s": 52.6,
+        "e": 52.76
+      },
+      {
+        "w": "The",
+        "s": 53.76,
+        "e": 54.14
+      },
+      {
+        "w": "reason",
+        "s": 54.14,
+        "e": 54.34
+      },
+      {
+        "w": "I'm",
+        "s": 54.34,
+        "e": 54.54
+      },
+      {
+        "w": "telling",
+        "s": 54.54,
+        "e": 54.76
+      },
+      {
+        "w": "you",
+        "s": 54.76,
+        "e": 54.94
+      },
+      {
+        "w": "this",
+        "s": 54.94,
+        "e": 55.22
+      },
+      {
+        "w": "is",
+        "s": 55.22,
+        "e": 55.46
+      },
+      {
+        "w": "that",
+        "s": 55.46,
+        "e": 55.58
+      },
+      {
+        "w": "the",
+        "s": 55.58,
+        "e": 55.68
+      },
+      {
+        "w": "price",
+        "s": 55.68,
+        "e": 55.96
+      },
+      {
+        "w": "was",
+        "s": 55.96,
+        "e": 56.16
+      },
+      {
+        "w": "never",
+        "s": 56.16,
+        "e": 56.42
+      },
+      {
+        "w": "the",
+        "s": 56.42,
+        "e": 56.58
+      },
+      {
+        "w": "problem.",
+        "s": 56.58,
+        "e": 56.98
+      },
+      {
+        "w": "The",
+        "s": 57.3,
+        "e": 57.6
+      },
+      {
+        "w": "surprise",
+        "s": 57.6,
+        "e": 58.02
+      },
+      {
+        "w": "was,",
+        "s": 58.02,
+        "e": 58.42
+      },
+      {
+        "w": "a",
+        "s": 58.9,
+        "e": 60.08
+      },
+      {
+        "w": "short,",
+        "s": 60.08,
+        "e": 60.4
+      },
+      {
+        "w": "clear",
+        "s": 60.54,
+        "e": 60.78
+      },
+      {
+        "w": "message",
+        "s": 60.78,
+        "e": 61.26
+      },
+      {
+        "w": "with",
+        "s": 61.26,
+        "e": 61.64
+      },
+      {
+        "w": "the",
+        "s": 61.64,
+        "e": 61.82
+      },
+      {
+        "w": "new",
+        "s": 61.82,
+        "e": 62.0
+      },
+      {
+        "w": "number",
+        "s": 62.0,
+        "e": 62.3
+      },
+      {
+        "w": "in",
+        "s": 62.3,
+        "e": 62.46
+      },
+      {
+        "w": "it",
+        "s": 62.46,
+        "e": 62.62
+      },
+      {
+        "w": "would",
+        "s": 62.62,
+        "e": 62.92
+      },
+      {
+        "w": "have",
+        "s": 62.92,
+        "e": 63.02
+      },
+      {
+        "w": "saved",
+        "s": 63.02,
+        "e": 63.36
+      },
+      {
+        "w": "him",
+        "s": 63.36,
+        "e": 63.54
+      },
+      {
+        "w": "most",
+        "s": 63.54,
+        "e": 63.78
+      },
+      {
+        "w": "of",
+        "s": 63.78,
+        "e": 63.92
+      },
+      {
+        "w": "those",
+        "s": 63.92,
+        "e": 64.06
+      },
+      {
+        "w": "calls.",
+        "s": 64.06,
+        "e": 64.4
+      }
+    ],
+    "wav": "voice/baremetrics.wav"
+  },
+  {
+    "id": "bushwick",
+    "title": "The one that got hurt",
+    "text": "But it doesn't always end like that. In twenty twenty-two, the Associated Press spoke to Kymme Williams-Davis, who runs Bushwick Grind, a small café in Brooklyn. Milk, coffee, cups, everything had gone up. So she raised her prices. And she lost nearly half of her regular customers. Listen to how she described her spot. Sandwiched between a McDonald's and a corner shop that both sell coffee for a dollar... and hers is three. One of her regulars simply bought himself a coffee maker. I want to be careful here, because she did nothing wrong. Her costs went up, and she passed them on. But her story shows the real risk. When a customer can't see the difference between you and the cheaper option next door, a price rise just hands them the excuse. Therefore, before you raise anything, ask one honest question. What do people get from me that they can't get from the dollar coffee? If the answer is clear, say it out loud, every time. If it isn't, fix that first.",
+    "source": "recording",
+    "dur": 62.86,
+    "words": [
+      {
+        "w": "But",
+        "s": 0.0,
+        "e": 0.7
+      },
+      {
+        "w": "it",
+        "s": 0.7,
+        "e": 0.8
+      },
+      {
+        "w": "doesn't",
+        "s": 0.8,
+        "e": 1.04
+      },
+      {
+        "w": "always",
+        "s": 1.04,
+        "e": 1.24
+      },
+      {
+        "w": "end",
+        "s": 1.24,
+        "e": 1.5
+      },
+      {
+        "w": "like",
+        "s": 1.5,
+        "e": 1.72
+      },
+      {
+        "w": "that.",
+        "s": 1.72,
+        "e": 1.98
+      },
+      {
+        "w": "In",
+        "s": 3.24,
+        "e": 3.3
+      },
+      {
+        "w": "2022,",
+        "s": 3.3,
+        "e": 3.86
+      },
+      {
+        "w": "the",
+        "s": 4.22,
+        "e": 4.3
+      },
+      {
+        "w": "Associated",
+        "s": 4.3,
+        "e": 4.72
+      },
+      {
+        "w": "Press",
+        "s": 4.72,
+        "e": 4.96
+      },
+      {
+        "w": "spoke",
+        "s": 4.96,
+        "e": 5.22
+      },
+      {
+        "w": "to",
+        "s": 5.22,
+        "e": 5.42
+      },
+      {
+        "w": "Kimmy",
+        "s": 5.42,
+        "e": 5.68
+      },
+      {
+        "w": "Williams",
+        "s": 5.68,
+        "e": 6.0
+      },
+      {
+        "w": "Davis,",
+        "s": 6.0,
+        "e": 6.3
+      },
+      {
+        "w": "who",
+        "s": 7.32,
+        "e": 7.46
+      },
+      {
+        "w": "runs",
+        "s": 7.46,
+        "e": 7.7
+      },
+      {
+        "w": "Bushwick",
+        "s": 7.7,
+        "e": 8.2
+      },
+      {
+        "w": "Grind,",
+        "s": 8.2,
+        "e": 8.52
+      },
+      {
+        "w": "a",
+        "s": 8.88,
+        "e": 8.94
+      },
+      {
+        "w": "small",
+        "s": 8.94,
+        "e": 9.16
+      },
+      {
+        "w": "cafe",
+        "s": 9.16,
+        "e": 9.5
+      },
+      {
+        "w": "in",
+        "s": 9.5,
+        "e": 9.74
+      },
+      {
+        "w": "Brooklyn.",
+        "s": 9.74,
+        "e": 10.0
+      },
+      {
+        "w": "Milk,",
+        "s": 11.14,
+        "e": 11.4
+      },
+      {
+        "w": "coffee,",
+        "s": 11.7,
+        "e": 11.94
+      },
+      {
+        "w": "cups,",
+        "s": 12.3,
+        "e": 12.5
+      },
+      {
+        "w": "everything",
+        "s": 12.8,
+        "e": 13.04
+      },
+      {
+        "w": "had",
+        "s": 13.04,
+        "e": 13.28
+      },
+      {
+        "w": "gone",
+        "s": 13.28,
+        "e": 13.46
+      },
+      {
+        "w": "up,",
+        "s": 13.46,
+        "e": 13.7
+      },
+      {
+        "w": "so",
+        "s": 14.06,
+        "e": 14.24
+      },
+      {
+        "w": "she",
+        "s": 14.24,
+        "e": 14.42
+      },
+      {
+        "w": "raised",
+        "s": 14.42,
+        "e": 14.66
+      },
+      {
+        "w": "her",
+        "s": 14.66,
+        "e": 14.8
+      },
+      {
+        "w": "prices,",
+        "s": 14.8,
+        "e": 15.16
+      },
+      {
+        "w": "and",
+        "s": 15.6,
+        "e": 15.72
+      },
+      {
+        "w": "she",
+        "s": 15.72,
+        "e": 15.84
+      },
+      {
+        "w": "lost",
+        "s": 15.84,
+        "e": 16.08
+      },
+      {
+        "w": "nearly",
+        "s": 16.08,
+        "e": 16.3
+      },
+      {
+        "w": "half",
+        "s": 16.3,
+        "e": 16.72
+      },
+      {
+        "w": "of",
+        "s": 16.72,
+        "e": 16.9
+      },
+      {
+        "w": "her",
+        "s": 16.9,
+        "e": 17.02
+      },
+      {
+        "w": "regular",
+        "s": 17.02,
+        "e": 17.3
+      },
+      {
+        "w": "customers.",
+        "s": 17.3,
+        "e": 17.66
+      },
+      {
+        "w": "Listen",
+        "s": 18.94,
+        "e": 19.46
+      },
+      {
+        "w": "to",
+        "s": 19.46,
+        "e": 19.6
+      },
+      {
+        "w": "how",
+        "s": 19.6,
+        "e": 19.76
+      },
+      {
+        "w": "she",
+        "s": 19.76,
+        "e": 19.92
+      },
+      {
+        "w": "described",
+        "s": 19.92,
+        "e": 20.32
+      },
+      {
+        "w": "her",
+        "s": 20.32,
+        "e": 20.52
+      },
+      {
+        "w": "spot,",
+        "s": 20.52,
+        "e": 20.82
+      },
+      {
+        "w": "sandwiched",
+        "s": 21.28,
+        "e": 21.88
+      },
+      {
+        "w": "between",
+        "s": 21.88,
+        "e": 22.16
+      },
+      {
+        "w": "a",
+        "s": 22.16,
+        "e": 22.3
+      },
+      {
+        "w": "McDonald's",
+        "s": 22.3,
+        "e": 22.86
+      },
+      {
+        "w": "and",
+        "s": 22.86,
+        "e": 22.96
+      },
+      {
+        "w": "a",
+        "s": 22.96,
+        "e": 23.1
+      },
+      {
+        "w": "corner",
+        "s": 23.1,
+        "e": 23.26
+      },
+      {
+        "w": "shop",
+        "s": 23.26,
+        "e": 23.62
+      },
+      {
+        "w": "that",
+        "s": 23.62,
+        "e": 24.02
+      },
+      {
+        "w": "both",
+        "s": 24.02,
+        "e": 24.32
+      },
+      {
+        "w": "sell",
+        "s": 24.32,
+        "e": 24.66
+      },
+      {
+        "w": "coffee",
+        "s": 24.66,
+        "e": 25.12
+      },
+      {
+        "w": "for",
+        "s": 25.12,
+        "e": 25.46
+      },
+      {
+        "w": "a",
+        "s": 25.46,
+        "e": 25.58
+      },
+      {
+        "w": "dollar,",
+        "s": 25.58,
+        "e": 25.86
+      },
+      {
+        "w": "and",
+        "s": 26.3,
+        "e": 26.56
+      },
+      {
+        "w": "hers",
+        "s": 26.56,
+        "e": 26.82
+      },
+      {
+        "w": "is",
+        "s": 26.82,
+        "e": 27.06
+      },
+      {
+        "w": "three.",
+        "s": 27.06,
+        "e": 27.4
+      },
+      {
+        "w": "One",
+        "s": 28.24,
+        "e": 28.76
+      },
+      {
+        "w": "of",
+        "s": 28.76,
+        "e": 28.9
+      },
+      {
+        "w": "her",
+        "s": 28.9,
+        "e": 29.02
+      },
+      {
+        "w": "regulars",
+        "s": 29.02,
+        "e": 29.46
+      },
+      {
+        "w": "simply",
+        "s": 29.46,
+        "e": 29.78
+      },
+      {
+        "w": "bought",
+        "s": 29.78,
+        "e": 30.02
+      },
+      {
+        "w": "himself",
+        "s": 30.02,
+        "e": 30.36
+      },
+      {
+        "w": "a",
+        "s": 30.36,
+        "e": 30.54
+      },
+      {
+        "w": "coffee",
+        "s": 30.54,
+        "e": 30.82
+      },
+      {
+        "w": "maker.",
+        "s": 30.82,
+        "e": 31.06
+      },
+      {
+        "w": "I",
+        "s": 31.98,
+        "e": 32.44
+      },
+      {
+        "w": "want",
+        "s": 32.44,
+        "e": 32.56
+      },
+      {
+        "w": "to",
+        "s": 32.56,
+        "e": 32.64
+      },
+      {
+        "w": "be",
+        "s": 32.64,
+        "e": 32.72
+      },
+      {
+        "w": "careful",
+        "s": 32.72,
+        "e": 33.02
+      },
+      {
+        "w": "here,",
+        "s": 33.02,
+        "e": 33.34
+      },
+      {
+        "w": "because",
+        "s": 33.52,
+        "e": 34.0
+      },
+      {
+        "w": "she",
+        "s": 34.0,
+        "e": 34.16
+      },
+      {
+        "w": "did",
+        "s": 34.16,
+        "e": 34.3
+      },
+      {
+        "w": "nothing",
+        "s": 34.3,
+        "e": 34.54
+      },
+      {
+        "w": "wrong.",
+        "s": 34.54,
+        "e": 34.86
+      },
+      {
+        "w": "Her",
+        "s": 35.76,
+        "e": 35.88
+      },
+      {
+        "w": "costs",
+        "s": 35.88,
+        "e": 36.16
+      },
+      {
+        "w": "went",
+        "s": 36.16,
+        "e": 36.32
+      },
+      {
+        "w": "up,",
+        "s": 36.32,
+        "e": 36.54
+      },
+      {
+        "w": "and",
+        "s": 36.7,
+        "e": 36.78
+      },
+      {
+        "w": "she",
+        "s": 36.78,
+        "e": 36.92
+      },
+      {
+        "w": "passed",
+        "s": 36.92,
+        "e": 37.22
+      },
+      {
+        "w": "them",
+        "s": 37.22,
+        "e": 37.4
+      },
+      {
+        "w": "on.",
+        "s": 37.4,
+        "e": 37.58
+      },
+      {
+        "w": "But",
+        "s": 38.62,
+        "e": 38.86
+      },
+      {
+        "w": "her",
+        "s": 38.86,
+        "e": 39.0
+      },
+      {
+        "w": "story",
+        "s": 39.0,
+        "e": 39.38
+      },
+      {
+        "w": "shows",
+        "s": 39.38,
+        "e": 39.68
+      },
+      {
+        "w": "the",
+        "s": 39.68,
+        "e": 39.88
+      },
+      {
+        "w": "real",
+        "s": 39.88,
+        "e": 40.12
+      },
+      {
+        "w": "risk.",
+        "s": 40.12,
+        "e": 40.5
+      },
+      {
+        "w": "When",
+        "s": 41.44,
+        "e": 41.6
+      },
+      {
+        "w": "a",
+        "s": 41.6,
+        "e": 41.72
+      },
+      {
+        "w": "customer",
+        "s": 41.72,
+        "e": 42.04
+      },
+      {
+        "w": "can't",
+        "s": 42.04,
+        "e": 42.5
+      },
+      {
+        "w": "see",
+        "s": 42.5,
+        "e": 42.68
+      },
+      {
+        "w": "the",
+        "s": 42.68,
+        "e": 42.8
+      },
+      {
+        "w": "difference",
+        "s": 42.8,
+        "e": 43.12
+      },
+      {
+        "w": "between",
+        "s": 43.12,
+        "e": 43.48
+      },
+      {
+        "w": "you",
+        "s": 43.48,
+        "e": 43.82
+      },
+      {
+        "w": "and",
+        "s": 43.82,
+        "e": 44.0
+      },
+      {
+        "w": "the",
+        "s": 44.0,
+        "e": 44.1
+      },
+      {
+        "w": "cheaper",
+        "s": 44.1,
+        "e": 44.38
+      },
+      {
+        "w": "option",
+        "s": 44.38,
+        "e": 44.76
+      },
+      {
+        "w": "next",
+        "s": 44.76,
+        "e": 45.0
+      },
+      {
+        "w": "door,",
+        "s": 45.0,
+        "e": 45.32
+      },
+      {
+        "w": "a",
+        "s": 45.96,
+        "e": 46.08
+      },
+      {
+        "w": "price",
+        "s": 46.08,
+        "e": 46.34
+      },
+      {
+        "w": "rise",
+        "s": 46.34,
+        "e": 46.68
+      },
+      {
+        "w": "just",
+        "s": 46.68,
+        "e": 46.9
+      },
+      {
+        "w": "hands",
+        "s": 46.9,
+        "e": 47.24
+      },
+      {
+        "w": "them",
+        "s": 47.24,
+        "e": 47.42
+      },
+      {
+        "w": "the",
+        "s": 47.42,
+        "e": 47.54
+      },
+      {
+        "w": "excuse.",
+        "s": 47.54,
+        "e": 47.92
+      },
+      {
+        "w": "Therefore,",
+        "s": 48.98,
+        "e": 49.5
+      },
+      {
+        "w": "before",
+        "s": 49.68,
+        "e": 49.92
+      },
+      {
+        "w": "you",
+        "s": 49.92,
+        "e": 50.22
+      },
+      {
+        "w": "raise",
+        "s": 50.22,
+        "e": 50.46
+      },
+      {
+        "w": "anything,",
+        "s": 50.46,
+        "e": 50.94
+      },
+      {
+        "w": "ask",
+        "s": 51.42,
+        "e": 51.66
+      },
+      {
+        "w": "one",
+        "s": 51.66,
+        "e": 51.92
+      },
+      {
+        "w": "honest",
+        "s": 51.92,
+        "e": 52.24
+      },
+      {
+        "w": "question.",
+        "s": 52.24,
+        "e": 52.68
+      },
+      {
+        "w": "What",
+        "s": 52.68,
+        "e": 53.26
+      },
+      {
+        "w": "do",
+        "s": 53.26,
+        "e": 53.44
+      },
+      {
+        "w": "people",
+        "s": 53.44,
+        "e": 53.78
+      },
+      {
+        "w": "get",
+        "s": 53.78,
+        "e": 54.04
+      },
+      {
+        "w": "from",
+        "s": 54.04,
+        "e": 54.26
+      },
+      {
+        "w": "me",
+        "s": 54.26,
+        "e": 54.58
+      },
+      {
+        "w": "that",
+        "s": 54.58,
+        "e": 55.0
+      },
+      {
+        "w": "they",
+        "s": 55.0,
+        "e": 55.14
+      },
+      {
+        "w": "can't",
+        "s": 55.14,
+        "e": 55.6
+      },
+      {
+        "w": "get",
+        "s": 55.6,
+        "e": 55.76
+      },
+      {
+        "w": "from",
+        "s": 55.76,
+        "e": 56.0
+      },
+      {
+        "w": "the",
+        "s": 56.0,
+        "e": 56.12
+      },
+      {
+        "w": "dollar",
+        "s": 56.12,
+        "e": 56.42
+      },
+      {
+        "w": "coffee?",
+        "s": 56.42,
+        "e": 56.84
+      },
+      {
+        "w": "If",
+        "s": 57.66,
+        "e": 57.78
+      },
+      {
+        "w": "the",
+        "s": 57.78,
+        "e": 57.9
+      },
+      {
+        "w": "answer",
+        "s": 57.9,
+        "e": 58.1
+      },
+      {
+        "w": "is",
+        "s": 58.1,
+        "e": 58.24
+      },
+      {
+        "w": "clear,",
+        "s": 58.24,
+        "e": 58.5
+      },
+      {
+        "w": "say",
+        "s": 58.84,
+        "e": 59.02
+      },
+      {
+        "w": "it",
+        "s": 59.02,
+        "e": 59.14
+      },
+      {
+        "w": "out",
+        "s": 59.14,
+        "e": 59.24
+      },
+      {
+        "w": "loud",
+        "s": 59.24,
+        "e": 59.48
+      },
+      {
+        "w": "every",
+        "s": 59.48,
+        "e": 59.88
+      },
+      {
+        "w": "time.",
+        "s": 59.88,
+        "e": 60.2
+      },
+      {
+        "w": "If",
+        "s": 60.48,
+        "e": 60.6
+      },
+      {
+        "w": "it",
+        "s": 60.6,
+        "e": 60.7
+      },
+      {
+        "w": "isn't,",
+        "s": 60.7,
+        "e": 61.06
+      },
+      {
+        "w": "fix",
+        "s": 61.06,
+        "e": 61.24
+      },
+      {
+        "w": "that",
+        "s": 61.24,
+        "e": 61.52
+      },
+      {
+        "w": "first.",
+        "s": 61.52,
+        "e": 61.78
+      }
+    ],
+    "wav": "voice/bushwick.wav"
+  },
+  {
+    "id": "netflix",
+    "title": "Even the giants get it wrong",
+    "text": "And this happens at every size. In twenty eleven, Netflix raised the price for people who wanted DVDs and streaming together, by up to sixty percent. All in one go. Customers were furious. They lost eight hundred thousand U S subscribers in a single quarter. The boss apologised, then announced a confusing plan to split the company in two, which made people angrier. They dropped the split. But they kept the price. And within a year, they had more U S subscribers than before the rise. So what's the lesson? Not \"never raise prices\". It's this. A big jump, with a confusing change on top, makes the backlash loud. But if what you sell is genuinely worth it, the backlash is usually loud... and short.",
+    "source": "recording",
+    "dur": 46.32,
+    "words": [
+      {
+        "w": "And",
+        "s": 0.0,
+        "e": 0.48
+      },
+      {
+        "w": "this",
+        "s": 0.48,
+        "e": 0.64
+      },
+      {
+        "w": "happens",
+        "s": 0.64,
+        "e": 0.98
+      },
+      {
+        "w": "at",
+        "s": 0.98,
+        "e": 1.14
+      },
+      {
+        "w": "every",
+        "s": 1.14,
+        "e": 1.4
+      },
+      {
+        "w": "size.",
+        "s": 1.4,
+        "e": 1.76
+      },
+      {
+        "w": "In",
+        "s": 2.98,
+        "e": 3.42
+      },
+      {
+        "w": "2011,",
+        "s": 3.42,
+        "e": 4.02
+      },
+      {
+        "w": "Netflix",
+        "s": 4.6,
+        "e": 4.88
+      },
+      {
+        "w": "raised",
+        "s": 4.88,
+        "e": 5.26
+      },
+      {
+        "w": "the",
+        "s": 5.26,
+        "e": 5.42
+      },
+      {
+        "w": "price",
+        "s": 5.42,
+        "e": 5.66
+      },
+      {
+        "w": "for",
+        "s": 5.66,
+        "e": 5.82
+      },
+      {
+        "w": "people",
+        "s": 5.82,
+        "e": 6.06
+      },
+      {
+        "w": "who",
+        "s": 6.06,
+        "e": 6.2
+      },
+      {
+        "w": "wanted",
+        "s": 6.2,
+        "e": 6.44
+      },
+      {
+        "w": "DVDs",
+        "s": 6.44,
+        "e": 7.04
+      },
+      {
+        "w": "and",
+        "s": 7.04,
+        "e": 7.12
+      },
+      {
+        "w": "streaming",
+        "s": 7.12,
+        "e": 7.42
+      },
+      {
+        "w": "together",
+        "s": 7.42,
+        "e": 7.86
+      },
+      {
+        "w": "by",
+        "s": 7.86,
+        "e": 8.2
+      },
+      {
+        "w": "up",
+        "s": 8.2,
+        "e": 8.32
+      },
+      {
+        "w": "to",
+        "s": 8.32,
+        "e": 8.44
+      },
+      {
+        "w": "60%,",
+        "s": 8.44,
+        "e": 9.2
+      },
+      {
+        "w": "all",
+        "s": 9.2,
+        "e": 9.86
+      },
+      {
+        "w": "in",
+        "s": 9.86,
+        "e": 10.02
+      },
+      {
+        "w": "one",
+        "s": 10.02,
+        "e": 10.18
+      },
+      {
+        "w": "go.",
+        "s": 10.18,
+        "e": 10.46
+      },
+      {
+        "w": "Customers",
+        "s": 11.59,
+        "e": 11.88
+      },
+      {
+        "w": "were",
+        "s": 11.88,
+        "e": 12.0
+      },
+      {
+        "w": "furious.",
+        "s": 12.0,
+        "e": 12.44
+      },
+      {
+        "w": "They",
+        "s": 12.98,
+        "e": 13.12
+      },
+      {
+        "w": "lost",
+        "s": 13.12,
+        "e": 13.44
+      },
+      {
+        "w": "800",
+        "s": 13.44,
+        "e": 13.92
+      },
+      {
+        "w": ",000",
+        "s": 13.92,
+        "e": 14.7
+      },
+      {
+        "w": "US",
+        "s": 14.7,
+        "e": 14.9
+      },
+      {
+        "w": "subscribers",
+        "s": 14.9,
+        "e": 15.44
+      },
+      {
+        "w": "in",
+        "s": 15.44,
+        "e": 16.02
+      },
+      {
+        "w": "a",
+        "s": 16.02,
+        "e": 16.12
+      },
+      {
+        "w": "single",
+        "s": 16.12,
+        "e": 16.36
+      },
+      {
+        "w": "quarter.",
+        "s": 16.36,
+        "e": 16.76
+      },
+      {
+        "w": "The",
+        "s": 17.78,
+        "e": 18.06
+      },
+      {
+        "w": "boss",
+        "s": 18.06,
+        "e": 18.26
+      },
+      {
+        "w": "apologized,",
+        "s": 18.26,
+        "e": 18.86
+      },
+      {
+        "w": "then",
+        "s": 19.38,
+        "e": 19.6
+      },
+      {
+        "w": "announced",
+        "s": 19.6,
+        "e": 19.98
+      },
+      {
+        "w": "a",
+        "s": 19.98,
+        "e": 20.14
+      },
+      {
+        "w": "confusing",
+        "s": 20.14,
+        "e": 20.54
+      },
+      {
+        "w": "plan",
+        "s": 20.54,
+        "e": 20.98
+      },
+      {
+        "w": "to",
+        "s": 20.98,
+        "e": 21.2
+      },
+      {
+        "w": "split",
+        "s": 21.2,
+        "e": 21.46
+      },
+      {
+        "w": "the",
+        "s": 21.46,
+        "e": 21.6
+      },
+      {
+        "w": "company",
+        "s": 21.6,
+        "e": 21.92
+      },
+      {
+        "w": "in",
+        "s": 21.92,
+        "e": 22.06
+      },
+      {
+        "w": "two,",
+        "s": 22.06,
+        "e": 22.36
+      },
+      {
+        "w": "which",
+        "s": 22.6,
+        "e": 22.88
+      },
+      {
+        "w": "made",
+        "s": 22.88,
+        "e": 23.1
+      },
+      {
+        "w": "people",
+        "s": 23.1,
+        "e": 23.4
+      },
+      {
+        "w": "angrier.",
+        "s": 23.4,
+        "e": 23.82
+      },
+      {
+        "w": "They",
+        "s": 24.76,
+        "e": 25.0
+      },
+      {
+        "w": "dropped",
+        "s": 25.0,
+        "e": 25.3
+      },
+      {
+        "w": "the",
+        "s": 25.3,
+        "e": 25.48
+      },
+      {
+        "w": "split,",
+        "s": 25.48,
+        "e": 25.74
+      },
+      {
+        "w": "but",
+        "s": 26.16,
+        "e": 26.3
+      },
+      {
+        "w": "they",
+        "s": 26.3,
+        "e": 26.42
+      },
+      {
+        "w": "kept",
+        "s": 26.42,
+        "e": 26.6
+      },
+      {
+        "w": "the",
+        "s": 26.6,
+        "e": 26.76
+      },
+      {
+        "w": "price.",
+        "s": 26.76,
+        "e": 27.06
+      },
+      {
+        "w": "And",
+        "s": 27.06,
+        "e": 27.66
+      },
+      {
+        "w": "within",
+        "s": 27.66,
+        "e": 27.9
+      },
+      {
+        "w": "a",
+        "s": 27.9,
+        "e": 28.04
+      },
+      {
+        "w": "year,",
+        "s": 28.04,
+        "e": 28.32
+      },
+      {
+        "w": "they",
+        "s": 28.48,
+        "e": 28.56
+      },
+      {
+        "w": "had",
+        "s": 28.56,
+        "e": 28.78
+      },
+      {
+        "w": "more",
+        "s": 28.78,
+        "e": 29.04
+      },
+      {
+        "w": "US",
+        "s": 29.04,
+        "e": 29.48
+      },
+      {
+        "w": "subscribers",
+        "s": 29.48,
+        "e": 30.16
+      },
+      {
+        "w": "than",
+        "s": 30.16,
+        "e": 30.6
+      },
+      {
+        "w": "before",
+        "s": 30.6,
+        "e": 30.9
+      },
+      {
+        "w": "the",
+        "s": 30.9,
+        "e": 31.06
+      },
+      {
+        "w": "rise.",
+        "s": 31.06,
+        "e": 31.38
+      },
+      {
+        "w": "So",
+        "s": 32.38,
+        "e": 32.76
+      },
+      {
+        "w": "what's",
+        "s": 32.76,
+        "e": 33.0
+      },
+      {
+        "w": "the",
+        "s": 33.0,
+        "e": 33.12
+      },
+      {
+        "w": "lesson,",
+        "s": 33.12,
+        "e": 33.38
+      },
+      {
+        "w": "not",
+        "s": 33.6,
+        "e": 33.7
+      },
+      {
+        "w": "never",
+        "s": 33.7,
+        "e": 34.0
+      },
+      {
+        "w": "raise",
+        "s": 34.0,
+        "e": 34.26
+      },
+      {
+        "w": "prices,",
+        "s": 34.26,
+        "e": 34.64
+      },
+      {
+        "w": "it's",
+        "s": 34.84,
+        "e": 35.02
+      },
+      {
+        "w": "this.",
+        "s": 35.02,
+        "e": 35.16
+      },
+      {
+        "w": "A",
+        "s": 36.2,
+        "e": 36.42
+      },
+      {
+        "w": "big",
+        "s": 36.42,
+        "e": 36.6
+      },
+      {
+        "w": "jump",
+        "s": 36.6,
+        "e": 36.96
+      },
+      {
+        "w": "with",
+        "s": 36.96,
+        "e": 37.28
+      },
+      {
+        "w": "a",
+        "s": 37.28,
+        "e": 37.38
+      },
+      {
+        "w": "confusing",
+        "s": 37.38,
+        "e": 37.76
+      },
+      {
+        "w": "change",
+        "s": 37.76,
+        "e": 38.16
+      },
+      {
+        "w": "on",
+        "s": 38.16,
+        "e": 38.32
+      },
+      {
+        "w": "top",
+        "s": 38.32,
+        "e": 38.62
+      },
+      {
+        "w": "makes",
+        "s": 38.62,
+        "e": 38.94
+      },
+      {
+        "w": "the",
+        "s": 38.94,
+        "e": 39.12
+      },
+      {
+        "w": "backlash",
+        "s": 39.12,
+        "e": 39.52
+      },
+      {
+        "w": "loud.",
+        "s": 39.52,
+        "e": 39.96
+      },
+      {
+        "w": "But",
+        "s": 40.52,
+        "e": 40.76
+      },
+      {
+        "w": "if",
+        "s": 40.76,
+        "e": 40.88
+      },
+      {
+        "w": "what",
+        "s": 40.88,
+        "e": 41.02
+      },
+      {
+        "w": "you",
+        "s": 41.02,
+        "e": 41.16
+      },
+      {
+        "w": "sell",
+        "s": 41.16,
+        "e": 41.44
+      },
+      {
+        "w": "is",
+        "s": 41.44,
+        "e": 41.62
+      },
+      {
+        "w": "genuinely",
+        "s": 41.62,
+        "e": 42.02
+      },
+      {
+        "w": "worth",
+        "s": 42.02,
+        "e": 42.52
+      },
+      {
+        "w": "it,",
+        "s": 42.52,
+        "e": 42.76
+      },
+      {
+        "w": "the",
+        "s": 43.12,
+        "e": 43.2
+      },
+      {
+        "w": "backlash",
+        "s": 43.2,
+        "e": 43.56
+      },
+      {
+        "w": "is",
+        "s": 43.56,
+        "e": 43.82
+      },
+      {
+        "w": "usually",
+        "s": 43.82,
+        "e": 44.14
+      },
+      {
+        "w": "loud",
+        "s": 44.14,
+        "e": 44.54
+      },
+      {
+        "w": "and",
+        "s": 44.54,
+        "e": 44.8
+      },
+      {
+        "w": "short.",
+        "s": 44.8,
+        "e": 45.1
+      }
+    ],
+    "wav": "voice/netflix.wav"
+  },
+  {
+    "id": "costco",
+    "title": "The price you never touch",
+    "text": "Now here's the opposite story, and I love it. Costco's hot dog and drink has cost one dollar fifty since the mid-eighties. Years ago, the next boss went to the founder, Jim Sinegal, and said we're losing money on this hot dog, we have to raise it. Sinegal's answer is now famous. \"If you raise the effing hot dog, I will kill you. Figure it out.\" Why would a company protect a price it loses money on? Because that hot dog isn't a product. It's a promise. Every member who buys one thinks, these people aren't trying to rip me off. Then they walk in and do the rest of their shopping. The reason I'm telling you this is that you probably have a hot dog too. The callout fee you never charge. The free quote. The price your oldest customers brag about. Find it, and protect it. Then raise everything else.",
+    "source": "recording",
+    "dur": 52.52,
+    "words": [
+      {
+        "w": "Now,",
+        "s": 0.0,
+        "e": 0.34
+      },
+      {
+        "w": "here's",
+        "s": 0.42,
+        "e": 0.64
+      },
+      {
+        "w": "the",
+        "s": 0.64,
+        "e": 0.74
+      },
+      {
+        "w": "opposite",
+        "s": 0.74,
+        "e": 1.04
+      },
+      {
+        "w": "story,",
+        "s": 1.04,
+        "e": 1.48
+      },
+      {
+        "w": "and",
+        "s": 1.84,
+        "e": 2.02
+      },
+      {
+        "w": "I",
+        "s": 2.02,
+        "e": 2.12
+      },
+      {
+        "w": "love",
+        "s": 2.12,
+        "e": 2.32
+      },
+      {
+        "w": "it.",
+        "s": 2.32,
+        "e": 2.44
+      },
+      {
+        "w": "Costco's",
+        "s": 2.9,
+        "e": 3.38
+      },
+      {
+        "w": "hotdog",
+        "s": 3.38,
+        "e": 3.76
+      },
+      {
+        "w": "and",
+        "s": 3.76,
+        "e": 3.92
+      },
+      {
+        "w": "drink",
+        "s": 3.92,
+        "e": 4.16
+      },
+      {
+        "w": "has",
+        "s": 4.16,
+        "e": 4.4
+      },
+      {
+        "w": "cost",
+        "s": 4.4,
+        "e": 4.72
+      },
+      {
+        "w": "$1",
+        "s": 4.72,
+        "e": 5.24
+      },
+      {
+        "w": ".50",
+        "s": 5.24,
+        "e": 5.74
+      },
+      {
+        "w": "since",
+        "s": 5.74,
+        "e": 6.36
+      },
+      {
+        "w": "the",
+        "s": 6.36,
+        "e": 6.58
+      },
+      {
+        "w": "mid",
+        "s": 6.58,
+        "e": 6.76
+      },
+      {
+        "w": "-80s.",
+        "s": 6.76,
+        "e": 7.3
+      },
+      {
+        "w": "Years",
+        "s": 8.26,
+        "e": 8.5
+      },
+      {
+        "w": "ago,",
+        "s": 8.5,
+        "e": 8.78
+      },
+      {
+        "w": "the",
+        "s": 8.86,
+        "e": 8.94
+      },
+      {
+        "w": "next",
+        "s": 8.94,
+        "e": 9.14
+      },
+      {
+        "w": "boss",
+        "s": 9.14,
+        "e": 9.48
+      },
+      {
+        "w": "went",
+        "s": 9.48,
+        "e": 9.8
+      },
+      {
+        "w": "to",
+        "s": 9.8,
+        "e": 9.94
+      },
+      {
+        "w": "the",
+        "s": 9.94,
+        "e": 10.02
+      },
+      {
+        "w": "founder,",
+        "s": 10.02,
+        "e": 10.3
+      },
+      {
+        "w": "Jim",
+        "s": 10.62,
+        "e": 10.74
+      },
+      {
+        "w": "Cinnigall,",
+        "s": 10.74,
+        "e": 11.22
+      },
+      {
+        "w": "and",
+        "s": 11.6,
+        "e": 11.74
+      },
+      {
+        "w": "said,",
+        "s": 11.74,
+        "e": 11.98
+      },
+      {
+        "w": "we're",
+        "s": 12.12,
+        "e": 12.2
+      },
+      {
+        "w": "losing",
+        "s": 12.2,
+        "e": 12.62
+      },
+      {
+        "w": "money",
+        "s": 12.62,
+        "e": 12.96
+      },
+      {
+        "w": "on",
+        "s": 12.96,
+        "e": 13.18
+      },
+      {
+        "w": "this",
+        "s": 13.18,
+        "e": 13.34
+      },
+      {
+        "w": "hotdog.",
+        "s": 13.34,
+        "e": 13.78
+      },
+      {
+        "w": "We",
+        "s": 14.1,
+        "e": 14.24
+      },
+      {
+        "w": "have",
+        "s": 14.24,
+        "e": 14.42
+      },
+      {
+        "w": "to",
+        "s": 14.42,
+        "e": 14.56
+      },
+      {
+        "w": "raise",
+        "s": 14.56,
+        "e": 14.76
+      },
+      {
+        "w": "it.",
+        "s": 14.76,
+        "e": 15.0
+      },
+      {
+        "w": "Cinnigall's",
+        "s": 16.12,
+        "e": 16.6
+      },
+      {
+        "w": "answer",
+        "s": 16.6,
+        "e": 16.82
+      },
+      {
+        "w": "is",
+        "s": 16.82,
+        "e": 16.96
+      },
+      {
+        "w": "now",
+        "s": 16.96,
+        "e": 17.12
+      },
+      {
+        "w": "famous.",
+        "s": 17.12,
+        "e": 17.48
+      },
+      {
+        "w": "If",
+        "s": 17.92,
+        "e": 18.04
+      },
+      {
+        "w": "you",
+        "s": 18.04,
+        "e": 18.2
+      },
+      {
+        "w": "raise",
+        "s": 18.2,
+        "e": 18.52
+      },
+      {
+        "w": "the",
+        "s": 18.52,
+        "e": 18.72
+      },
+      {
+        "w": "effing",
+        "s": 18.72,
+        "e": 19.0
+      },
+      {
+        "w": "hotdog,",
+        "s": 19.0,
+        "e": 19.36
+      },
+      {
+        "w": "I",
+        "s": 19.48,
+        "e": 19.5
+      },
+      {
+        "w": "will",
+        "s": 19.5,
+        "e": 19.6
+      },
+      {
+        "w": "kill",
+        "s": 19.6,
+        "e": 19.8
+      },
+      {
+        "w": "you.",
+        "s": 19.8,
+        "e": 20.04
+      },
+      {
+        "w": "Figure",
+        "s": 20.38,
+        "e": 20.72
+      },
+      {
+        "w": "it",
+        "s": 20.72,
+        "e": 20.92
+      },
+      {
+        "w": "out.",
+        "s": 20.92,
+        "e": 21.08
+      },
+      {
+        "w": "Why",
+        "s": 21.94,
+        "e": 22.26
+      },
+      {
+        "w": "would",
+        "s": 22.26,
+        "e": 22.46
+      },
+      {
+        "w": "a",
+        "s": 22.46,
+        "e": 22.58
+      },
+      {
+        "w": "company",
+        "s": 22.58,
+        "e": 22.84
+      },
+      {
+        "w": "protect",
+        "s": 22.84,
+        "e": 23.22
+      },
+      {
+        "w": "a",
+        "s": 23.22,
+        "e": 23.38
+      },
+      {
+        "w": "price",
+        "s": 23.38,
+        "e": 23.64
+      },
+      {
+        "w": "it",
+        "s": 23.64,
+        "e": 23.8
+      },
+      {
+        "w": "loses",
+        "s": 23.8,
+        "e": 23.98
+      },
+      {
+        "w": "money",
+        "s": 23.98,
+        "e": 24.26
+      },
+      {
+        "w": "on?",
+        "s": 24.26,
+        "e": 24.54
+      },
+      {
+        "w": "Because",
+        "s": 25.16,
+        "e": 25.42
+      },
+      {
+        "w": "that",
+        "s": 25.42,
+        "e": 25.68
+      },
+      {
+        "w": "hotdog",
+        "s": 25.68,
+        "e": 26.2
+      },
+      {
+        "w": "isn't",
+        "s": 26.2,
+        "e": 26.5
+      },
+      {
+        "w": "a",
+        "s": 26.5,
+        "e": 26.6
+      },
+      {
+        "w": "product,",
+        "s": 26.6,
+        "e": 26.98
+      },
+      {
+        "w": "it's",
+        "s": 27.24,
+        "e": 27.4
+      },
+      {
+        "w": "a",
+        "s": 27.4,
+        "e": 27.46
+      },
+      {
+        "w": "promise.",
+        "s": 27.46,
+        "e": 27.78
+      },
+      {
+        "w": "Every",
+        "s": 28.96,
+        "e": 29.5
+      },
+      {
+        "w": "member",
+        "s": 29.5,
+        "e": 29.82
+      },
+      {
+        "w": "who",
+        "s": 29.82,
+        "e": 30.06
+      },
+      {
+        "w": "buys",
+        "s": 30.06,
+        "e": 30.36
+      },
+      {
+        "w": "one",
+        "s": 30.36,
+        "e": 30.62
+      },
+      {
+        "w": "thinks",
+        "s": 30.62,
+        "e": 30.92
+      },
+      {
+        "w": "these",
+        "s": 30.92,
+        "e": 31.44
+      },
+      {
+        "w": "people",
+        "s": 31.44,
+        "e": 31.76
+      },
+      {
+        "w": "aren't",
+        "s": 31.76,
+        "e": 32.04
+      },
+      {
+        "w": "trying",
+        "s": 32.04,
+        "e": 32.3
+      },
+      {
+        "w": "to",
+        "s": 32.3,
+        "e": 32.44
+      },
+      {
+        "w": "rip",
+        "s": 32.44,
+        "e": 32.62
+      },
+      {
+        "w": "me",
+        "s": 32.62,
+        "e": 32.8
+      },
+      {
+        "w": "off.",
+        "s": 32.8,
+        "e": 33.1
+      },
+      {
+        "w": "Then",
+        "s": 33.5,
+        "e": 33.9
+      },
+      {
+        "w": "they",
+        "s": 33.9,
+        "e": 34.56
+      },
+      {
+        "w": "walk",
+        "s": 34.56,
+        "e": 34.82
+      },
+      {
+        "w": "in",
+        "s": 34.82,
+        "e": 35.1
+      },
+      {
+        "w": "and",
+        "s": 35.1,
+        "e": 35.22
+      },
+      {
+        "w": "do",
+        "s": 35.22,
+        "e": 35.34
+      },
+      {
+        "w": "the",
+        "s": 35.34,
+        "e": 35.46
+      },
+      {
+        "w": "rest",
+        "s": 35.46,
+        "e": 35.7
+      },
+      {
+        "w": "of",
+        "s": 35.7,
+        "e": 35.8
+      },
+      {
+        "w": "their",
+        "s": 35.8,
+        "e": 35.9
+      },
+      {
+        "w": "shopping.",
+        "s": 35.9,
+        "e": 36.2
+      },
+      {
+        "w": "The",
+        "s": 37.26,
+        "e": 37.76
+      },
+      {
+        "w": "reason",
+        "s": 37.76,
+        "e": 38.0
+      },
+      {
+        "w": "I'm",
+        "s": 38.0,
+        "e": 38.2
+      },
+      {
+        "w": "telling",
+        "s": 38.2,
+        "e": 38.42
+      },
+      {
+        "w": "you",
+        "s": 38.42,
+        "e": 38.6
+      },
+      {
+        "w": "this",
+        "s": 38.6,
+        "e": 38.86
+      },
+      {
+        "w": "is",
+        "s": 38.86,
+        "e": 39.44
+      },
+      {
+        "w": "that",
+        "s": 39.44,
+        "e": 39.58
+      },
+      {
+        "w": "you",
+        "s": 39.58,
+        "e": 39.7
+      },
+      {
+        "w": "probably",
+        "s": 39.7,
+        "e": 40.02
+      },
+      {
+        "w": "have",
+        "s": 40.02,
+        "e": 40.24
+      },
+      {
+        "w": "a",
+        "s": 40.24,
+        "e": 40.34
+      },
+      {
+        "w": "hotdog,",
+        "s": 40.34,
+        "e": 40.72
+      },
+      {
+        "w": "too.",
+        "s": 40.9,
+        "e": 41.0
+      },
+      {
+        "w": "The",
+        "s": 42.0,
+        "e": 42.14
+      },
+      {
+        "w": "call",
+        "s": 42.14,
+        "e": 42.44
+      },
+      {
+        "w": "-out",
+        "s": 42.44,
+        "e": 42.58
+      },
+      {
+        "w": "fee",
+        "s": 42.58,
+        "e": 42.82
+      },
+      {
+        "w": "you",
+        "s": 42.82,
+        "e": 42.98
+      },
+      {
+        "w": "never",
+        "s": 42.98,
+        "e": 43.22
+      },
+      {
+        "w": "charge,",
+        "s": 43.22,
+        "e": 43.56
+      },
+      {
+        "w": "the",
+        "s": 44.14,
+        "e": 44.24
+      },
+      {
+        "w": "free",
+        "s": 44.24,
+        "e": 44.52
+      },
+      {
+        "w": "quote,",
+        "s": 44.52,
+        "e": 44.82
+      },
+      {
+        "w": "the",
+        "s": 45.22,
+        "e": 45.26
+      },
+      {
+        "w": "price",
+        "s": 45.26,
+        "e": 45.56
+      },
+      {
+        "w": "your",
+        "s": 45.56,
+        "e": 45.78
+      },
+      {
+        "w": "oldest",
+        "s": 45.78,
+        "e": 46.14
+      },
+      {
+        "w": "customers",
+        "s": 46.14,
+        "e": 46.74
+      },
+      {
+        "w": "brag",
+        "s": 46.74,
+        "e": 47.08
+      },
+      {
+        "w": "about.",
+        "s": 47.08,
+        "e": 47.42
+      },
+      {
+        "w": "Find",
+        "s": 48.16,
+        "e": 48.62
+      },
+      {
+        "w": "it",
+        "s": 48.62,
+        "e": 48.8
+      },
+      {
+        "w": "and",
+        "s": 48.8,
+        "e": 49.08
+      },
+      {
+        "w": "protect",
+        "s": 49.08,
+        "e": 49.34
+      },
+      {
+        "w": "it,",
+        "s": 49.34,
+        "e": 49.62
+      },
+      {
+        "w": "then",
+        "s": 49.88,
+        "e": 50.1
+      },
+      {
+        "w": "raise",
+        "s": 50.1,
+        "e": 50.38
+      },
+      {
+        "w": "everything",
+        "s": 50.38,
+        "e": 50.76
+      },
+      {
+        "w": "else.",
+        "s": 50.76,
+        "e": 51.02
+      }
+    ],
+    "wav": "voice/costco.wav"
+  },
+  {
+    "id": "how",
+    "title": "Who leaves, who stays, and what to say",
+    "text": "So who actually leaves when you raise your prices? Mostly, the people who chose you because you were the cheapest. And here's the uncomfortable truth. Someone will always be cheaper. Those customers were going to leave the day that someone turned up. Who stays? The people who came for you. Your reliability, your work, the fact that you answer the phone. So here's what I'd actually do. Straight answers. Pick a real number, like ten percent, not a nervous two. Start with new customers and new quotes, where nobody has an old price in their head. Give existing customers at least thirty days' notice, and longer for annual contracts. Keep the message short. The reason, the new price, the date, and what stays the same. Something like this. \"Our materials and wages have gone up, so from the first of March our day rate goes from two hundred and twenty to two hundred and forty. Everything else stays exactly the same, and anything already booked stays at today's price.\" That's it. No three paragraphs of apology. And for your best customers, don't send an email. Pick up the phone.",
+    "source": "recording",
+    "dur": 71.54,
+    "words": [
+      {
+        "w": "So,",
+        "s": 0.0,
+        "e": 0.68
+      },
+      {
+        "w": "who",
+        "s": 0.76,
+        "e": 0.96
+      },
+      {
+        "w": "actually",
+        "s": 0.96,
+        "e": 1.36
+      },
+      {
+        "w": "leaves",
+        "s": 1.36,
+        "e": 1.8
+      },
+      {
+        "w": "when",
+        "s": 1.8,
+        "e": 2.02
+      },
+      {
+        "w": "you",
+        "s": 2.02,
+        "e": 2.14
+      },
+      {
+        "w": "raise",
+        "s": 2.14,
+        "e": 2.34
+      },
+      {
+        "w": "your",
+        "s": 2.34,
+        "e": 2.46
+      },
+      {
+        "w": "prices?",
+        "s": 2.46,
+        "e": 2.88
+      },
+      {
+        "w": "Mostly,",
+        "s": 3.64,
+        "e": 4.14
+      },
+      {
+        "w": "the",
+        "s": 4.38,
+        "e": 4.46
+      },
+      {
+        "w": "people",
+        "s": 4.46,
+        "e": 4.64
+      },
+      {
+        "w": "who",
+        "s": 4.64,
+        "e": 4.82
+      },
+      {
+        "w": "chose",
+        "s": 4.82,
+        "e": 5.1
+      },
+      {
+        "w": "you",
+        "s": 5.1,
+        "e": 5.3
+      },
+      {
+        "w": "because",
+        "s": 5.3,
+        "e": 5.54
+      },
+      {
+        "w": "you",
+        "s": 5.54,
+        "e": 5.72
+      },
+      {
+        "w": "were",
+        "s": 5.72,
+        "e": 5.82
+      },
+      {
+        "w": "the",
+        "s": 5.82,
+        "e": 5.94
+      },
+      {
+        "w": "cheapest.",
+        "s": 5.94,
+        "e": 6.22
+      },
+      {
+        "w": "And",
+        "s": 7.22,
+        "e": 7.52
+      },
+      {
+        "w": "here's",
+        "s": 7.52,
+        "e": 7.84
+      },
+      {
+        "w": "the",
+        "s": 7.84,
+        "e": 7.94
+      },
+      {
+        "w": "uncomfortable",
+        "s": 7.94,
+        "e": 8.36
+      },
+      {
+        "w": "truth.",
+        "s": 8.36,
+        "e": 8.84
+      },
+      {
+        "w": "Someone",
+        "s": 9.6,
+        "e": 9.98
+      },
+      {
+        "w": "will",
+        "s": 9.98,
+        "e": 10.24
+      },
+      {
+        "w": "always",
+        "s": 10.24,
+        "e": 10.64
+      },
+      {
+        "w": "be",
+        "s": 10.64,
+        "e": 10.88
+      },
+      {
+        "w": "cheaper.",
+        "s": 10.88,
+        "e": 11.18
+      },
+      {
+        "w": "Those",
+        "s": 12.04,
+        "e": 12.24
+      },
+      {
+        "w": "customers",
+        "s": 12.24,
+        "e": 12.7
+      },
+      {
+        "w": "were",
+        "s": 12.7,
+        "e": 12.98
+      },
+      {
+        "w": "going",
+        "s": 12.98,
+        "e": 13.18
+      },
+      {
+        "w": "to",
+        "s": 13.18,
+        "e": 13.4
+      },
+      {
+        "w": "leave",
+        "s": 13.4,
+        "e": 13.62
+      },
+      {
+        "w": "the",
+        "s": 13.62,
+        "e": 13.88
+      },
+      {
+        "w": "day",
+        "s": 13.88,
+        "e": 14.16
+      },
+      {
+        "w": "that",
+        "s": 14.16,
+        "e": 14.38
+      },
+      {
+        "w": "someone",
+        "s": 14.38,
+        "e": 14.64
+      },
+      {
+        "w": "turned",
+        "s": 14.64,
+        "e": 14.98
+      },
+      {
+        "w": "up.",
+        "s": 14.98,
+        "e": 15.26
+      },
+      {
+        "w": "Who",
+        "s": 16.26,
+        "e": 16.4
+      },
+      {
+        "w": "stays?",
+        "s": 16.4,
+        "e": 16.7
+      },
+      {
+        "w": "The",
+        "s": 17.34,
+        "e": 17.44
+      },
+      {
+        "w": "people",
+        "s": 17.44,
+        "e": 17.64
+      },
+      {
+        "w": "who",
+        "s": 17.64,
+        "e": 17.8
+      },
+      {
+        "w": "came",
+        "s": 17.8,
+        "e": 18.0
+      },
+      {
+        "w": "for",
+        "s": 18.0,
+        "e": 18.18
+      },
+      {
+        "w": "you?",
+        "s": 18.18,
+        "e": 18.36
+      },
+      {
+        "w": "Your",
+        "s": 18.86,
+        "e": 19.0
+      },
+      {
+        "w": "reliability?",
+        "s": 19.0,
+        "e": 19.42
+      },
+      {
+        "w": "Your",
+        "s": 20.04,
+        "e": 20.12
+      },
+      {
+        "w": "work?",
+        "s": 20.12,
+        "e": 20.36
+      },
+      {
+        "w": "The",
+        "s": 20.68,
+        "e": 20.8
+      },
+      {
+        "w": "fact",
+        "s": 20.8,
+        "e": 21.0
+      },
+      {
+        "w": "that",
+        "s": 21.0,
+        "e": 21.18
+      },
+      {
+        "w": "you",
+        "s": 21.18,
+        "e": 21.3
+      },
+      {
+        "w": "answer",
+        "s": 21.3,
+        "e": 21.62
+      },
+      {
+        "w": "the",
+        "s": 21.62,
+        "e": 21.78
+      },
+      {
+        "w": "phone?",
+        "s": 21.78,
+        "e": 22.06
+      },
+      {
+        "w": "So,",
+        "s": 22.96,
+        "e": 23.48
+      },
+      {
+        "w": "here's",
+        "s": 23.48,
+        "e": 23.68
+      },
+      {
+        "w": "what",
+        "s": 23.68,
+        "e": 23.8
+      },
+      {
+        "w": "I'd",
+        "s": 23.8,
+        "e": 23.96
+      },
+      {
+        "w": "actually",
+        "s": 23.96,
+        "e": 24.22
+      },
+      {
+        "w": "do.",
+        "s": 24.22,
+        "e": 24.52
+      },
+      {
+        "w": "Straight",
+        "s": 25.02,
+        "e": 25.24
+      },
+      {
+        "w": "answers.",
+        "s": 25.24,
+        "e": 25.62
+      },
+      {
+        "w": "Pick",
+        "s": 26.46,
+        "e": 27.02
+      },
+      {
+        "w": "a",
+        "s": 27.02,
+        "e": 27.2
+      },
+      {
+        "w": "real",
+        "s": 27.2,
+        "e": 27.44
+      },
+      {
+        "w": "number,",
+        "s": 27.44,
+        "e": 27.78
+      },
+      {
+        "w": "like",
+        "s": 27.96,
+        "e": 28.14
+      },
+      {
+        "w": "10%,",
+        "s": 28.14,
+        "e": 28.68
+      },
+      {
+        "w": "not",
+        "s": 28.68,
+        "e": 28.98
+      },
+      {
+        "w": "a",
+        "s": 28.98,
+        "e": 29.12
+      },
+      {
+        "w": "nervous",
+        "s": 29.12,
+        "e": 29.28
+      },
+      {
+        "w": "two.",
+        "s": 29.28,
+        "e": 29.62
+      },
+      {
+        "w": "Start",
+        "s": 30.72,
+        "e": 31.02
+      },
+      {
+        "w": "with",
+        "s": 31.02,
+        "e": 31.3
+      },
+      {
+        "w": "new",
+        "s": 31.3,
+        "e": 31.58
+      },
+      {
+        "w": "customers",
+        "s": 31.58,
+        "e": 32.04
+      },
+      {
+        "w": "and",
+        "s": 32.04,
+        "e": 32.48
+      },
+      {
+        "w": "new",
+        "s": 32.48,
+        "e": 32.68
+      },
+      {
+        "w": "quotes",
+        "s": 32.68,
+        "e": 33.06
+      },
+      {
+        "w": "where",
+        "s": 33.06,
+        "e": 33.38
+      },
+      {
+        "w": "nobody",
+        "s": 33.38,
+        "e": 33.66
+      },
+      {
+        "w": "has",
+        "s": 33.66,
+        "e": 33.9
+      },
+      {
+        "w": "an",
+        "s": 33.9,
+        "e": 34.0
+      },
+      {
+        "w": "old",
+        "s": 34.0,
+        "e": 34.12
+      },
+      {
+        "w": "price",
+        "s": 34.12,
+        "e": 34.38
+      },
+      {
+        "w": "in",
+        "s": 34.38,
+        "e": 34.5
+      },
+      {
+        "w": "their",
+        "s": 34.5,
+        "e": 34.6
+      },
+      {
+        "w": "head.",
+        "s": 34.6,
+        "e": 34.84
+      },
+      {
+        "w": "Give",
+        "s": 35.64,
+        "e": 36.04
+      },
+      {
+        "w": "existing",
+        "s": 36.04,
+        "e": 36.4
+      },
+      {
+        "w": "customers",
+        "s": 36.4,
+        "e": 36.96
+      },
+      {
+        "w": "at",
+        "s": 36.96,
+        "e": 37.2
+      },
+      {
+        "w": "least",
+        "s": 37.2,
+        "e": 37.42
+      },
+      {
+        "w": "30",
+        "s": 37.42,
+        "e": 37.72
+      },
+      {
+        "w": "days'",
+        "s": 37.72,
+        "e": 37.96
+      },
+      {
+        "w": "notice",
+        "s": 38.1,
+        "e": 38.3
+      },
+      {
+        "w": "and",
+        "s": 38.3,
+        "e": 38.98
+      },
+      {
+        "w": "longer",
+        "s": 38.98,
+        "e": 39.36
+      },
+      {
+        "w": "for",
+        "s": 39.36,
+        "e": 39.6
+      },
+      {
+        "w": "annual",
+        "s": 39.6,
+        "e": 39.94
+      },
+      {
+        "w": "contracts.",
+        "s": 39.94,
+        "e": 40.58
+      },
+      {
+        "w": "Keep",
+        "s": 41.62,
+        "e": 41.84
+      },
+      {
+        "w": "the",
+        "s": 41.84,
+        "e": 42.0
+      },
+      {
+        "w": "message",
+        "s": 42.0,
+        "e": 42.22
+      },
+      {
+        "w": "short.",
+        "s": 42.22,
+        "e": 42.6
+      },
+      {
+        "w": "The",
+        "s": 43.04,
+        "e": 43.12
+      },
+      {
+        "w": "reason,",
+        "s": 43.12,
+        "e": 43.52
+      },
+      {
+        "w": "the",
+        "s": 43.88,
+        "e": 43.96
+      },
+      {
+        "w": "new",
+        "s": 43.96,
+        "e": 44.14
+      },
+      {
+        "w": "price,",
+        "s": 44.14,
+        "e": 44.46
+      },
+      {
+        "w": "the",
+        "s": 44.72,
+        "e": 44.78
+      },
+      {
+        "w": "date",
+        "s": 44.78,
+        "e": 45.04
+      },
+      {
+        "w": "and",
+        "s": 45.04,
+        "e": 45.34
+      },
+      {
+        "w": "what",
+        "s": 45.34,
+        "e": 45.48
+      },
+      {
+        "w": "stays",
+        "s": 45.48,
+        "e": 45.7
+      },
+      {
+        "w": "the",
+        "s": 45.7,
+        "e": 45.92
+      },
+      {
+        "w": "same.",
+        "s": 45.92,
+        "e": 46.2
+      },
+      {
+        "w": "Something",
+        "s": 46.5,
+        "e": 46.84
+      },
+      {
+        "w": "like",
+        "s": 46.84,
+        "e": 47.16
+      },
+      {
+        "w": "this.",
+        "s": 47.16,
+        "e": 47.5
+      },
+      {
+        "w": "Our",
+        "s": 48.66,
+        "e": 49.1
+      },
+      {
+        "w": "materials",
+        "s": 49.1,
+        "e": 49.56
+      },
+      {
+        "w": "and",
+        "s": 49.56,
+        "e": 49.84
+      },
+      {
+        "w": "wages",
+        "s": 49.84,
+        "e": 50.14
+      },
+      {
+        "w": "have",
+        "s": 50.14,
+        "e": 50.38
+      },
+      {
+        "w": "gone",
+        "s": 50.38,
+        "e": 50.6
+      },
+      {
+        "w": "up.",
+        "s": 50.6,
+        "e": 50.94
+      },
+      {
+        "w": "So,",
+        "s": 50.94,
+        "e": 51.66
+      },
+      {
+        "w": "from",
+        "s": 51.98,
+        "e": 52.12
+      },
+      {
+        "w": "the",
+        "s": 52.12,
+        "e": 52.24
+      },
+      {
+        "w": "1st",
+        "s": 52.24,
+        "e": 52.56
+      },
+      {
+        "w": "of",
+        "s": 52.56,
+        "e": 52.64
+      },
+      {
+        "w": "March,",
+        "s": 52.64,
+        "e": 52.9
+      },
+      {
+        "w": "our",
+        "s": 53.4,
+        "e": 53.48
+      },
+      {
+        "w": "day",
+        "s": 53.48,
+        "e": 53.72
+      },
+      {
+        "w": "rate",
+        "s": 53.72,
+        "e": 53.92
+      },
+      {
+        "w": "goes",
+        "s": 53.92,
+        "e": 54.12
+      },
+      {
+        "w": "from",
+        "s": 54.12,
+        "e": 54.36
+      },
+      {
+        "w": "220",
+        "s": 54.36,
+        "e": 55.12
+      },
+      {
+        "w": "to",
+        "s": 55.12,
+        "e": 55.42
+      },
+      {
+        "w": "240.",
+        "s": 55.42,
+        "e": 56.2
+      },
+      {
+        "w": "Everything",
+        "s": 57.26,
+        "e": 57.78
+      },
+      {
+        "w": "else",
+        "s": 57.78,
+        "e": 58.02
+      },
+      {
+        "w": "stays",
+        "s": 58.02,
+        "e": 58.28
+      },
+      {
+        "w": "exactly",
+        "s": 58.28,
+        "e": 58.78
+      },
+      {
+        "w": "the",
+        "s": 58.78,
+        "e": 58.96
+      },
+      {
+        "w": "same",
+        "s": 58.96,
+        "e": 59.26
+      },
+      {
+        "w": "and",
+        "s": 59.26,
+        "e": 59.76
+      },
+      {
+        "w": "anything",
+        "s": 59.76,
+        "e": 60.18
+      },
+      {
+        "w": "already",
+        "s": 60.18,
+        "e": 60.68
+      },
+      {
+        "w": "booked",
+        "s": 60.68,
+        "e": 61.06
+      },
+      {
+        "w": "stays",
+        "s": 61.06,
+        "e": 61.42
+      },
+      {
+        "w": "at",
+        "s": 61.42,
+        "e": 61.6
+      },
+      {
+        "w": "today's",
+        "s": 61.6,
+        "e": 61.98
+      },
+      {
+        "w": "price.",
+        "s": 61.98,
+        "e": 62.28
+      },
+      {
+        "w": "That's",
+        "s": 63.38,
+        "e": 63.8
+      },
+      {
+        "w": "it.",
+        "s": 63.8,
+        "e": 63.92
+      },
+      {
+        "w": "No",
+        "s": 64.24,
+        "e": 64.34
+      },
+      {
+        "w": "three",
+        "s": 64.34,
+        "e": 64.56
+      },
+      {
+        "w": "paragraphs",
+        "s": 64.56,
+        "e": 65.02
+      },
+      {
+        "w": "of",
+        "s": 65.02,
+        "e": 65.24
+      },
+      {
+        "w": "apology.",
+        "s": 65.24,
+        "e": 65.54
+      },
+      {
+        "w": "And",
+        "s": 66.76,
+        "e": 66.98
+      },
+      {
+        "w": "for",
+        "s": 66.98,
+        "e": 67.12
+      },
+      {
+        "w": "your",
+        "s": 67.12,
+        "e": 67.24
+      },
+      {
+        "w": "best",
+        "s": 67.24,
+        "e": 67.44
+      },
+      {
+        "w": "customers,",
+        "s": 67.44,
+        "e": 67.92
+      },
+      {
+        "w": "don't",
+        "s": 68.46,
+        "e": 68.62
+      },
+      {
+        "w": "send",
+        "s": 68.62,
+        "e": 68.78
+      },
+      {
+        "w": "an",
+        "s": 68.78,
+        "e": 68.92
+      },
+      {
+        "w": "email.",
+        "s": 68.92,
+        "e": 69.18
+      },
+      {
+        "w": "Pick",
+        "s": 69.74,
+        "e": 69.82
+      },
+      {
+        "w": "up",
+        "s": 69.82,
+        "e": 69.94
+      },
+      {
+        "w": "the",
+        "s": 69.94,
+        "e": 70.06
+      },
+      {
+        "w": "phone.",
+        "s": 70.06,
+        "e": 70.28
+      }
+    ],
+    "wav": "voice/how.wav"
+  },
+  {
+    "id": "recap",
+    "title": "Recap",
+    "text": "So here's what actually happens when small businesses raise their prices. The maths gives you far more room than your fear does. Customers forgive a price rise. They don't forgive a surprise. And they don't forgive a business that looks exactly like the cheaper one next door. So the next time that voice says they'll leave... do the maths first. Raise the price. Keep the hot dog. And tell them why.",
+    "source": "recording",
+    "dur": 26.21,
+    "words": [
+      {
+        "w": "So,",
+        "s": 0.0,
+        "e": 0.66
+      },
+      {
+        "w": "here's",
+        "s": 0.68,
+        "e": 0.9
+      },
+      {
+        "w": "what",
+        "s": 0.9,
+        "e": 1.0
+      },
+      {
+        "w": "actually",
+        "s": 1.0,
+        "e": 1.42
+      },
+      {
+        "w": "happens",
+        "s": 1.42,
+        "e": 1.88
+      },
+      {
+        "w": "when",
+        "s": 1.88,
+        "e": 2.1
+      },
+      {
+        "w": "small",
+        "s": 2.1,
+        "e": 2.48
+      },
+      {
+        "w": "businesses",
+        "s": 2.48,
+        "e": 2.98
+      },
+      {
+        "w": "raise",
+        "s": 2.98,
+        "e": 3.38
+      },
+      {
+        "w": "their",
+        "s": 3.38,
+        "e": 3.62
+      },
+      {
+        "w": "prices.",
+        "s": 3.62,
+        "e": 4.04
+      },
+      {
+        "w": "The",
+        "s": 4.98,
+        "e": 5.04
+      },
+      {
+        "w": "maths",
+        "s": 5.04,
+        "e": 5.3
+      },
+      {
+        "w": "gives",
+        "s": 5.3,
+        "e": 5.54
+      },
+      {
+        "w": "you",
+        "s": 5.54,
+        "e": 5.74
+      },
+      {
+        "w": "far",
+        "s": 5.74,
+        "e": 6.1
+      },
+      {
+        "w": "more",
+        "s": 6.1,
+        "e": 6.32
+      },
+      {
+        "w": "room",
+        "s": 6.32,
+        "e": 6.7
+      },
+      {
+        "w": "than",
+        "s": 6.7,
+        "e": 6.94
+      },
+      {
+        "w": "your",
+        "s": 6.94,
+        "e": 7.08
+      },
+      {
+        "w": "fear",
+        "s": 7.08,
+        "e": 7.36
+      },
+      {
+        "w": "does.",
+        "s": 7.36,
+        "e": 7.64
+      },
+      {
+        "w": "Customers",
+        "s": 8.9,
+        "e": 9.42
+      },
+      {
+        "w": "forgive",
+        "s": 9.42,
+        "e": 9.66
+      },
+      {
+        "w": "a",
+        "s": 9.66,
+        "e": 9.8
+      },
+      {
+        "w": "price",
+        "s": 9.8,
+        "e": 10.04
+      },
+      {
+        "w": "rise,",
+        "s": 10.04,
+        "e": 10.38
+      },
+      {
+        "w": "they",
+        "s": 10.7,
+        "e": 10.76
+      },
+      {
+        "w": "don't",
+        "s": 10.76,
+        "e": 11.0
+      },
+      {
+        "w": "forgive",
+        "s": 11.0,
+        "e": 11.22
+      },
+      {
+        "w": "a",
+        "s": 11.22,
+        "e": 11.38
+      },
+      {
+        "w": "surprise.",
+        "s": 11.38,
+        "e": 11.7
+      },
+      {
+        "w": "And",
+        "s": 13.02,
+        "e": 13.28
+      },
+      {
+        "w": "they",
+        "s": 13.28,
+        "e": 13.4
+      },
+      {
+        "w": "don't",
+        "s": 13.4,
+        "e": 13.8
+      },
+      {
+        "w": "forgive",
+        "s": 13.8,
+        "e": 14.16
+      },
+      {
+        "w": "a",
+        "s": 14.16,
+        "e": 14.48
+      },
+      {
+        "w": "business",
+        "s": 14.48,
+        "e": 14.74
+      },
+      {
+        "w": "that",
+        "s": 14.74,
+        "e": 14.98
+      },
+      {
+        "w": "looks",
+        "s": 14.98,
+        "e": 15.2
+      },
+      {
+        "w": "exactly",
+        "s": 15.2,
+        "e": 15.7
+      },
+      {
+        "w": "like",
+        "s": 15.7,
+        "e": 16.12
+      },
+      {
+        "w": "the",
+        "s": 16.12,
+        "e": 16.4
+      },
+      {
+        "w": "cheaper",
+        "s": 16.4,
+        "e": 16.66
+      },
+      {
+        "w": "one",
+        "s": 16.66,
+        "e": 16.88
+      },
+      {
+        "w": "next",
+        "s": 16.88,
+        "e": 17.14
+      },
+      {
+        "w": "door.",
+        "s": 17.14,
+        "e": 17.52
+      },
+      {
+        "w": "So,",
+        "s": 18.46,
+        "e": 18.94
+      },
+      {
+        "w": "the",
+        "s": 18.98,
+        "e": 19.04
+      },
+      {
+        "w": "next",
+        "s": 19.04,
+        "e": 19.22
+      },
+      {
+        "w": "time",
+        "s": 19.22,
+        "e": 19.42
+      },
+      {
+        "w": "that",
+        "s": 19.42,
+        "e": 19.54
+      },
+      {
+        "w": "voice",
+        "s": 19.54,
+        "e": 19.76
+      },
+      {
+        "w": "says",
+        "s": 19.76,
+        "e": 20.0
+      },
+      {
+        "w": "they'll",
+        "s": 20.0,
+        "e": 20.26
+      },
+      {
+        "w": "leave,",
+        "s": 20.26,
+        "e": 20.5
+      },
+      {
+        "w": "do",
+        "s": 21.02,
+        "e": 21.18
+      },
+      {
+        "w": "the",
+        "s": 21.18,
+        "e": 21.32
+      },
+      {
+        "w": "maths",
+        "s": 21.32,
+        "e": 21.62
+      },
+      {
+        "w": "first.",
+        "s": 21.62,
+        "e": 21.98
+      },
+      {
+        "w": "Raise",
+        "s": 22.98,
+        "e": 23.38
+      },
+      {
+        "w": "the",
+        "s": 23.38,
+        "e": 23.58
+      },
+      {
+        "w": "price,",
+        "s": 23.58,
+        "e": 23.84
+      },
+      {
+        "w": "keep",
+        "s": 24.16,
+        "e": 24.34
+      },
+      {
+        "w": "the",
+        "s": 24.34,
+        "e": 24.48
+      },
+      {
+        "w": "hotdog,",
+        "s": 24.48,
+        "e": 24.86
+      },
+      {
+        "w": "and",
+        "s": 25.4,
+        "e": 25.48
+      },
+      {
+        "w": "tell",
+        "s": 25.48,
+        "e": 25.62
+      },
+      {
+        "w": "them",
+        "s": 25.62,
+        "e": 25.78
+      },
+      {
+        "w": "why.",
+        "s": 25.78,
+        "e": 25.98
+      }
+    ],
+    "wav": "voice/recap.wav"
+  }
+]

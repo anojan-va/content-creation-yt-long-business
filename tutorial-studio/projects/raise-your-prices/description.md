@@ -30,7 +30,15 @@ Example message (shown typed in the video, an illustration):
 "Our materials and wages have gone up, so from 1 March our day rate goes from £220 to £240. Everything else stays exactly the same, and anything already booked stays at today's price."
 
 ⏱️ Chapters
-[[CHAPTERS from out/chapters.txt after the render]]
+00:00 Hook
+00:40 The maths nobody does
+01:46 Why it feels so dangerous
+02:33 The one that worked
+03:39 The one that got hurt
+04:42 Even the giants get it wrong
+05:29 The price you never touch
+06:22 Who leaves, who stays, and what to say
+07:34 Recap
 
 📚 Sources (every number and story in this video)
 • McKinsey Quarterly, "The power of pricing" (Marn, Roegner & Zawada, 2003): a 1% price rise at stable volume lifts operating profit by about 8%.

@@ -1,0 +1,47 @@
+[
+  {
+    "section": "hook",
+    "start": 0.0,
+    "dur": 40.34
+  },
+  {
+    "section": "maths",
+    "start": 40.34,
+    "dur": 65.95
+  },
+  {
+    "section": "fear",
+    "start": 106.29,
+    "dur": 46.93
+  },
+  {
+    "section": "baremetrics",
+    "start": 153.22,
+    "dur": 66.07
+  },
+  {
+    "section": "bushwick",
+    "start": 219.29,
+    "dur": 63.21
+  },
+  {
+    "section": "netflix",
+    "start": 282.5,
+    "dur": 46.67
+  },
+  {
+    "section": "costco",
+    "start": 329.17,
+    "dur": 52.87
+  },
+  {
+    "section": "how",
+    "start": 382.04,
+    "dur": 71.89
+  },
+  {
+    "section": "recap",
+    "start": 453.93,
+    "dur": 26.56
+  }
+]

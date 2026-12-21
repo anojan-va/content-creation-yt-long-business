@@ -1,0 +1,56 @@
+# Usage: python tools/tts_voicestudio.py <text.txt: paragraphs split by blank lines> <ref.wav> <ref.txt> <out.mp3> [gap_s=0.45]
+# Auth: the proxy injects the VoiceStudio Bearer key for the Modal host. Reference: 6-10 s, must not start with "and"/"so" (it leaks).
+# Generate one take per paragraph on VoiceStudio/OmniVoice, verify strictly (pause-split chunk ASR),
+# trim leaked syllables at the edges, retry other seeds on any mid-paragraph extra/missing word, join.
+import sys, re, json, subprocess, difflib, numpy as np, soundfile as sf, pathlib
+from faster_whisper import WhisperModel
+sys.path.insert(0, "/home/user/content-creation-yt-long-business/tutorial-studio/tools")
+src = open("/home/user/content-creation-yt-long-business/tutorial-studio/tools/tts_chatterbox.py").read()
+ns = {}; exec("import re\n" + src.split("m = WhisperModel")[1].split("\n", 1)[1].split("def clean(")[0], ns); norm = ns["norm"]
+B = "https://v-anojan1991--voicestudio-studio.us-east.modal.run"
+textfile, ref, reftxt, out = sys.argv[1:5]; gap = float(sys.argv[5]) if len(sys.argv) > 5 else 0.45
+D = pathlib.Path(out).with_suffix(""); D.mkdir(exist_ok=True)
+m = WhisperModel("medium.en", compute_type="int8")
+paras = [p.strip() for p in re.split(r"\n\s*\n", open(textfile).read()) if p.strip()]
+
+def chunks(a, sr):
+    f = int(.02 * sr); e = np.array([20 * np.log10(np.sqrt(np.mean(a[i:i + f] ** 2)) + 1e-9) for i in range(0, len(a) - f, f)])
+    cuts = [0]; run = 0
+    for k, v in enumerate(e < -42):
+        run = run + 1 if v else 0
+        if run == 12: cuts.append((k - 6) * f)
+    cuts.append(len(a)); return [(i, j) for i, j in zip(cuts, cuts[1:]) if j - i > int(.12 * sr)]
+
+def asr(a, sr):
+    p = str(D / "_tmp.wav"); sf.write(p, a, sr)
+    return " ".join(s.text.strip() for s in m.transcribe(p, beam_size=5, condition_on_previous_text=False, without_timestamps=True)[0])
+
+final = []
+for n, para in enumerate(paras):
+    want = norm(para); best = None
+    for seed in (7, 11, 23, 42, 99):
+        wav = D / f"p{n:02d}_s{seed}.wav"
+        r = subprocess.run(["curl", "-sS", "-L", "-m", "1500", "-H", "Authorization: Bearer proxy-injected", f"{B}/generate",
+                            "-F", f"text={para}", "-F", "engine=omnivoice", "-F", "language=English", "-F", "num_step=64",
+                            "-F", "effect_preset=raw", "-F", "denoise=false", "-F", "postprocess_output=false", "-F", f"seed={seed}",
+                            "-F", f"ref_audio=@{ref}", "-F", f"ref_text=<{reftxt}", "-o", str(wav), "-w", "%{http_code}"], capture_output=True, text=True)
+        if r.stdout != "200": print(f"p{n} seed {seed}: HTTP {r.stdout} {r.stderr[:80]}", flush=True); continue
+        a, sr = sf.read(str(wav)); C = chunks(a, sr); T = [norm(asr(a[i:j], sr)) for i, j in C]
+        # drop edge chunks that are not part of the paragraph (leaked "and"/"when")
+        keep = list(range(len(C)))
+        while keep and not set(T[keep[0]]) & set(want[:4]) and len(T[keep[0]]) <= 2: keep.pop(0)
+        while keep and not set(T[keep[-1]]) & set(want[-4:]) and len(T[keep[-1]]) <= 2: keep.pop()
+        heard = [w for k in keep for w in T[k]]
+        ops = [o for o in difflib.SequenceMatcher(None, want, heard, autojunk=False).get_opcodes() if o[0] != "equal"]
+        diffs = [(o[0], want[o[1]:o[2]], heard[o[3]:o[4]]) for o in ops]
+        print(f"p{n} seed {seed}: chunks {len(C)} kept {len(keep)} diffs {diffs}", flush=True)
+        seg = a[C[keep[0]][0]:C[keep[-1]][1]] if keep else a
+        score = sum(len(d[1]) + len(d[2]) for d in diffs)
+        if best is None or score < best[0]: best = (score, seg, sr, seed, diffs)
+        if score == 0: break
+    print(f"== p{n} using seed {best[3]} (diffs {best[4]})", flush=True)
+    s = best[1]; fd = int(.01 * best[2]); s[:fd] *= np.linspace(0, 1, fd); s[-fd:] *= np.linspace(1, 0, fd)
+    final += [s, np.zeros(int(gap * best[2]))]
+sr = best[2]; full = np.concatenate(final[:-1]); sf.write(str(D / "joined.wav"), full, sr)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(D / "joined.wav"), "-ar", "48000", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5", out], check=True)
+print("done", round(len(full) / sr, 1), "s")

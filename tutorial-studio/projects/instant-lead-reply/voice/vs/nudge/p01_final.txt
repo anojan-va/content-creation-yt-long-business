@@ -1,0 +1,1 @@
+So add two columns to the sheet. "Contacted", with tickboxes, and "Nudged".

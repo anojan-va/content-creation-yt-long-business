@@ -1,0 +1,1 @@
+Add a trigger, pick "on lead", then "From spreadsheet", then "On form submit". Save.

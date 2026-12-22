@@ -1,0 +1,1 @@
+Name. Phone. Email. "Service", as a dropdown with the jobs you actually do. And "Details", for anything they want to tell you.

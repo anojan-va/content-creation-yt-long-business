@@ -1,0 +1,1 @@
+Now go to the Responses tab, click "Link to Sheets", and create a new spreadsheet. That sheet is where everything happens from now on.

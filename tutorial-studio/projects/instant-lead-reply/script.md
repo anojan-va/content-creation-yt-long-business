@@ -158,7 +158,7 @@ Make them honest ranges, the kind you'd say on the phone, and always say a prope
 <!-- VISUAL: a red cross next to "I'm on a job right now". -->
 One rule, though.
 Only write things that are true whenever it gets sent.
-"I'm on a job right now" sounds lovely at two in the afternoon.
+Telling them you're on a job right now sounds lovely at two in the afternoon.
 At eleven at night, it's a lie, and they'll know.
 That's why the script checks the time.
 Before five, it says you'll call later today.

@@ -1,0 +1,1 @@
+Click Advanced, go to the project, and allow it to send email as you.

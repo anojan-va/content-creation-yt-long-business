@@ -1,0 +1,1 @@
+Here's the whole system, in one sentence. A Google Form saves the request into a Google Sheet, and a small script inside that sheet sends the replies the second it lands.

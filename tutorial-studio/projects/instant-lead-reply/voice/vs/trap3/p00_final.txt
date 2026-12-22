@@ -1,0 +1,1 @@
+Here's why. On Zapier's free plan, a lot of triggers don't watch your form. They check it. Every fifteen minutes.

@@ -1,0 +1,1 @@
+Then add a second trigger. Choose "nudge", time-driven, every hour.

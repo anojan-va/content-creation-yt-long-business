@@ -1,0 +1,1 @@
+Back in the sheet, click Extensions, then Apps Script. This opens a little code editor that's built into every Google account.

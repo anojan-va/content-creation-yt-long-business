@@ -1,0 +1,1 @@
+Here's what most people try first. I connected the same form to Zapier, on the free plan, and told it to email the customer back the moment a new form comes in.

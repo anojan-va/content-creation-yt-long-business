@@ -1,0 +1,1 @@
+Type the names exactly like that, with the capital letters, because the script looks for them by name.

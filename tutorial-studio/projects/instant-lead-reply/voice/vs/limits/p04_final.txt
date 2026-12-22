@@ -1,0 +1,1 @@
+And it's email, not a text message. You can add texts with a service like Twilio, which costs about a cent per message in the US.

@@ -1,0 +1,1 @@
+That's why the script checks the time. Before five, it says you'll call later today. After five, it says first thing tomorrow.

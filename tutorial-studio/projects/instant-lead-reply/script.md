@@ -1,14 +1,18 @@
-# I Filled In My Own Contact Form. Here's What Happened.
+# Reply to Every Quote Request in Seconds, Free (Step by Step)
 
 <!--
 DRAFT v1, written with references/storytelling-playbook.md (last line written first).
 Target ~10.5 min at ~140 wpm (raise-your-prices was 8:00 and an essay; this one is a build).
 
+HOOK v2 (creator's note: no "I'm going to fill in my contact form"): open on the finished result. A quote
+request at 11:04 pm gets a personal reply with a price range in seconds while the owner sleeps; the other
+two companies see it at breakfast. The demo is staged and labelled DEMO on screen.
+
 FORMAT (deliberately unlike raise-your-prices):
   Not an essay with case studies. It's one experiment, run three times, with a build in the middle.
   Round 1: the form most businesses have (it emails you, you see it tonight).
   Round 2: the "free automation" fix (Zapier free plan; it checks for new form entries every 15 minutes).
-  Round 3: what we build in this video (a Google Form + 40 lines of Google Apps Script, free, fires in seconds).
+  Round 3: what we build in this video (a Google Form + 50 lines of Google Apps Script, free, fires in seconds).
   The result of round 3 is held back until the rematch near the end (the big open loop).
   Chapters are named after what's on screen, not after "steps".
   No micro-story from a third party. The only story is the creator's own test, told as it happens.
@@ -36,27 +40,30 @@ CHANNEL RULES:
   Every number is sourced (SOURCES at the bottom). The example business and message are labelled as an example.
 -->
 
-## open | The test
-<!-- VISUAL: REC: screen. A plain Google Form titled "Get a quote" on a phone-sized frame. Cursor types each field. -->
-I'm going to fill in a contact form.
-Name: Sam.
-Phone number.
-"Need a quote for a garden fence, about twenty metres."
-Submit.
-<!-- VISUAL: a big stopwatch in the corner starts at 0.0 on the click. -->
-Now watch the clock.
-<!-- VISUAL: REC: two phones side by side. Left: "Sam's" inbox. Right: the owner's lock screen. Hold on the empty screens. -->
-On the left is the customer's phone.
-On the right is the owner's phone.
-And right now... nothing is happening on either of them.
-That's how most small businesses answer a new lead.
-Not badly. Just later.
-Tonight, maybe, when you finally sit down and open your emails.
-<!-- VISUAL: stopwatch fast-forwards; caption "round 1: the normal way". Cut. -->
-By the end of this video, you'll press that same button and both phones will light up while your thumb's still on the screen.
-It's free, it takes about half an hour, and you don't need to know how to code.
-But first, I tried the fix everyone recommends.
-And it was slower than I expected.
+## open | Quotes while you sleep
+<!-- VISUAL: REC: a phone lock screen, the clock reads 23:04. Chip in the corner: "DEMO". A quote request form is filled in on a second phone; the thumb hits "Get my quote". Stopwatch starts. -->
+It's four minutes past eleven at night.
+Someone wants a new garden fence, so they ask three fencing companies for a quote.
+<!-- VISUAL: the customer's phone buzzes. Stopwatch freezes at [[RESULT hook reply time]]. The email slides down. -->
+And before they've even put the phone down... it buzzes.
+One of them has already replied.
+<!-- VISUAL: zoom into the email; marker circles each part as it's read. -->
+Their name.
+The job they asked about.
+A rough price.
+And exactly when they'll get a call.
+<!-- VISUAL: cut to the owner's phone on a dark bedside table. It lights up once: "New lead: Sam. Garden fence. Call". -->
+Nobody at that company typed a word of it.
+The owner's asleep.
+<!-- VISUAL: two more phones appear, labelled "Company B" and "Company C". Their screens stay dark. Caption: "seen tomorrow, 8:30?". -->
+The other two companies?
+They'll see the enquiry tomorrow, over breakfast.
+By then, the first one has already called.
+<!-- VISUAL: title card. "Free. About 30 minutes. No code to write." -->
+I'm going to build that exact system with you, step by step.
+It's free, it takes about half an hour, and you won't write a single line of code.
+But first, the tool most people use for this has a delay that nobody mentions.
+And I timed it.
 
 ## clock | Why the first hour decides it
 <!-- VISUAL: PIC: HBR article header "The Short Life of Online Sales Leads" (2011). Highlight the authors line. -->
@@ -75,9 +82,9 @@ And whoever gets back to you first has already got your attention before the oth
 So the goal isn't a perfect reply.
 It's a reply that lands while they're still holding their phone.
 
-## trap | Round two: the fifteen-minute trap
+## trap | The fifteen-minute trap
 <!-- VISUAL: REC: Zapier editor. Trigger: Google Forms "New Form Response". Action: Gmail "Send Email". Zap turned on. -->
-So round two.
+Here's what most people try first.
 I connected the same form to Zapier, on the free plan, and told it to email the customer back the moment a new form comes in.
 Two steps. Took about ten minutes.
 Submitted the form again.
@@ -100,18 +107,21 @@ So your "instant" reply could be a quarter of an hour late.
 You can pay for faster checks, from about twenty dollars a month.
 Or you can do what I did, and cut the middleman out.
 
-## form | The form
-<!-- VISUAL: REC: forms.google.com, new blank form. -->
+## form | The quote form
+<!-- VISUAL: REC: forms.google.com, new blank form titled "Get a quote". -->
 Here's the whole system, in one sentence.
-A Google Form saves the enquiry into a Google Sheet, and a small script inside that sheet sends the replies the second it lands.
+A Google Form saves the request into a Google Sheet, and a small script inside that sheet sends the replies the second it lands.
 No subscriptions. Just your normal Google account.
-<!-- VISUAL: each field added on screen, with the "Required" toggle. -->
+<!-- VISUAL: each field added on screen, with the "Required" toggle. "Service" is a dropdown. -->
 Start with a new form.
-Four questions, no more.
+Five questions, no more.
 Name.
 Phone.
 Email.
-And "What do you need?"
+"Service", as a dropdown with the jobs you actually do.
+And "Details", for anything they want to tell you.
+That dropdown is the clever bit.
+Because you know what they picked, the reply can give them a rough price for that exact job.
 Every extra question costs you enquiries, so if you're tempted to add "How did you hear about us?"... don't. Ask them on the phone.
 <!-- VISUAL: field names zoomed: they must match the script exactly. -->
 Type the names exactly like that, with the capital letters, because the script looks for them by name.
@@ -123,7 +133,7 @@ To put it on your website, click Send, then the angle brackets, and paste that c
 No website?
 The link works on its own. Put it in your Google profile, your Instagram bio, your email signature.
 
-## message | The message that sounds like you
+## message | The quote that sounds like you
 <!-- VISUAL: a paper note, typed live. Label chip: "EXAMPLE BUSINESS". -->
 Before we touch the script, write the reply.
 This is the part people rush, and it's the only part the customer actually sees.
@@ -131,25 +141,33 @@ This is the part people rush, and it's the only part the customer actually sees.
 Not this.
 Everyone's had this email.
 Nobody's ever felt better after reading it.
-<!-- VISUAL: the good message types on, name and job filled in from the form. -->
+<!-- VISUAL: the good message types on, name, job and price filled in from the form. -->
 Something more like this.
-"Hi Sam, it's Dan from Oakline Fencing. Got your message about the garden fence. I'll ring you on the number you gave me before six today. If it's urgent, call me on this number. Dan."
-<!-- VISUAL: four margin notes in marker: "their name", "their job", "when you'll call", "a way to reach you now". -->
+"Hi Sam, it's Dan from Oakline Fencing. Got your request for a garden fence. Most of our garden fence jobs come in at [[PRICE example range from the creator]], depending on the job. I'll ring you first thing tomorrow to get the details and give you a proper price. If it's urgent, call me on this number. Dan."
+<!-- VISUAL: margin notes in marker: "their name", "their job", "a real price range", "when you'll call", "a way to reach you now". -->
 It uses their name.
 It repeats what they asked for, so they know a person will read it.
+It gives them a ballpark, which is the one thing they actually wanted.
 It tells them exactly when you'll call.
 And it gives them a way to reach you right now.
+<!-- VISUAL: the price table in the script's settings: one line per service. -->
+The prices come from a little table you fill in once.
+One line per service.
+Make them honest ranges, the kind you'd say on the phone, and always say a proper quote follows.
 <!-- VISUAL: a red cross next to "I'm on a job right now". -->
 One rule, though.
 Only write things that are true whenever it gets sent.
 "I'm on a job right now" sounds lovely at two in the afternoon.
 At eleven at night, it's a lie, and they'll know.
+That's why the script checks the time.
+Before five, it says you'll call later today.
+After five, it says first thing tomorrow.
 And don't pretend it isn't automatic.
 It doesn't need to fool anyone.
 It needs to arrive first.
 Then you keep the promise in it.
 
-## script | Forty lines you copy and paste
+## script | Fifty lines you copy and paste
 <!-- VISUAL: REC: in the Sheet, Extensions → Apps Script. Empty editor. -->
 Back in the sheet, click Extensions, then Apps Script.
 This opens a little code editor that's built into every Google account.
@@ -218,19 +236,18 @@ Once.
 Not every hour.
 Nobody wants to be chased by a robot, and you don't want to be nagged by one either.
 
-## rematch | Round three
-<!-- VISUAL: the same Google Form as the opening. Stopwatch reset. Two phones side by side. -->
+## rematch | The rematch
+<!-- VISUAL: the same quote form as the opening. Stopwatch reset. Two phones side by side. -->
 Right.
 Same form.
-Same Sam.
 Same garden fence.
-Submit.
+Get my quote.
 <!-- VISUAL: hold. Stopwatch stops at [[RESULT round 3 customer email time]] when Sam's email lands, and the owner's alert at [[RESULT round 3 alert time]]. -->
 [[RESULT react to the real time, e.g. "There it is." Keep it short.]]
-<!-- VISUAL: three-row scoreboard on paper: Round 1 "tonight?", Round 2 [[RESULT round 2 time]], Round 3 [[RESULT round 3 time]]. -->
-Round one: whenever you happen to check your email.
-Round two: [[RESULT round 2 time]].
-Round three: [[RESULT round 3 time]].
+<!-- VISUAL: three-row scoreboard on paper: "You: tonight?", "Zapier free: [[RESULT round 2 time]]", "This: [[RESULT round 3 time]]". -->
+Replying yourself: whenever you happen to check your email.
+Zapier's free plan: [[RESULT round 2 time]].
+This: [[RESULT round 3 time]].
 Same form, same customer.
 The only thing that changed is who got there first.
 
@@ -256,6 +273,7 @@ It just makes sure you're the one they're talking to when it gets closed.
 <!-- VISUAL: the form, the two phones, the ticked box in the sheet. Slow push in. -->
 So here's your half hour.
 One form.
+One price table.
 One message in your own words.
 One script.
 One app on your phone.

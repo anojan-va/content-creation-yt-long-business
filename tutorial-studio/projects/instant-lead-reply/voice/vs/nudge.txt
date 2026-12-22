@@ -1,0 +1,13 @@
+Here's what happens in real life, though. The alert comes in while you're up a ladder. You mean to call back. Then it's Thursday.
+
+So add two columns to the sheet. "Contacted", with tickboxes, and "Nudged".
+
+When you've spoken to someone, tick the box. That's your only job.
+
+Then add a second trigger. Choose "nudge", time-driven, every hour.
+
+If a box is still empty after twenty-four hours, the script does two things.
+
+It sends the customer one short, polite message, just making sure your first one didn't get lost. And it buzzes your phone again, with their name on it.
+
+Once. Not every hour. Nobody wants to be chased by a robot, and you don't want to be nagged by one either.

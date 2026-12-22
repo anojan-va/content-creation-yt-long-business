@@ -142,8 +142,9 @@ Not this.
 Everyone's had this email.
 Nobody's ever felt better after reading it.
 <!-- VISUAL: the good message types on, name, job and price filled in from the form. -->
+<!-- ON SCREEN ONLY (not voiced): "Hi Sam, it's Dan from Oakline Fencing. Got your request for a garden fence. Most of our garden fence jobs come in at [[PRICE example range from the creator]], depending on the job. I'll ring you first thing tomorrow to get the details and give you a proper price. If it's urgent, call me on 07700 900123. Dan." -->
 Something more like this.
-"Hi Sam, it's Dan from Oakline Fencing. Got your request for a garden fence. Most of our garden fence jobs come in at [[PRICE example range from the creator]], depending on the job. I'll ring you first thing tomorrow to get the details and give you a proper price. If it's urgent, call me on this number. Dan."
+Have a read.
 <!-- VISUAL: margin notes in marker: "their name", "their job", "a real price range", "when you'll call", "a way to reach you now". -->
 It uses their name.
 It repeats what they asked for, so they know a person will read it.
@@ -178,8 +179,7 @@ You only touch the part at the top.
 Your business name.
 Your first name.
 Your phone number.
-When you'll call back.
-And your message, if you want to change my wording.
+And a price range for each service in your dropdown.
 <!-- VISUAL: Triggers (clock icon) → Add Trigger → onLead → From spreadsheet → On form submit → Save. -->
 Then click the little clock on the left.
 That's Triggers.
@@ -199,7 +199,7 @@ You still need to know.
 
 ## alert | Your phone buzzes
 <!-- VISUAL: REC: phone home screen, the free ntfy app installed, "Subscribe to topic". -->
-For the alert I'm using a free app called ntfy.
+For the alert I'm using a free app called notify. It's spelled N T F Y.
 It's open source, it's on Android and iPhone, and you don't need an account.
 <!-- VISUAL: topic name typed: a long random string. Label: "make yours long and random, anyone who knows the name can read it". -->
 Install it, tap subscribe, and make up a topic name.

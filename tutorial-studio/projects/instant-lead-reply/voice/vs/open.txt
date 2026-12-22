@@ -1,0 +1,13 @@
+It's four minutes past eleven at night. Someone wants a new garden fence, so they ask three fencing companies for a quote.
+
+And before they've even put the phone down... it buzzes. One of them has already replied.
+
+Their name. The job they asked about. A rough price. And exactly when they'll get a call.
+
+Nobody at that company typed a word of it. The owner's asleep.
+
+The other two companies? They'll see the enquiry tomorrow, over breakfast. By then, the first one has already called.
+
+I'm going to build that exact system with you, step by step. It's free, it takes about half an hour, and you won't write a single line of code.
+
+But first, the tool most people use for this has a delay that nobody mentions. And I timed it.

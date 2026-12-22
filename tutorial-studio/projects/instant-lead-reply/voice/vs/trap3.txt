@@ -1,0 +1,9 @@
+Here's why. On Zapier's free plan, a lot of triggers don't watch your form. They check it. Every fifteen minutes.
+
+Zapier says so on its own help page.
+
+The fast ones, they call instant triggers, have a little lightning bolt next to them. If yours doesn't, the reply waits for the next check.
+
+So your "instant" reply could be a quarter of an hour late.
+
+You can pay for faster checks, from about twenty dollars a month. Or you can do what I did, and cut the middleman out.

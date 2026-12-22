@@ -1,0 +1,15 @@
+Before you set it up, the honest bits.
+
+A free Gmail account can send emails to about a hundred people a day from a script.
+
+If you're getting more than a hundred enquiries a day, first of all, congratulations. And second, you'll want a Google Workspace account, which gives you fifteen hundred.
+
+The first reply might land in someone's spam folder. Sending it from your normal Gmail address, in plain text, with no links, gives it the best chance.
+
+And it's email, not a text message. You can add texts with a service like Twilio, which costs about a cent per message in the US.
+
+But in the US there's registration paperwork before a business can send texts, and that's a whole video on its own.
+
+Get the email version working first. It already beats most of your competitors.
+
+And none of this closes the job for you. It just makes sure you're the one they're talking to when it gets closed.

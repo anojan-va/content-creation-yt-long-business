@@ -1,0 +1,17 @@
+Back in the sheet, click Extensions, then Apps Script. This opens a little code editor that's built into every Google account.
+
+Delete whatever's in there and paste in the script. It's in the description, free, nothing to sign up for.
+
+You only touch the part at the top. Your business name. Your first name. Your phone number. And a price range for each service in your dropdown.
+
+Then click the little clock on the left. That's Triggers.
+
+Add a trigger, pick "on lead", then "From spreadsheet", then "On form submit". Save.
+
+Now Google is going to try to scare you. A big warning says Google hasn't verified this app.
+
+That's normal for a script you wrote yourself, in your own account. It isn't some stranger's app. It's yours, and nobody else can see it.
+
+Click Advanced, go to the project, and allow it to send email as you.
+
+That's the reply done. But an email to the customer is only half of it. You still need to know.

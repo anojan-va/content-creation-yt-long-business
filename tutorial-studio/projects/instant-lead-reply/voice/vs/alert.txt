@@ -1,0 +1,13 @@
+For the alert I'm using a free app called notify. It's spelled N T F Y.
+
+It's open source, it's on Android and iPhone, and you don't need an account.
+
+Install it, tap subscribe, and make up a topic name. Make it long and random, like a password, because anyone who guesses the name can read your alerts.
+
+Paste that same name into the top of the script. Now when a form comes in, your phone shows who it is, their number, and what they need.
+
+And there's a button on the notification that calls them straight back. One tap.
+
+You can be talking to them before they've even closed the browser tab.
+
+That's the real goal. The email is just there to hold the door open until you get to the phone.

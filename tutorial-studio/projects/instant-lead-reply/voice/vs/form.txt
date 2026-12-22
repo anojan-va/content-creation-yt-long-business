@@ -1,0 +1,19 @@
+Here's the whole system, in one sentence. A Google Form saves the request into a Google Sheet, and a small script inside that sheet sends the replies the second it lands.
+
+No subscriptions. Just your normal Google account.
+
+Start with a new form. Five questions, no more.
+
+Name. Phone. Email. "Service", as a dropdown with the jobs you actually do. And "Details", for anything they want to tell you.
+
+That dropdown is the clever bit. Because you know what they picked, the reply can give them a rough price for that exact job.
+
+Every extra question costs you enquiries. So if you're tempted to add "How did you hear about us?"... don't. Ask them on the phone.
+
+Type the names exactly like that, with the capital letters, because the script looks for them by name.
+
+Now go to the Responses tab, click "Link to Sheets", and create a new spreadsheet. That sheet is where everything happens from now on.
+
+To put it on your website, click Send, then the angle brackets, and paste that code into your contact page.
+
+No website? The link works on its own. Put it in your Google profile, your Instagram bio, your email signature.

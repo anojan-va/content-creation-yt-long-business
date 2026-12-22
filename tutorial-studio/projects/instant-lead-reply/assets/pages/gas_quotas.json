@@ -1,0 +1,17 @@
+{
+ "url": "https://developers.google.com/apps-script/guides/services/quotas",
+ "width": 1440,
+ "height": 4000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "Email recipients per day": [
+   [
+    341,
+    1083,
+    148,
+    16
+   ]
+  ]
+ }
+}

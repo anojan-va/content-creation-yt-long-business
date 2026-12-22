@@ -1,0 +1,17 @@
+{
+ "url": "https://www.twilio.com/en-us/sms/pricing/us",
+ "width": 1440,
+ "height": 4000,
+ "scale": 2,
+ "y0": 0,
+ "finds": {
+  "0.0083": [
+   [
+    397,
+    1369,
+    69,
+    24
+   ]
+  ]
+ }
+}

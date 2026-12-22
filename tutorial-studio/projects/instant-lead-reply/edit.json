@@ -1,0 +1,1382 @@
+{
+ "title": "Your Business Can Send Quotes While You Sleep (Free Setup)",
+ "captions": {
+  "enabled": false
+ },
+ "music": {
+  "mood": "calm",
+  "intensity": 0.33,
+  "volume_db": -26,
+  "sections": {
+   "open": {
+    "mood": "mystery",
+    "intensity": 0.38
+   },
+   "clock": {
+    "mood": "tension",
+    "intensity": 0.34
+   },
+   "trap": {
+    "mood": "tension",
+    "intensity": 0.36
+   },
+   "form": {
+    "mood": "playful",
+    "intensity": 0.32
+   },
+   "message": {
+    "mood": "calm",
+    "intensity": 0.32
+   },
+   "script": {
+    "mood": "playful",
+    "intensity": 0.32
+   },
+   "alert": {
+    "mood": "action",
+    "intensity": 0.34
+   },
+   "nudge": {
+    "mood": "calm",
+    "intensity": 0.32
+   },
+   "rematch": {
+    "mood": "action",
+    "intensity": 0.4
+   },
+   "limits": {
+    "mood": "calm",
+    "intensity": 0.3
+   },
+   "end": {
+    "mood": "triumph",
+    "intensity": 0.4
+   }
+  },
+  "drops": [
+   {
+    "section": "open",
+    "at": "w:nobody",
+    "lead": 0.3,
+    "dur": 2.0
+   },
+   {
+    "section": "end",
+    "at": "w:your",
+    "lead": 0.4,
+    "dur": 3.5
+   }
+  ]
+ },
+ "sfx": true,
+ "brand": {
+  "accent": "#FFD84A",
+  "accent2": "#1F6FEB",
+  "channel": ""
+ },
+ "grade": {
+  "grain": 0,
+  "vignette": false
+ },
+ "timeline": [
+  {
+   "section": "open",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "src": "rec/clip08.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 13.45,
+     "callouts": [
+      {
+       "anim": "assets/scenes/open_00_ov.mov",
+       "t": 0,
+       "dur": 14.05,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip08.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.65,
+     "callouts": [
+      {
+       "anim": "assets/scenes/open_01_ov.mov",
+       "t": 0,
+       "dur": 6.25,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       1.21,
+       "swish",
+       -17
+      ],
+      [
+       2.51,
+       "swish",
+       -17
+      ],
+      [
+       3.79,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "fadeblack",
+     "dur": 4.23,
+     "src": "assets/scenes/open_02.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.45,
+     "src": "assets/scenes/open_03.mp4",
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       0.25,
+       "swish",
+       -17
+      ],
+      [
+       6.75,
+       "impact",
+       -10
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "zoomin",
+     "dur": 8.91,
+     "src": "assets/scenes/open_04.mp4",
+     "sfx_cues": [
+      [
+       4.21,
+       "swish",
+       -17
+      ],
+      [
+       5.03,
+       "swish",
+       -17
+      ],
+      [
+       8.13,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/open_05.mp4",
+     "sfx_cues": [
+      [
+       5.37,
+       "impact",
+       -10
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "clock",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "image",
+     "src": "assets/crops/hbr_head.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.69,
+     "callouts": [
+      {
+       "anim": "assets/scenes/clock_00_ov.mov",
+       "t": 0,
+       "dur": 4.29,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 9.03,
+     "src": "assets/scenes/clock_01.mp4",
+     "sfx_cues": [
+      [
+       2.81,
+       "counter",
+       -16
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 4.21,
+     "src": "assets/scenes/clock_02.mp4",
+     "sfx_cues": [
+      [
+       0.0,
+       "counter",
+       -16
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 16.58,
+     "src": "assets/scenes/clock_03.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.51,
+     "src": "assets/scenes/clock_04.mp4",
+     "sfx_cues": [
+      [
+       3.21,
+       "swish",
+       -17
+      ],
+      [
+       4.65,
+       "swish",
+       -17
+      ],
+      [
+       4.65,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.39,
+     "src": "assets/scenes/clock_05.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/clock_06.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "trap",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "zoomin",
+     "dur": 2.23,
+     "src": "assets/scenes/trap_00.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip02.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 10.75,
+     "callouts": [
+      {
+       "anim": "assets/scenes/trap_01_ov.mov",
+       "t": 0,
+       "dur": 11.35,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip03.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.82,
+     "callouts": [
+      {
+       "anim": "assets/scenes/trap_02_ov.mov",
+       "t": 0,
+       "dur": 4.42,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "fadeblack",
+     "dur": 4.03,
+     "src": "assets/scenes/trap_03.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 1.4,
+     "src": "assets/scenes/trap_04.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "image",
+     "src": "assets/crops/zapier_tbl.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.88,
+     "callouts": [
+      {
+       "anim": "assets/scenes/trap_05_ov.mov",
+       "t": 0,
+       "dur": 9.48,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": [
+      [
+       0.12,
+       "impact",
+       -10
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip02.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.95,
+     "callouts": [
+      {
+       "anim": "assets/scenes/trap_06_ov.mov",
+       "t": 0,
+       "dur": 9.55,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.89,
+     "src": "assets/scenes/trap_07.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "image",
+     "src": "assets/crops/zapier_price.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 4.04,
+     "callouts": [
+      {
+       "anim": "assets/scenes/trap_08_ov.mov",
+       "t": 0,
+       "dur": 4.64,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/trap_09.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "form",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 10.7,
+     "src": "assets/scenes/form_00.mp4",
+     "sfx_cues": [
+      [
+       3.16,
+       "swish",
+       -17
+      ],
+      [
+       4.98,
+       "swish",
+       -17
+      ],
+      [
+       6.28,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.63,
+     "src": "assets/scenes/form_01.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip01.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 11.38,
+     "callouts": [
+      {
+       "anim": "assets/scenes/form_02_ov.mov",
+       "t": 0,
+       "dur": 11.98,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.11,
+     "src": "assets/scenes/form_03.mp4",
+     "sfx_cues": [
+      [
+       2.53,
+       "swish",
+       -17
+      ],
+      [
+       5.19,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.93,
+     "src": "assets/scenes/form_04.mp4",
+     "sfx_cues": [
+      [
+       4.27,
+       "swish",
+       -17
+      ],
+      [
+       6.47,
+       "hit",
+       -14
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip01.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 21.97,
+     "callouts": [
+      {
+       "anim": "assets/scenes/form_05_ov.mov",
+       "t": 0,
+       "dur": 22.57,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/form_06.mp4",
+     "sfx_cues": [
+      [
+       3.53,
+       "swish",
+       -17
+      ],
+      [
+       4.99,
+       "swish",
+       -17
+      ],
+      [
+       6.05,
+       "swish",
+       -17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "message",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.9,
+     "src": "assets/scenes/message_00.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.31,
+     "src": "assets/scenes/message_01.mp4",
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       3.11,
+       "hit",
+       -14
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 18.25,
+     "src": "assets/scenes/message_02.mp4",
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 11.18,
+     "src": "assets/scenes/message_03.mp4",
+     "sfx_cues": [
+      [
+       6.2,
+       "impact",
+       -10
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.77,
+     "src": "assets/scenes/message_04.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 6.91,
+     "src": "assets/scenes/message_05.mp4",
+     "sfx_cues": [
+      [
+       2.93,
+       "tick",
+       -11
+      ],
+      [
+       4.55,
+       "hit",
+       -14
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.15,
+     "src": "assets/scenes/message_06.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/message_07.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "script",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "src": "rec/clip04.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 15.65,
+     "callouts": [
+      {
+       "anim": "assets/scenes/script_00_ov.mov",
+       "t": 0,
+       "dur": 16.25,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.73,
+     "src": "assets/scenes/script_01.mp4",
+     "sfx_cues": [
+      [
+       2.61,
+       "tick",
+       -11
+      ],
+      [
+       3.53,
+       "tick",
+       -11
+      ],
+      [
+       4.49,
+       "tick",
+       -11
+      ],
+      [
+       5.93,
+       "tick",
+       -11
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip04.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 9.48,
+     "callouts": [
+      {
+       "anim": "assets/scenes/script_02_ov.mov",
+       "t": 0,
+       "dur": 10.08,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "fadeblack",
+     "dur": 3.1,
+     "src": "assets/scenes/script_03.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip04.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.59,
+     "callouts": [
+      {
+       "anim": "assets/scenes/script_04_ov.mov",
+       "t": 0,
+       "dur": 4.19,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.21,
+     "src": "assets/scenes/script_05.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip04.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 4.75,
+     "callouts": [
+      {
+       "anim": "assets/scenes/script_06_ov.mov",
+       "t": 0,
+       "dur": 5.35,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/script_07.mp4",
+     "sfx_cues": [
+      [
+       0.0,
+       "tick",
+       -11
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "alert",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "image",
+     "src": "assets/crops/ntfy_head.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 10.13,
+     "callouts": [
+      {
+       "anim": "assets/scenes/alert_00_ov.mov",
+       "t": 0,
+       "dur": 10.73,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip06.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.72,
+     "callouts": [
+      {
+       "anim": "assets/scenes/alert_01_ov.mov",
+       "t": 0,
+       "dur": 4.32,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.77,
+     "src": "assets/scenes/alert_02.mp4",
+     "sfx_cues": [
+      [
+       1.57,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip04.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.78,
+     "callouts": [
+      {
+       "anim": "assets/scenes/alert_03_ov.mov",
+       "t": 0,
+       "dur": 4.38,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip07.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 15.31,
+     "callouts": [
+      {
+       "anim": "assets/scenes/alert_04_ov.mov",
+       "t": 0,
+       "dur": 15.91,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/alert_05.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "nudge",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.24,
+     "src": "assets/scenes/nudge_00.mp4",
+     "sfx_cues": [
+      [
+       4.46,
+       "swish",
+       -17
+      ],
+      [
+       7.16,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip05.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 14.05,
+     "callouts": [
+      {
+       "anim": "assets/scenes/nudge_01_ov.mov",
+       "t": 0,
+       "dur": 14.65,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.23,
+     "src": "assets/scenes/nudge_02.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "src": "rec/clip09.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 12.25,
+     "callouts": [
+      {
+       "anim": "assets/scenes/nudge_03_ov.mov",
+       "t": 0,
+       "dur": 12.85,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       7.03,
+       "swish",
+       -17
+      ],
+      [
+       9.96,
+       "impact",
+       -10
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/nudge_04.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "rematch",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "src": "rec/clip07.mp4",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 3.75,
+     "callouts": [
+      {
+       "anim": "assets/scenes/rematch_00_ov.mov",
+       "t": 0,
+       "dur": 4.35,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/rematch_01.mp4",
+     "sfx_cues": [
+      [
+       5.62,
+       "impact",
+       -10
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "limits",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "zoomin",
+     "dur": 2.44,
+     "src": "assets/scenes/limits_00.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "image",
+     "src": "assets/crops/gas_quota.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 16.58,
+     "callouts": [
+      {
+       "anim": "assets/scenes/limits_01_ov.mov",
+       "t": 0,
+       "dur": 17.18,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 9.73,
+     "src": "assets/scenes/limits_02.mp4",
+     "sfx_cues": [
+      [
+       4.73,
+       "tick",
+       -11
+      ],
+      [
+       6.17,
+       "tick",
+       -11
+      ],
+      [
+       7.51,
+       "tick",
+       -11
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 2.82,
+     "src": "assets/scenes/limits_03.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "image",
+     "src": "assets/crops/twilio.png",
+     "fit": "cover",
+     "kenburns": false,
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.53,
+     "callouts": [
+      {
+       "anim": "assets/scenes/limits_04_ov.mov",
+       "t": 0,
+       "dur": 6.13,
+       "pos": [
+        0,
+        0
+       ],
+       "w": 1920,
+       "sfx": ""
+      }
+     ],
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.67,
+     "src": "assets/scenes/limits_05.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.33,
+     "src": "assets/scenes/limits_06.mp4",
+     "sfx_cues": []
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "src": "assets/scenes/limits_07.mp4",
+     "sfx_cues": []
+    }
+   ]
+  },
+  {
+   "section": "end",
+   "pad": 0.35,
+   "visuals": [
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.34,
+     "src": "assets/scenes/end_00.mp4",
+     "sfx_cues": [
+      [
+       1.6,
+       "swish",
+       -17
+      ],
+      [
+       2.3,
+       "swish",
+       -17
+      ],
+      [
+       3.48,
+       "swish",
+       -17
+      ],
+      [
+       5.12,
+       "swish",
+       -17
+      ],
+      [
+       5.98,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 7.59,
+     "src": "assets/scenes/end_01.mp4",
+     "sfx_cues": [
+      [
+       4.43,
+       "swish",
+       -17
+      ],
+      [
+       4.43,
+       "swish",
+       -17
+      ],
+      [
+       6.37,
+       "swish",
+       -17
+      ]
+     ]
+    },
+    {
+     "type": "clip",
+     "fit": "cover",
+     "captions": false,
+     "tr": "fadewhite",
+     "src": "assets/scenes/end_02.mp4",
+     "sfx_cues": []
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "recorded",
+  "file": "voice/instant-lead-reply_voiceover_clean.mp3"
+ }
+}

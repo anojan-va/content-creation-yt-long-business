@@ -3,7 +3,7 @@
 cd "$(dirname "$0")/rec"
 F=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf
 mk(){ [ -f "$1.mp4" ] && [ -z "$FORCE" ] && return; ffmpeg -v error -y -f lavfi -i color=c=black:s=1920x1080:r=30:d=240 \
-  -vf "drawtext=fontfile=$F:text='$2':fontcolor=0x5a5a5a:fontsize=26:x=40:y=h-60" -c:v libx264 -pix_fmt yuv420p -preset veryfast "$1.mp4"; echo "$1"; }
+  -vf "drawtext=fontfile=$F:text='$2':fontcolor=0x5a5a5a:fontsize=26:x=40:y=40" -c:v libx264 -pix_fmt yuv420p -preset veryfast "$1.mp4"; echo "$1"; }
 mk clip01 "CLIP 01  form build"
 mk clip02 "CLIP 02  Zapier free plan setup"
 mk clip03 "CLIP 03  Zapier test with stopwatch"

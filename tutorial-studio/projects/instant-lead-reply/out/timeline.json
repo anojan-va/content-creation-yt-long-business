@@ -1,0 +1,57 @@
+[
+  {
+    "section": "open",
+    "start": 0.0,
+    "dur": 46.01
+  },
+  {
+    "section": "clock",
+    "start": 46.01,
+    "dur": 53.09
+  },
+  {
+    "section": "trap",
+    "start": 99.1,
+    "dur": 51.71
+  },
+  {
+    "section": "form",
+    "start": 150.81,
+    "dur": 71.88
+  },
+  {
+    "section": "message",
+    "start": 222.69,
+    "dur": 71.71
+  },
+  {
+    "section": "script",
+    "start": 294.4,
+    "dur": 59.83
+  },
+  {
+    "section": "alert",
+    "start": 354.23,
+    "dur": 44.63
+  },
+  {
+    "section": "nudge",
+    "start": 398.86,
+    "dur": 44.23
+  },
+  {
+    "section": "rematch",
+    "start": 443.09,
+    "dur": 18.04
+  },
+  {
+    "section": "limits",
+    "start": 461.13,
+    "dur": 57.26
+  },
+  {
+    "section": "end",
+    "start": 518.39,
+    "dur": 19.61
+  }
+]

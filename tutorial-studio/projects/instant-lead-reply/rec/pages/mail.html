@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><!-- The follow-up text exactly as lead_reply.gs writes it, on a plain card (not an inbox). -->
+<link rel="stylesheet" href="base.css"><style>#m{position:absolute;left:260px;top:170px;width:1400px;background:#fffdf8;border-radius:28px;padding:60px 70px;box-shadow:0 40px 90px rgba(60,45,20,.25)}
+h1{font-size:50px;margin-bottom:10px}#f{font-size:28px;color:#6b6458;border-bottom:2px solid #eee7da;padding-bottom:26px;margin-bottom:32px}p{font-size:46px;line-height:1.5;white-space:pre-line}
+.ch{position:absolute;left:40px;top:1000px;background:#fff;color:#1b1a17;font:700 20px Inter;letter-spacing:2px;padding:12px 18px;border-radius:8px}</style>
+<div id="m"><h1 id="s"></h1><div id="f"></div><p id="b"></p></div><div class="ch">THE FOLLOW-UP TEXT · WRITTEN BY THE SCRIPT</div>
+<script>const $=i=>document.getElementById(i);window.build=x=>{$('s').textContent=x.subject;$('f').textContent='From: '+x.name;window.B=x.body};
+window.renderAt=t=>{const k=1-Math.pow(1-Math.min(1,t/.5),3);$('m').style.opacity=k;$('m').style.transform=`translateY(${(1-k)*50}px)`;const n=Math.round(B.length*Math.max(0,Math.min(1,(t-.6)/4)));
+ const r=document.createElement('span');r.style.opacity=0;r.textContent=B.slice(n);$('b').replaceChildren(B.slice(0,n),r)}</script>

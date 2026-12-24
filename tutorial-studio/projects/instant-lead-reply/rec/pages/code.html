@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8">
+<!-- Our own lead_reply.gs in a plain code card (not Google's editor). build({mode:'paste'|'fill'|'topic',code,edits,size,label}) -->
+<link rel="stylesheet" href="base.css"><style>
+#card{position:absolute;left:130px;top:60px;width:1660px;height:900px;background:#14171f;border-radius:26px;overflow:hidden;box-shadow:0 40px 90px rgba(60,45,20,.35)}
+#hd{height:72px;background:#1d212c;color:#c9cfdd;font:600 26px Inter;display:flex;align-items:center;padding:0 34px}
+#vp{position:absolute;top:72px;left:0;right:0;bottom:0;overflow:hidden}#cd{position:absolute;left:0;right:0;top:0;padding:26px 0;font-family:"DejaVu Sans Mono",monospace;line-height:1.62;color:#d7dcea;white-space:pre}
+.l{padding:0 40px;min-height:1.62em}.l.on{background:rgba(255,216,74,.17);box-shadow:inset 8px 0 #ffd84a}.c{color:#7b8499}.s{color:#a5d6a0}.w{color:#8fb7ff}
+#ch{position:absolute;left:40px;top:1000px;background:#fff;color:#1b1a17;font:700 20px Inter;letter-spacing:2px;padding:12px 18px;border-radius:8px;text-transform:uppercase}
+</style><div id="card"><div id="hd">lead_reply.gs</div><div id="vp"><div id="cd"></div></div></div><div id="ch"></div>
+<script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const hi=l=>/^\s*\/\//.test(l)?`<span class=c>${E(l)}</span>`:E(l).replace(/('[^']*'|`[^`]*`?)|(\/\/ .*$)|\b(const|function|if|for|return|let|continue)\b/g,(m,s,c)=>`<span class=${s?'s':c?'c':'w'}>${m}</span>`);
+window.build=s=>{window.S=s;$('ch').textContent=s.label;$('cd').style.fontSize=s.size+'px'};
+window.renderAt=t=>{let ls=S.code.split('\n'),on=-1,span=0;
+ for(const e of S.edits||[]){if(t>=e.t-.15){on=e.line;span=e.lines.length}
+  if(S.mode==='fill'||t>=e.t)e.lines.forEach((n,j)=>{ls[e.line+j]=e.pre[j]+n.slice(0,Math.round(n.length*cl((t-e.t)/e.d)))+e.post[j]})}
+ if(S.mode==='paste'&&t<2)ls=[t%1<.5?'▏':''];
+ $('cd').innerHTML=ls.map((l,i)=>`<div class="l${i>=on&&i<on+span?' on':''}">${hi(l)||' '}</div>`).join('');
+ if(S.mode==='paste')$('cd').style.top=(t<2?0:-Math.max(0,$('cd').scrollHeight-$('vp').clientHeight)*(x=>x*x*(3-2*x))(cl((t-3)/3.8)))+'px'};
+</script>

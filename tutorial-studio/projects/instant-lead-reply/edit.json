@@ -85,77 +85,34 @@
    "visuals": [
     {
      "type": "clip",
-     "src": "rec/clip08.mp4",
+     "src": "rec/hook.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "dur": 13.45,
-     "callouts": [
-      {
-       "anim": "assets/scenes/open_00_ov.mov",
-       "t": 0,
-       "dur": 14.05,
-       "pos": [
-        0,
-        0
-       ],
-       "w": 1920,
-       "sfx": ""
-      }
-     ],
-     "sfx_cues": []
-    },
-    {
-     "type": "clip",
-     "src": "rec/clip08.mp4",
-     "fit": "cover",
-     "captions": false,
-     "tr": "cut",
-     "dur": 5.65,
-     "callouts": [
-      {
-       "anim": "assets/scenes/open_01_ov.mov",
-       "t": 0,
-       "dur": 6.25,
-       "pos": [
-        0,
-        0
-       ],
-       "w": 1920,
-       "sfx": ""
-      }
-     ],
      "sfx_cues": [
       [
-       0.0,
-       "swish",
-       -17
+       7.4,
+       "tick",
+       -14
       ],
       [
-       1.21,
-       "swish",
-       -17
+       10.5,
+       "pop",
+       -10
       ],
       [
-       2.51,
+       13.45,
        "swish",
-       -17
+       -14
       ],
       [
-       3.79,
-       "swish",
-       -17
+       19.7,
+       "pop",
+       -12
       ]
-     ]
-    },
-    {
-     "type": "clip",
-     "fit": "cover",
-     "captions": false,
-     "tr": "fadeblack",
-     "dur": 4.23,
-     "src": "assets/scenes/open_02.mp4",
-     "sfx_cues": []
+     ],
+     "dur": 23.33
     },
     {
      "type": "clip",
@@ -163,7 +120,7 @@
      "captions": false,
      "tr": "cut",
      "dur": 7.45,
-     "src": "assets/scenes/open_03.mp4",
+     "src": "assets/scenes/open_01.mp4",
      "sfx_cues": [
       [
        0.0,
@@ -188,7 +145,7 @@
      "captions": false,
      "tr": "zoomin",
      "dur": 8.91,
-     "src": "assets/scenes/open_04.mp4",
+     "src": "assets/scenes/open_02.mp4",
      "sfx_cues": [
       [
        4.21,
@@ -212,7 +169,7 @@
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "src": "assets/scenes/open_05.mp4",
+     "src": "assets/scenes/open_03.mp4",
      "sfx_cues": [
       [
        5.37,
@@ -349,6 +306,7 @@
     {
      "type": "clip",
      "src": "rec/clip02.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -371,6 +329,7 @@
     {
      "type": "clip",
      "src": "rec/clip03.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -440,6 +399,7 @@
     {
      "type": "clip",
      "src": "rec/clip02.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -542,6 +502,7 @@
     {
      "type": "clip",
      "src": "rec/clip01.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -604,6 +565,7 @@
     {
      "type": "clip",
      "src": "rec/clip01.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -767,15 +729,16 @@
     {
      "type": "clip",
      "src": "rec/clip04.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "dur": 15.65,
+     "dur": 8.12,
      "callouts": [
       {
        "anim": "assets/scenes/script_00_ov.mov",
        "t": 0,
-       "dur": 16.25,
+       "dur": 8.72,
        "pos": [
         0,
         0
@@ -788,44 +751,33 @@
     },
     {
      "type": "clip",
+     "src": "rec/code_paste.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "dur": 8.73,
-     "src": "assets/scenes/script_01.mp4",
-     "sfx_cues": [
-      [
-       2.61,
-       "tick",
-       -11
-      ],
-      [
-       3.53,
-       "tick",
-       -11
-      ],
-      [
-       4.49,
-       "tick",
-       -11
-      ],
-      [
-       5.93,
-       "tick",
-       -11
-      ]
-     ]
+     "dur": 7.53
+    },
+    {
+     "type": "clip",
+     "src": "rec/code_fill.mp4",
+     "speed": 1,
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 8.73
     },
     {
      "type": "clip",
      "src": "rec/clip04.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
      "dur": 9.48,
      "callouts": [
       {
-       "anim": "assets/scenes/script_02_ov.mov",
+       "anim": "assets/scenes/script_03_ov.mov",
        "t": 0,
        "dur": 10.08,
        "pos": [
@@ -844,19 +796,20 @@
      "captions": false,
      "tr": "fadeblack",
      "dur": 3.1,
-     "src": "assets/scenes/script_03.mp4",
+     "src": "assets/scenes/script_04.mp4",
      "sfx_cues": []
     },
     {
      "type": "clip",
      "src": "rec/clip04.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
      "dur": 3.59,
      "callouts": [
       {
-       "anim": "assets/scenes/script_04_ov.mov",
+       "anim": "assets/scenes/script_05_ov.mov",
        "t": 0,
        "dur": 4.19,
        "pos": [
@@ -875,19 +828,20 @@
      "captions": false,
      "tr": "cut",
      "dur": 8.21,
-     "src": "assets/scenes/script_05.mp4",
+     "src": "assets/scenes/script_06.mp4",
      "sfx_cues": []
     },
     {
      "type": "clip",
      "src": "rec/clip04.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
      "dur": 4.75,
      "callouts": [
       {
-       "anim": "assets/scenes/script_06_ov.mov",
+       "anim": "assets/scenes/script_07_ov.mov",
        "t": 0,
        "dur": 5.35,
        "pos": [
@@ -905,7 +859,7 @@
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "src": "assets/scenes/script_07.mp4",
+     "src": "assets/scenes/script_08.mp4",
      "sfx_cues": [
       [
        0.0,
@@ -945,7 +899,8 @@
     },
     {
      "type": "clip",
-     "src": "rec/clip06.mp4",
+     "src": "rec/ntfy_subscribe.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -982,29 +937,17 @@
     },
     {
      "type": "clip",
-     "src": "rec/clip04.mp4",
+     "src": "rec/code_topic.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "dur": 3.78,
-     "callouts": [
-      {
-       "anim": "assets/scenes/alert_03_ov.mov",
-       "t": 0,
-       "dur": 4.38,
-       "pos": [
-        0,
-        0
-       ],
-       "w": 1920,
-       "sfx": ""
-      }
-     ],
-     "sfx_cues": []
+     "dur": 3.78
     },
     {
      "type": "clip",
-     "src": "rec/clip07.mp4",
+     "src": "rec/ntfy_alert.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -1022,7 +965,28 @@
        "sfx": ""
       }
      ],
-     "sfx_cues": []
+     "sfx_cues": [
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       3.23,
+       "swish",
+       -17
+      ],
+      [
+       0.0,
+       "swish",
+       -17
+      ],
+      [
+       0.0,
+       "swish",
+       -17
+      ]
+     ]
     },
     {
      "type": "clip",
@@ -1061,6 +1025,7 @@
     {
      "type": "clip",
      "src": "rec/clip05.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
@@ -1091,16 +1056,26 @@
     },
     {
      "type": "clip",
-     "src": "rec/clip09.mp4",
+     "src": "rec/followup.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "dur": 12.25,
+     "dur": 6.74
+    },
+    {
+     "type": "clip",
+     "src": "rec/ntfy_nudge.mp4",
+     "speed": 1,
+     "fit": "cover",
+     "captions": false,
+     "tr": "cut",
+     "dur": 5.51,
      "callouts": [
       {
-       "anim": "assets/scenes/nudge_03_ov.mov",
+       "anim": "assets/scenes/nudge_04_ov.mov",
        "t": 0,
-       "dur": 12.85,
+       "dur": 6.11,
        "pos": [
         0,
         0
@@ -1111,17 +1086,12 @@
      ],
      "sfx_cues": [
       [
-       0.0,
+       0.4,
        "swish",
        -17
       ],
       [
-       7.03,
-       "swish",
-       -17
-      ],
-      [
-       9.96,
+       3.22,
        "impact",
        -10
       ]
@@ -1132,7 +1102,7 @@
      "fit": "cover",
      "captions": false,
      "tr": "cut",
-     "src": "assets/scenes/nudge_04.mp4",
+     "src": "assets/scenes/nudge_05.mp4",
      "sfx_cues": []
     }
    ]
@@ -1144,6 +1114,7 @@
     {
      "type": "clip",
      "src": "rec/clip07.mp4",
+     "speed": 1,
      "fit": "cover",
      "captions": false,
      "tr": "cut",

@@ -1,0 +1,74 @@
+<!doctype html><meta charset="utf-8">
+<!-- Night hook (0:00-0:23): a drawn, DEMO-labelled animation. window.build({mail,alert,marks}) then window.renderAt(t). Times = the words in voice/sections.json "open". -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;background:#070b16;font-family:Inter,sans-serif;color:#fff}
+.abs{position:absolute}.full{position:absolute;inset:0}
+#sky{background:radial-gradient(circle at 78% 22%,#2a3a66 0,#111a33 28%,#080c18 70%)}
+#moon{left:1470px;top:120px;width:130px;height:130px;border-radius:50%;background:#f4ecd2;box-shadow:0 0 120px 30px rgba(244,236,210,.28)}
+.pane{border:16px solid #1a2238;left:1180px;top:40px;width:620px;height:620px;border-radius:8px}
+.pane i{position:absolute;background:#1a2238}.pane i:first-child{left:50%;width:14px;height:100%;margin-left:-7px}.pane i:last-child{top:50%;height:14px;width:100%;margin-top:-7px}
+.phone{position:absolute;width:560px;height:980px;border-radius:70px;background:#05070c;border:12px solid #2b3245;box-shadow:0 50px 120px rgba(0,0,0,.6),0 0 160px rgba(120,160,255,.22);overflow:hidden}
+.scr{position:absolute;inset:0;background:#fffdf8;color:#1b1b1f;padding:86px 40px 40px}
+.st{position:absolute;left:44px;top:26px;font-weight:700;font-size:28px}
+.f{border:3px solid #ddd3c2;border-radius:18px;height:88px;padding:0 24px;font-size:34px;display:flex;align-items:center;margin:8px 0 22px;background:#fff}
+.lb{font-size:24px;color:#6b6458;font-weight:600}
+.go{height:104px;border-radius:22px;background:#1f6feb;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center;margin-top:26px}
+.lock{background:linear-gradient(160deg,#16213f,#0a0f1f);color:#fff;text-align:center;padding-top:150px}
+.clock{font-size:150px;font-weight:300;letter-spacing:-4px;line-height:1}
+.noti{position:absolute;left:24px;right:24px;border-radius:30px;background:rgba(245,246,250,.96);color:#16181f;text-align:left;padding:26px 28px}
+.noti small{font-size:22px;color:#6a6f7d;font-weight:600}.noti b{display:block;font-size:32px;margin:6px 0}.noti p{font-size:27px;line-height:1.3;color:#333845}
+.co{position:absolute;left:1000px;width:680px;height:128px;border-radius:24px;background:#1b2440;border:2px solid #3a4668;display:flex;align-items:center;justify-content:space-between;padding:0 36px;font-size:42px;font-weight:600}
+.co span{color:#8fe0a3;font-size:34px}
+#mail{left:260px;top:120px;width:1400px;background:#fffdf8;color:#1b1b1f;border-radius:30px;padding:54px 64px;box-shadow:0 50px 120px rgba(0,0,0,.6)}
+#mail h1{font-size:46px;margin-bottom:8px}#mail .from{font-size:28px;color:#6b6458;padding-bottom:28px;border-bottom:2px solid #eee7da;margin-bottom:30px}
+#mail p{font-size:44px;line-height:1.52}.k{border-radius:8px;background-repeat:no-repeat;background-image:linear-gradient(#ffd84a,#ffd84a);background-size:0 86%;background-position:0 60%}
+.chip{position:absolute;left:40px;top:40px;background:#fff;color:#1b1a17;font-weight:700;font-size:20px;letter-spacing:2px;padding:12px 18px;border-radius:8px}
+#table{left:0;right:0;top:800px;height:280px;background:linear-gradient(#2a2018,#17110c)}
+#dot{width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.35);border:4px solid #fff;left:605px;top:735px}
+</style>
+<div class="full" id="sky"></div><div class="abs" id="moon"></div><div class="abs pane" id="pane"><i></i><i></i></div>
+<div class="full" id="A">
+  <div class="phone" id="ph" style="left:360px;top:50px">
+    <div class="scr" id="form"><div class="st">23:04</div><h2 style="font-size:46px;margin:22px 0 26px">Get a quote</h2>
+      <div class="lb">Name</div><div class="f" id="f1"></div><div class="lb">Service</div><div class="f" id="f2"></div><div class="lb">Details</div><div class="f" id="f3"></div><div class="go" id="go">Get my quote</div></div>
+    <div class="scr lock" id="lock"><div class="clock">23:04</div>
+      <div class="noti" id="n1" style="top:380px"><small>EMAIL · now</small><b id="nf"></b><p id="ns"></p></div></div>
+  </div>
+  <div class="co" style="top:330px">Fencing company A<span>sent ✓</span></div><div class="co" style="top:490px">Fencing company B<span>sent ✓</span></div><div class="co" style="top:650px">Fencing company C<span>sent ✓</span></div>
+  <div class="abs" id="dot"></div>
+</div>
+<div class="full" id="B"><div class="abs" id="mail"><h1 id="ms"></h1><div class="from" id="mf"></div><p id="mb"></p></div></div>
+<div class="full" id="C"><div class="abs" id="table"></div>
+  <div class="phone" id="own" style="left:560px;top:230px;width:640px;height:760px"><div class="scr lock" style="padding-top:90px"><div class="clock" style="font-size:130px">23:04</div>
+    <div class="noti" style="top:290px" id="n2"><small>NTFY · now</small><b id="at"></b><p id="ab" style="white-space:pre-line"></p><div id="call" style="margin-top:16px;color:#2e7d6b;font-weight:800;font-size:30px"></div></div></div></div>
+  <div class="abs" id="zz" style="left:220px;top:330px;font:700 170px Hand,cursive;color:#ffd84a">zzz</div></div>
+<div class="chip">DEMO · ANIMATION</div>
+<style>@font-face{font-family:Hand;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2)}</style>
+<script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),e=(t,a,d=.5)=>1-Math.pow(1-cl((t-a)/d),3);
+window.build=s=>{window.S=s;$('ms').textContent=s.mail.subject;$('mf').textContent='From: '+s.mail.name;$('nf').textContent=s.mail.name;$('ns').textContent=s.mail.subject;
+ let h=s.mail.body.split('\n\n')[0];s.marks.forEach((m,i)=>{if(!h.includes(m.text))throw Error('mark missing: '+m.text);h=h.replace(m.text,`<span class="k" id="k${i}">${m.text}</span>`)});$('mb').innerHTML=h;
+ $('at').textContent=s.alert.title;$('ab').textContent=s.alert.body;$('call').textContent=s.alert.action};
+const type=(id,str,t,a,d)=>$(id).textContent=str.slice(0,Math.round(str.length*cl((t-a)/d)));
+window.renderAt=t=>{
+ const a=t<13.45,b=t>=13.45&&t<19.1,c=t>=19.1;
+ $('A').style.display=a?'':'none';$('B').style.display=b?'':'none';$('C').style.display=c?'':'none';$('pane').style.opacity=$('moon').style.opacity=b?.2:1;
+ // A: the time, the form, then the reply
+ const lock=t<3.2||t>=8.6,back=t>=8.6;$('lock').style.display=lock?'':'none';$('form').style.display=lock?'none':'';
+ type('f1','Sam',t,3.7,.5);type('f2','Garden fence',t,4.4,.8);type('f3','about 20 metres',t,5.4,.9);
+ [...document.querySelectorAll('.co')].forEach((x,i)=>{const p=e(t,5.5+i*.45,.4);x.style.opacity=p*(1-e(t,8.6,.4));x.style.transform=`translateX(${(1-p)*60}px)`;x.children[0].style.opacity=e(t,7.55+i*.12,.2)});
+ $('dot').style.display=t>6.9&&t<7.7?'':'none';$('dot').style.transform=`scale(${t>7.3?.75:1.1})`;$('go').style.background=t>7.3?'#154fa8':'#1f6feb';
+ const down=e(t,8.7,1.2),dx=t>10.5&&t<11.5?Math.sin(t*95)*9*(11.5-t):0;
+ $('ph').style.transform=back?`translate(${320*down+dx}px,${30*down}px) rotate(${-5*down}deg)`:`scale(${1+.02*cl(t/3)})`;
+ $('ph').style.filter=back&&t<10.5?`brightness(${1-.6*down})`:'';
+ const n=t>=10.5?e(t,10.5,.45):0;$('n1').style.opacity=n;$('n1').style.transform=`translateY(${(1-n)*-60}px) scale(${1+.04*e(t,11.6,.4)})`;
+ // B: the email, marked as each part is read
+ const m=e(t,13.45,.5);$('mail').style.opacity=m;$('mail').style.transform=`translateY(${(1-m)*50}px)`;
+ S.marks.forEach((k,i)=>$('k'+i).style.backgroundSize=100*e(t,k.t,.5)+'% 86%');
+ // C: the owner's phone lights up once
+ const on=e(t,19.7,.35),dim=1-.6*e(t,21.9,1);$('own').style.filter=`brightness(${(.12+.88*on)*dim})`;$('n2').style.opacity=on;
+ $('own').style.transform=`translateX(${t>19.7&&t<20.4?Math.sin(t*95)*9*(20.4-t):0}px)`;
+ $('zz').style.opacity=e(t,21.9,.5);$('zz').style.transform=`translateY(${-20*Math.max(0,t-21.9)}px) rotate(-8deg)`;
+};
+</script>

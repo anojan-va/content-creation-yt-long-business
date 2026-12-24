@@ -1,0 +1,25 @@
+{
+ "note": "CSS px in the phone window; frame px = X + 2*x, Y + 2*y",
+ "X": 380,
+ "Y": 30,
+ "alertAt": 0.872,
+ "title": {
+  "x": 40,
+  "y": 128,
+  "width": 300,
+  "height": 64.03125
+ },
+ "phone": {
+  "x": 40,
+  "y": 192.03125,
+  "width": 300,
+  "height": 48
+ },
+ "btn": {
+  "x": 32,
+  "y": 256.03125,
+  "width": 86.328125,
+  "height": 36.5
+ },
+ "nudgeAt": 0.564
+}

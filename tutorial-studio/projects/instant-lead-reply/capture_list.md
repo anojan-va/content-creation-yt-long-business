@@ -7,7 +7,7 @@ Blur nothing yourself: send the raw files, we blur emails/phone numbers in the e
 ## Before filming
 - [ ] Use a Google account you're happy to show (a fresh one is best). Put the real example price range for the
       fencing example (or your own trade) into the script's price table: we need it for the email on screen.
-- [ ] Install the free ntfy app on your phone, subscribe to a long random topic.
+- [ ] Install the free ntfy app on your phone, subscribe to a long random topic (needed for clip 7).
 - [ ] Have a second phone or a second inbox for "the customer" (Sam). Any email address you own.
 
 ## Clips (filename → what to show)
@@ -21,16 +21,21 @@ Blur nothing yourself: send the raw files, we blur emails/phone numbers in the e
 4. `04_apps_script.mp4`: in the Sheet: Extensions → Apps Script → paste `lead_reply.gs` → edit SETTINGS
    (business, name, phone, prices, topic) → Save → Triggers (clock icon) → Add trigger: onLead / From spreadsheet /
    On form submit → the "Google hasn't verified this app" screen → Advanced → Go to project → Allow.
+   (The pasting and the settings are already shown in the edit from our own code; the menu, trigger and warning are not.)
 5. `05_nudge_setup.mp4`: add columns "Contacted" (Insert → Tick box) and "Nudged"; second trigger:
    nudge / Time-driven / Hour timer / Every hour.
-6. `06_ntfy_phone.mp4` (phone screen recording): ntfy app, subscribe to the topic.
 7. `07_test_final.mp4`: **two phones in one shot** (or two screen recordings started together): submit the
    form on the customer phone with a stopwatch visible; the reply email lands; the owner phone shows the alert;
    tap "Call Sam" → dialler opens. **Write down both times** (→ [[RESULT round 3 ...]]).
-8. `08_hook_night.mp4` (optional but best): the same test at night with the phone clock visible (~23:04),
-   owner phone on a bedside table. Labelled DEMO in the edit.
-9. `09_nudge_test.mp4` (optional): to show the 24 h follow-up without waiting, temporarily set the check to
-   1 minute in the script, run `nudge` once, and record the follow-up email + second alert.
+
+## Already made here (no filming needed)
+- 06 ntfy: real recording of ntfy's web app; subscribe + both alerts, sent by `lead_reply.gs` itself
+  (`rec/src/record_ntfy.cjs`). It is the web app, not the phone app. "Call Sam" is pointed at, not opened.
+- 08 night hook: drawn animation, labelled DEMO, using the script's real email and alert text (`rec/src/make_drawn.cjs`).
+- 09 follow-up: the script's real text on a plain card + the real second alert.
+- 04 (part): pasting the code, the settings and the topic, from our own file.
+- A new take needs a new name in `rec/src/topic.txt` (ntfy keeps old messages), then re-run both files.
+- When the price range is known, set PRICE in `build_edit.py` AND `rec/src/make_drawn.cjs`.
 
 ## Send back
 The clips, the two measured times, the price range, and anything that behaved differently from the script

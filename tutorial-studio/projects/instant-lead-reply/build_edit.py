@@ -1,7 +1,7 @@
 """edit.json for the instant lead reply video ("Your Business Can Send Quotes While You Sleep").
 
 Same paper & marker look as raise-your-prices (rec/pages/scenes.html, rendered by render_scenes.cjs).
-Real assets: the creator's screen recordings rec/clip01..09.mp4 (black placeholders from make_placeholders.sh until
+Real assets: the creator's screen recordings rec/clip01..05, 07.mp4 (black placeholders from make_placeholders.sh until
 filmed, see capture_list.md) and real page captures (assets/pages, framed by crops.py): HBR 2011, Zapier help + pricing,
 Google Apps Script quotas, ntfy.sh, Twilio US SMS pricing. [PRICE] and [TIME] slots wait for the creator's numbers.
 
@@ -60,7 +60,7 @@ SFX_OF = {"stamp": ("impact", -10), "check": ("tick", -11), "cross": ("hit", -14
 def SC(cue, els, **spec):                 # a paper scene
     return (cue, {"_scene": els, "_spec": spec, "type": "clip", "fit": "cover", "captions": False, "tr": spec.pop("tr", "cut")})
 def REC(cue, src, ov=None, **v):          # a real screen recording (+ transparent paper overlay)
-    d = {"type": "clip", "src": "rec/" + src + ".mp4", "fit": "cover", "captions": False, "tr": v.pop("tr", "cut")}
+    d = {"type": "clip", "src": "rec/" + src + ".mp4", "speed": 1, "fit": "cover", "captions": False, "tr": v.pop("tr", "cut")}
     d.update(v)
     if ov:
         d["_overlay"] = ov
@@ -102,13 +102,7 @@ TIME = "[ your measured time ]"     # filled from the filmed tests (script [[RES
 
 S = {
  "open": [
-  CLIP(0, 8, "Demo"),
-  CLIP("their name", 8, None, ov=[N("their name", 1240, 150, w=520, t=0, rot=-3, size=70),
-                                   N("the job", 1240, 330, w=520, t="w:job", tone="blue", rot=2, size=70),
-                                   N("a rough price", 1240, 510, w=520, t="w:rough", tone="green", rot=-2, size=70),
-                                   N("when they'll get a call", 1240, 690, w=520, t="w:exactly", tone="pink", rot=2, size=62)]),
-  SC("nobody at", [T("Nobody typed|a word of it.", y=230, size=150, light=True),
-                   H("The owner's asleep.", 260, 760, size=110, t="w:asleep", color="#FFD84A", anim="fade", w=1400)], bg="dark", tr="fadeblack"),
+  REC(0, "hook", sfx_cues=[[7.4, "tick", -14], [10.5, "pop", -10], [13.45, "swish", -14], [19.7, "pop", -12]]),   # drawn DEMO, rec/src/make_drawn.cjs
   SC("the other two", [N("Company B", 200, 260, w=560, t=0, tone="white", rot=-3, size=90),
                        N("Company C", 1100, 280, w=560, t=0.25, tone="white", rot=3, size=90),
                        H("...will see it tomorrow, over breakfast", 220, 640, size=84, t="w:tomorrow", anim="up", w=1500),
@@ -217,11 +211,8 @@ S = {
  ],
  "script": [
   CLIP(0, 4, "Extensions \u2192 Apps Script"),
-  SC("you only touch", [TAG("You only touch the top", y=130, color=BLUE),
-                        CHECK(170, 250, t="w:business", s=90), T("business name", 300, 258, size=80, t="w:business", sync=False),
-                        CHECK(170, 400, t="w:first", s=90), T("your first name", 300, 408, size=80, t="w:first", sync=False),
-                        CHECK(170, 550, t="w:phone", s=90), T("your phone number", 300, 558, size=80, t="w:phone", sync=False),
-                        CHECK(170, 700, t="w:price", s=90), T("a price range per service", 300, 708, size=80, t="w:price", sync=False)], lined=True),
+  REC("delete whatever's", "code_paste"),
+  REC("you only touch", "code_fill"),
   CLIP("then click", 4, "Triggers \u2192 onLead \u2192 On form submit"),
   SC("now google", [T("Google will try|to scare you.", y=300, size=160, light=True)], bg="dark", tr="fadeblack"),
   CLIP("a big warning", 4, "Normal for your own script"),
@@ -233,12 +224,16 @@ S = {
  ],
  "alert": [
   CROP(0, "ntfy_head", ov=[SRC("ntfy.sh \u00b7 free & open source")]),
-  CLIP("install it", 6, "ntfy \u00b7 subscribe to a topic"),
+  REC("install it", "ntfy_subscribe", [SRC("ntfy.sh web app \u00b7 real recording")]),
   SC("make it long", [T("Make the topic|*long and random.*", y=150, size=130),
                       N("like a password", 300, 620, w=560, t="w:password", rot=-3, size=80),
                       H("anyone who guesses it can read your alerts", 300, 860, size=72, t="w:anyone", anim="up", w=1500)]),
-  CLIP("paste that", 4, "Same topic in the script"),
-  CLIP("now when", 7, "The alert"),
+  REC("paste that", "code_topic"),
+  REC("now when", "ntfy_alert", [SRC("real alert, sent by the script \u00b7 ntfy.sh web app \u00b7 test lead"),
+                                 N("who it is", 1260, 170, w=500, t="w:who", rot=-3, size=70),
+                                 N("their number", 1260, 370, w=500, t="w:number", tone="blue", rot=2, size=70),
+                                 N("what they need", 1260, 570, w=500, t="w:need", tone="green", rot=-2, size=66),
+                                 N("one tap to call", 1260, 770, w=500, t="w:tap", tone="pink", rot=2, size=70)], sfx_cues=[[0.87, "pop", -8], [9.4, "tick", -12]]),
   SC("that's the real", [T("The email *holds the door.*", y=260, size=130),
                          T("*You* make the call.", y=560, size=150, t="w:until", mk="green")]),
  ],
@@ -248,9 +243,10 @@ S = {
          N("...then it's Thursday.", 1080, 470, w=640, t="w:thursday", tone="pink", rot=3, size=72)]),
   CLIP("so add two", 5, "Contacted \u2611 + Nudged"),
   SC("if a box", [T("Box still empty|after *24 hours?*", y=300, size=150)]),
-  CLIP("it sends", 9, "The 24-hour follow-up", ov=[N("1 polite email|to the customer", 1240, 200, w=560, t=0, rot=-3, size=60),
-                                                   N("1 buzz on|your phone", 1240, 480, w=520, t="w:buzzes", tone="blue", rot=2, size=60),
-                                                   STAMP("Once.", 1400, 800, t="w:once", rot=-8, size=90, tone="ink")]),
+  REC("it sends", "followup"),
+  REC("and it buzzes", "ntfy_nudge", [SRC("real alert, sent by the script \u00b7 ntfy.sh web app \u00b7 test lead"),
+                                      N("1 buzz on|your phone", 1260, 260, w=520, t=0.4, tone="blue", rot=2, size=66),
+                                      STAMP("Once.", 1330, 640, t="w:once", rot=-8, size=110, tone="ink")], sfx_cues=[[0.56, "pop", -8]]),
   SC("nobody wants", [H("Nobody wants to be|chased by a robot.", 260, 300, size=130, t=0, anim="up", w=1500)], push=0.05),
  ],
  "rematch": [
@@ -376,7 +372,7 @@ for sid, vis in S.items():
             cues = resolve(els)
             scenes.append({"id": sid_k + "_ov", "spec": {"dur": round(d + 0.6, 3), "transparent": True, "push": 0, "els": els}})
             v.setdefault("callouts", []).append({"anim": f"assets/scenes/{sid_k}_ov.mov", "t": 0, "dur": round(d + 0.6, 3), "pos": [0, 0], "w": 1920, "sfx": ""})
-            v["sfx_cues"] = cues
+            v["sfx_cues"] = v.get("sfx_cues", []) + cues
         for z in v.get("zooms", []):
             z["t"] = rel(sid, s0, z["t"])
         out.append(v)

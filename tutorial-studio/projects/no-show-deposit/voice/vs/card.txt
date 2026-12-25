@@ -18,6 +18,6 @@ So I'd keep the saved card for regulars, people you'd trust to pay anyway. For s
 
 Whichever you pick, set the refund rule underneath. I'd let people cancel for free up to two days before, because two days gives you time to ring the spaniels back.
 
-One thing nobody tells you, though. When you refund a deposit, Stripe doesn't give you its fee back. In the US that's two point nine percent plus thirty cents, so on a twenty dollar deposit you're out about eighty-eight cents.
+One thing nobody tells you, though. When you refund a deposit, Stripe keeps its fee. In the US that's two point nine percent plus thirty cents, so on a twenty dollar deposit you're out about eighty-eight cents.
 
 I can live with that. Then there's the number itself.

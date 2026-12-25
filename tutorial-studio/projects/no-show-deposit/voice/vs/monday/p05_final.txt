@@ -1,0 +1,1 @@
+Reminder emails already carry links to reschedule or cancel, so you don't have to add those. You can send texts too, but on the free plan you buy credits for them.

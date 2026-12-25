@@ -1,0 +1,1 @@
+One thing nobody tells you, though. When you refund a deposit, Stripe doesn't give you its fee back. In the US that's two point nine percent plus thirty cents, so on a twenty dollar deposit you're out about eighty-eight cents.

@@ -1,0 +1,1 @@
+Make an account, make an event, call it what it is, and set the length. Then connect Stripe, which is the bit that handles the cards.

@@ -1,0 +1,1 @@
+And it turns out a tiny bit might be the worst amount you can pick. I'll show you why, and we'll set up a booking page that gets it right.

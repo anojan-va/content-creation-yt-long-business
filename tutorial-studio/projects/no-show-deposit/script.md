@@ -85,7 +85,7 @@ Whichever you pick, set the refund rule underneath.
 I'd let people cancel for free up to two days before, because two days gives you time to ring the spaniels back.
 One thing nobody tells you, though.
 <!-- VISUAL: Stripe docs line: processing fees from the original transaction aren't returned. -->
-When you refund a deposit, Stripe doesn't give you its fee back.
+When you refund a deposit, Stripe keeps its fee.
 In the US that's two point nine percent plus thirty cents, so on a twenty dollar deposit you're out about eighty-eight cents.
 I can live with that.
 Then there's the number itself.
@@ -123,8 +123,8 @@ Try this.
 "A big dog takes me three hours, and I turn others away to keep that time free for you. The deposit comes off your bill on the day. If something comes up, tell me two days before and you'll get it all back."
 That's it.
 You've told them what the money's for, where it goes, and how to get it back.
-Anyone who was always going to turn up won't mind at all.
-And if somebody does walk away at that point... well, you've found out nine days early, for free.
+If they were always going to turn up, they won't mind at all.
+And if somebody does walk away at that point, you've found out nine days early, for free.
 Do check the rules on deposits and cancellations where you live, and make sure people see yours before they pay.
 If they ever dispute it with their bank, that page is your evidence.
 

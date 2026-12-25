@@ -1,0 +1,5 @@
+# voice + one light track (stops dead at "Two o'clock", 419.0 s; comes back softly for the last section) -> build/draft.mp4 at about -14 LUFS
+set -e; cd "$(dirname "$0")/.."; END=$(python3 -c "import json;print(json.load(open('voice/timeline.json'))['dur']+3.5)")
+M=build/music.wav; [ -f $M ] || python3 ../../../aitrends-2d-studio/audio/music.py --mood calm --intensity 0.3 --dur 500 --out $M
+ffmpeg -v error -y -i build/video.mp4 -i voice/no-show-deposit_voiceover_clean.mp3 -i $M -filter_complex "[1:a]aresample=48000,aformat=channel_layouts=stereo,apad[v];[2:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-34:TP=-6,aresample=48000,afade=t=in:d=1.5,volume='if(lt(t,418.75),1,if(lt(t,464),0,min(1,(t-464)/5)))':eval=frame,afade=t=out:st=$(python3 -c "print($END-3)"):d=3[m];[v][m]amix=inputs=2:normalize=0:duration=longest,atrim=0:$END,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t $END -movflags +faststart build/draft.mp4
+ffprobe -v error -show_entries format=duration,size -of csv=p=0 build/draft.mp4; ffmpeg -hide_banner -i build/draft.mp4 -af ebur128 -vn -f null - 2>&1 | grep "I:" | tail -1

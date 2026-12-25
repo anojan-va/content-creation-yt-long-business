@@ -1,0 +1,30 @@
+{
+ "url": "https://cal.com/features/no-show-fees",
+ "h": 5200,
+ "boxes": {
+  "Charge for the call they missed": [
+   38,
+   224,
+   851,
+   147
+  ],
+  "Card held": [
+   420,
+   970,
+   65,
+   20
+  ],
+  "Charge no-show fee": [
+   38,
+   2154,
+   357,
+   72
+  ],
+  "Collect no-show fee": [
+   796,
+   1111,
+   124,
+   20
+  ]
+ }
+}

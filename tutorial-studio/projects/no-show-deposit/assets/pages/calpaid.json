@@ -1,0 +1,18 @@
+{
+ "url": "https://cal.com/help/bookings/paid-bookings",
+ "h": 4483,
+ "boxes": {
+  "Collect payment on booking": [
+   636,
+   990,
+   216,
+   20
+  ],
+  "Refund policy": [
+   453,
+   1054,
+   106,
+   20
+  ]
+ }
+}

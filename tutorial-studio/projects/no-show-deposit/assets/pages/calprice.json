@@ -1,0 +1,18 @@
+{
+ "url": "https://cal.com/pricing",
+ "h": 5200,
+ "boxes": {
+  "Accept Stripe & PayPal payments": [
+   81,
+   876,
+   158,
+   41
+  ],
+  "Free forever": [
+   55,
+   615,
+   256,
+   16
+  ]
+ }
+}

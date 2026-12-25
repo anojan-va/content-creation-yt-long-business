@@ -145,7 +145,7 @@ What you write in it matters, and I can show you how much.
 A London hospital trust tried different reminder texts on its patients.
 With the normal one, about eleven in a hundred people didn't show up.
 Then they tested a version with one extra line.
-It said that not attending costs the N H S about a hundred and sixty pounds.
+That line said not attending costs the N H S about a hundred and sixty pounds.
 The number who missed dropped to about eight.
 They didn't charge anybody a penny, they just told them what it cost.
 <!-- VISUAL: back to the diary. The reminder types into the workflow. -->

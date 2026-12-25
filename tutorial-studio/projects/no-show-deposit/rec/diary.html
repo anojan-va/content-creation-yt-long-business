@@ -174,7 +174,7 @@ src(F3,46,980,'Average of the six centres that had the fine. Worked out from Tab
 // ---------------- hard cut 2: the hospital trial
 const H=A($('cut'),'',{},{c:'sc',in:[376.9,'cut'],out:402.2});
 const bub=(x,t,a,b,o)=>A(H,`<div style="font:600 28px Inter;color:#7b8a97;margin-bottom:22px">${a}</div><div style="font:400 40px/1.42 Inter">${b}</div>`,{left:x,top:110,width:800,height:430,background:'#eef2f5',borderRadius:'34px',padding:'40px 46px'},{in:[t,'fade',.4]});
-bub(120,378.2,'THE USUAL TEXT','Appt at St Barts Hospital on Sep 26 at 2.30. To cancel or rearrange call the number on your appointment letter.');
+bub(120,376.7,'THE USUAL TEXT','Appt at St Barts Hospital on Sep 26 at 2.30. To cancel or rearrange call the number on your appointment letter.');
 bub(1000,386,'WITH THE COST','We are expecting you at St Barts Hospital on Sep 26 at 2.30. <span id="nhs" style="background-image:linear-gradient(#ffe15a,#ffe15a);background-repeat:no-repeat;background-size:0 100%">Not attending costs NHS £160 approx.</span> Call 02077673200 if you need to cancel or rearrange.');
 const dots=(x,t,n)=>{let s='';for(let i=0;i<100;i++)s+=`<div style="position:absolute;left:${(i%25)*31}px;top:${(i/25|0)*36}px;width:22px;height:22px;border-radius:50%;background:${i<n?'#c3392b':'#cdd7df'}"></div>`;A(H,s,{left:x,top:600},{in:[t,'fade',.4]})};
 dots(125,383.4,11);dots(1005,394,8);pen(H,384.2,125,770,130,'11 in 100 missed it',{c:'red'});pen(H,395,1005,770,130,'8 in 100');A(H,'11.1% and 8.4%, rounded',{left:1370,top:815,font:'500 28px Inter',color:'#7b8a97'},{in:[395.6,'fade',.4]});

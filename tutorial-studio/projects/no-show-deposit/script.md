@@ -124,7 +124,7 @@ Try this.
 That's it.
 You've told them what the money's for, where it goes, and how to get it back.
 If they were always going to turn up, they won't mind at all.
-And if somebody does walk away at that point, you've found out nine days early, for free.
+And if somebody does walk away at that point, at least you know nine days early.
 Do check the rules on deposits and cancellations where you live, and make sure people see yours before they pay.
 If they ever dispute it with their bank, that page is your evidence.
 

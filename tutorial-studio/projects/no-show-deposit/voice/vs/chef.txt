@@ -1,0 +1,13 @@
+There's a chef in London who thought his deposit was scaring people off. He was charging fifty pounds to hold a booking. And you can see why he'd worry, because fifty quid is a lot to ask from someone who hasn't tasted anything yet.
+
+So he ran a test. Three months at fifty pounds. Then he dropped it to five.
+
+At fifty, he didn't have a single no-show. A few people had real emergencies, and they rebooked.
+
+At five, the cancellations went up, and he had his first no-show within a week. Same food, same chef, same street.
+
+Here's what got me, though. The cheap deposit didn't bring in any more bookings. The number was the same as before, so the fifty pounds had never been scaring anyone off. He put it straight back up.
+
+I've been thinking about that five pounds all week, because it's exactly what I'd have done. You feel a bit bad asking for money, so you ask for a tiny bit.
+
+And it turns out a tiny bit might be the worst amount you can pick. I'll show you why, and we'll set up a booking page that gets it right.

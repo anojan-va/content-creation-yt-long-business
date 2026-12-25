@@ -1,0 +1,23 @@
+I'm using Cal dot com, because taking payments is included on the free plan for one person.
+
+Make an account, make an event, call it what it is, and set the length. Then connect Stripe, which is the bit that handles the cards.
+
+Now open Payments and Seats, and you'll see a choice that matters more than anything else on this page.
+
+You can collect payment on booking. Or you can charge a no-show fee. They sound the same, and they feel completely different to the customer.
+
+The first one takes the money today, so that's your deposit. The second one takes their card details and charges nothing, unless they don't turn up.
+
+You open the booking, mark them as a no-show, and press a button to charge it.
+
+I was all ready to tell you to use that one, because it's kinder. Then I read what the chef said about it.
+
+He'd had cancelled cards and angry emails, and he said being able to charge the card on file isn't really worth the paper it's written on.
+
+So I'd keep the saved card for regulars, people you'd trust to pay anyway. For someone new, or a job that eats your whole afternoon, take the deposit up front.
+
+Whichever you pick, set the refund rule underneath. I'd let people cancel for free up to two days before, because two days gives you time to ring the spaniels back.
+
+One thing nobody tells you, though. When you refund a deposit, Stripe doesn't give you its fee back. In the US that's two point nine percent plus thirty cents, so on a twenty dollar deposit you're out about eighty-eight cents.
+
+I can live with that. Then there's the number itself.
